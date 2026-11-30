@@ -1,9 +1,10 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap');
 
 /*
-  The CSS in this style tag is based off of Bear Blog's default CSS.
-  https://github.com/HermanMartinus/bearblog/blob/297026a877bc2ab2b3bdfbd6b9f7961c350917dd/templates/styles/blog/default.css
-  License MIT: https://github.com/HermanMartinus/bearblog/blob/master/LICENSE.md
+  Based on Bear Blog's default CSS.
+  https://github.com/HermanMartinus/bearblog
+  License: MIT
 */
 
 /* =========================================
@@ -13,46 +14,97 @@
 :root {
     --accent: #2337ff;
     --accent-dark: #000d8a;
+
     --black: 15, 18, 25;
     --gray: 96, 115, 159;
     --gray-light: 229, 233, 240;
     --gray-dark: 34, 41, 57;
+
     --gray-gradient: rgba(var(--gray-light), 50%), #fff;
+
     --box-shadow:
         0 2px 6px rgba(var(--gray), 25%),
         0 8px 24px rgba(var(--gray), 33%),
         0 16px 32px rgba(var(--gray), 33%);
+
     --font-atkinson: "Atkinson Hyperlegible", sans-serif;
 }
 
 /* =========================================
-   Document Scrolling
+   Global Reset
+========================================= */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   Document and Forced Scrolling
 ========================================= */
 
 html {
+    height: auto !important;
     min-height: 100%;
-    overflow-y: auto;
-    overflow-x: hidden;
+
+    overflow-x: hidden !important;
+    overflow-y: scroll !important;
+
     scroll-behavior: auto;
 }
 
 body {
-    font-family: var(--font-atkinson);
-    margin: 0;
-    padding: 0;
+    height: auto !important;
     min-height: 100vh;
 
-    overflow-y: auto;
-    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
 
+    font-family: var(--font-atkinson);
+    font-size: 17px;
+    line-height: 1.7;
     text-align: left;
+
+    color: rgb(var(--gray-dark));
+
     background: linear-gradient(var(--gray-gradient)) no-repeat;
     background-size: 100% 600px;
+
     word-wrap: break-word;
     overflow-wrap: break-word;
-    color: rgb(var(--gray-dark));
-    font-size: 20px;
-    line-height: 1.7;
+
+    overflow-x: hidden !important;
+    overflow-y: visible !important;
+}
+
+/* =========================================
+   Site Layout
+========================================= */
+
+.site-layout {
+    width: 100%;
+    height: auto !important;
+    min-height: 100vh;
+
+    overflow: visible !important;
+}
+
+.main-container {
+    width: 100%;
+    height: auto !important;
+
+    overflow: visible !important;
+}
+
+.page-content {
+    height: auto !important;
+    overflow: visible !important;
+}
+
+.content-wrapper {
+    height: auto !important;
+    overflow: visible !important;
 }
 
 /* =========================================
@@ -76,7 +128,7 @@ h3,
 h4,
 h5,
 h6 {
-    margin: 0 0 0.5rem 0;
+    margin: 0 0 0.5rem;
     color: rgb(var(--black));
     line-height: 1.2;
 }
@@ -102,7 +154,7 @@ h5 {
 }
 
 /* =========================================
-   Text
+   Text and Links
 ========================================= */
 
 strong,
@@ -127,7 +179,7 @@ p {
 }
 
 /* =========================================
-   Inputs
+   Form Inputs
 ========================================= */
 
 textarea {
@@ -151,48 +203,49 @@ select {
     appearance: none;
     -webkit-appearance: none;
 
+    padding: 10px 40px 10px 14px;
+
     font-family: inherit;
     font-size: 16px;
     color: #222939;
 
     background-color: white;
-
-    border: 1px solid #c5ccd8;
-    border-radius: 8px;
-
-    padding: 10px 40px 10px 14px;
-
-    cursor: pointer;
-    outline: none;
-
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%232337ff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: right 12px center;
     background-size: 16px;
 
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid #c5ccd8;
+    border-radius: 8px;
+
+    cursor: pointer;
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
 }
 
 select:hover {
-    border-color: #2337ff;
+    border-color: var(--accent);
 }
 
 select:focus {
-    border-color: #2337ff;
+    border-color: var(--accent);
     box-shadow: 0 0 0 3px rgba(35, 55, 255, 0.12);
 }
 
 select option {
+    padding: 10px;
     font-family: inherit;
     font-size: 16px;
-    padding: 10px;
-    background-color: white;
     color: #222939;
+    background-color: white;
 }
 
 select:disabled {
-    background-color: #f1f3f6;
     color: #9299a5;
+    background-color: #f1f3f6;
     cursor: not-allowed;
 }
 
@@ -210,6 +263,10 @@ img {
     border-radius: 8px;
 }
 
+/* =========================================
+   Code
+========================================= */
+
 code {
     padding: 2px 5px;
     background-color: rgb(var(--gray-light));
@@ -225,11 +282,17 @@ pre > code {
     all: unset;
 }
 
+/* =========================================
+   Blockquotes and Dividers
+========================================= */
+
 blockquote {
-    border-left: 4px solid var(--accent);
-    padding: 0 0 0 20px;
     margin: 0;
+    padding: 0 0 0 20px;
+
     font-size: 1.333em;
+
+    border-left: 4px solid var(--accent);
 }
 
 hr {
@@ -242,17 +305,20 @@ hr {
 ========================================= */
 
 .sr-only {
-    border: 0;
-    padding: 0;
-    margin: 0;
     position: absolute !important;
-    height: 1px;
+
     width: 1px;
+    height: 1px;
+    margin: 0;
+    padding: 0;
+
     overflow: hidden;
-    clip: rect(1px 1px 1px 1px);
+    white-space: nowrap;
+
+    border: 0;
+
     clip: rect(1px, 1px, 1px, 1px);
     clip-path: inset(50%);
-    white-space: nowrap;
 }
 
 /* =========================================
@@ -267,43 +333,4 @@ hr {
     main {
         padding: 1em;
     }
-}
-
-/* =========================================
-   Force Document Scrolling
-========================================= */
-
-html {
-    height: auto !important;
-    min-height: 100%;
-    overflow-x: hidden !important;
-    overflow-y: scroll !important;
-}
-
-body {
-    height: auto !important;
-    min-height: 100vh;
-    overflow-x: hidden !important;
-    overflow-y: visible !important;
-}
-
-.site-layout {
-    height: auto !important;
-    min-height: 100vh;
-    overflow: visible !important;
-}
-
-.main-container {
-    height: auto !important;
-    overflow: visible !important;
-}
-
-.page-content {
-    height: auto !important;
-    overflow: visible !important;
-}
-
-.content-wrapper {
-    height: auto !important;
-    overflow: visible !important;
 }
