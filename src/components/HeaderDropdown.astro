@@ -138,11 +138,21 @@ const menus = categoryFolders.map((folder) => {
 .logo {
   display: flex;
   align-items: center;
-  flex: 0 0 auto;
+  justify-content: center;
+
+  flex: 0 1 90px;
+  min-width: 0;
+  max-width: 100px;
+
   color: #1f2937;
   font-weight: 700;
+  font-size: 0.9rem;
+  line-height: 1.2;
+  text-align: center;
   text-decoration: none;
-  white-space: nowrap;
+
+  white-space: normal;
+  overflow-wrap: break-word;
 }
 
 .nav-links {
