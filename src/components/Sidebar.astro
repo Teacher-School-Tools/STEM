@@ -225,6 +225,7 @@ const sidebarPages = allPages
 
 <style>
 
+
 /* =========================================
    Sidebar
 ========================================= */
@@ -255,8 +256,6 @@ const sidebarPages = allPages
 /* =========================================
    Initial Sidebar Restoration
 ========================================= */
-
-/* Apply collapsed appearance before JavaScript runs */
 
 :global(html.sidebar-initially-collapsed) .sidebar {
     width: 44px;
@@ -365,16 +364,41 @@ const sidebarPages = allPages
 
     flex: 1 1 0;
     min-height: 0;
-    max-height: 100%;
 
     padding: 5px 10px;
     gap: 3px;
 
     box-sizing: border-box;
 
-    overflow: hidden;
+    /* Scroll only when navigation exceeds available height */
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    overscroll-behavior: contain;
+
+    scrollbar-width: thin;
+    scrollbar-color: #aabbd0 transparent;
 
     background: transparent;
+}
+
+/* WebKit scrollbar */
+
+.sidebar-nav::-webkit-scrollbar {
+    width: 6px;
+}
+
+.sidebar-nav::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.sidebar-nav::-webkit-scrollbar-thumb {
+    background-color: #aabbd0;
+    border-radius: 10px;
+}
+
+.sidebar-nav::-webkit-scrollbar-thumb:hover {
+    background-color: #8299b3;
 }
 
 /* Navigation links */
@@ -479,6 +503,12 @@ const sidebarPages = allPages
     transition: none;
 }
 
+/* Disable scrolling when collapsed */
+
+.sidebar.collapsed .sidebar-nav {
+    overflow: hidden;
+}
+
 /* Keep toggle symbol visible */
 
 .sidebar.collapsed .sidebar-toggle-arrow {
@@ -542,6 +572,7 @@ const sidebarPages = allPages
 
     width: 100%;
     min-width: 0;
+
     height: 100%;
     min-height: 0;
 
@@ -549,5 +580,7 @@ const sidebarPages = allPages
 
     background-color: aliceblue;
 }
+
+
 
 </style>

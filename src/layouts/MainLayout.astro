@@ -72,6 +72,7 @@ const currentPath = Astro.url.pathname;
 </html>
 
 <style>
+
 /* =========================================
    Global Styles
 ========================================= */
@@ -88,8 +89,17 @@ const currentPath = Astro.url.pathname;
     min-height: 100%;
 }
 
-body {
+:global(html) {
+    height: auto;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+:global(body) {
+    height: auto;
     min-height: 100vh;
+    overflow-x: hidden;
+    overflow-y: visible;
 }
 
 /* =========================================
@@ -100,8 +110,11 @@ body {
     display: flex;
     flex-direction: column;
 
-    min-height: 100vh;
     width: 100%;
+    min-height: 100vh;
+    height: auto;
+
+    overflow: visible;
 }
 
 /* =========================================
@@ -113,10 +126,11 @@ body {
 
     grid-template-columns: 260px minmax(0, 1fr);
 
-    flex: 1 0 auto;
+    flex: 0 0 auto;
 
     width: 100%;
     min-width: 0;
+    height: auto;
 
     align-items: stretch;
 
@@ -150,9 +164,14 @@ body {
     grid-row: 1;
 
     min-width: 0;
-    min-height: 0;
 
     position: relative;
+
+    height: auto;
+
+    overflow: visible;
+
+    background-color: aliceblue;
 }
 
 /* =========================================
@@ -164,11 +183,18 @@ body {
     grid-row: 1;
 
     min-width: 0;
+    min-height: 0;
 
     width: 100%;
     max-width: none;
 
+    height: auto;
+
     padding: 0 16px 2rem;
+
+    align-self: stretch;
+
+    overflow: visible;
 }
 
 /* =========================================
@@ -182,6 +208,11 @@ body {
     margin-inline: auto;
 
     position: relative;
+
+    min-height: 0;
+    height: auto;
+
+    overflow: visible;
 }
 
 /* =========================================
@@ -193,6 +224,7 @@ body {
     align-items: stretch;
 
     min-height: 100vh;
+    height: auto;
 }
 
 /* =========================================
@@ -208,4 +240,5 @@ body {
 .math-inline {
     white-space: nowrap;
 }
+
 </style>

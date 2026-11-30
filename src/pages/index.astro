@@ -1,6 +1,7 @@
 ---
 import MainLayout from '../layouts/MainLayout.astro';
-export const description = "TEMP"
+
+export const description = "TEMP";
 
 const base = import.meta.env.BASE_URL;
 
@@ -54,27 +55,34 @@ const directories = Object.entries(pages)
 ---
 
 <MainLayout>
-<section class="directory-list">
-    <h1>Welcome to SCH3U!</h1>
-<p>
-				This website hosts various resources, 
-				lesson plans, and content covering the grade 11 
-				university stream chemistry course. Use the section 
-				headers at the top to find content 
-				regarding the 5 course specific streams for grade 11 chemistry.
-			</p>
-    <ul>
-        {directories.map((directory) => (
-            <li>
-                <h2><a href={directory.href}>
-                    {directory.name}
-                </a></h2>
-            </li>
-			<p>{directory.desc}</p>
-        ))}
-    </ul>
-</section>
+    <section class="directory-list">
+        <h1>Welcome to SCH3U!</h1>
+
+        <p>
+            This website hosts various resources,
+            lesson plans, and content covering the grade 11
+            university stream chemistry course. Use the section
+            headers at the top to find content
+            regarding the 5 course specific streams for grade 11 chemistry.
+        </p>
+
+        <ul>
+            {directories.map((directory) => (
+                <>
+                    <li>
+                        <h2>
+                            <a href={directory.href}>
+                                {directory.name}
+                            </a>
+                        </h2>
+                    </li>
+                    <p>{directory.desc}</p>
+                </>
+            ))}
+        </ul>
+    </section>
 </MainLayout>
+
 <style>
     .directory-list ul {
         list-style: none;
@@ -94,5 +102,3 @@ const directories = Object.entries(pages)
         text-decoration: underline;
     }
 </style>
-
----
