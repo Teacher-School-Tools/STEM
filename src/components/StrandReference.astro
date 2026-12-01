@@ -8,6 +8,15 @@ interface Props {
 
 const { strand } = Astro.props;
 
+// Define reference categories and their display headings
+const categories = [
+  { id: "content", title: "Content" },
+  { id: "lesson", title: "Lessons" },
+  { id: "additional", title: "Additional Resources" },
+  { id: "images", title: "Images" }
+];
+
+// Filter references by strand
 const references = referencesData.references.filter(
   reference => reference.strand === strand
 );
@@ -122,31 +131,70 @@ function formatReference(reference: any) {
   }
 }
 
-const sortedReferences = [...references].sort((a, b) => {
-  const authorA = a.authors?.[0]?.family ||
-    a.authors?.[0]?.literal || a.title;
+// Sort references alphabetically by author/title
+function sortReferences(references: any[]) {
+  return [...references].sort((a, b) => {
+    const authorA = a.authors?.[0]?.family ||
+      a.authors?.[0]?.literal || a.title;
 
-  const authorB = b.authors?.[0]?.family ||
-    b.authors?.[0]?.literal || b.title;
+    const authorB = b.authors?.[0]?.family ||
+      b.authors?.[0]?.literal || b.title;
 
-  return authorA.localeCompare(authorB);
-});
+    return authorA.localeCompare(authorB);
+  });
+}
+
+// Group references by category
+const groupedReferences = categories.map(category => ({
+  ...category,
+  references: sortReferences(
+    references.filter(reference => reference.category === category.id)
+  )
+}));
 ---
+
 <MainLayout>
-    <h1>References</h1>
-<div class="strand-references">
-  {sortedReferences.length > 0 ? (
-    sortedReferences.map(reference => (
-      <p class="reference" set:html={formatReference(reference)} />
-    ))
-  ) : (
-    <p>No references found for Strand {strand}.</p>
-  )}
-</div>
+  <h1>References</h1>
+
+  <div class="strand-references">
+
+    {references.length > 0 ? (
+      groupedReferences.map(group => (
+        group.references.length > 0 && (
+          <section class="reference-category">
+
+            <h2>{group.title}</h2>
+
+            {group.references.map(reference => (
+              <p
+                class="reference"
+                set:html={formatReference(reference)}
+              />
+            ))}
+
+          </section>
+        )
+      ))
+    ) : (
+      <p>No references found for Strand {strand}.</p>
+    )}
+
+  </div>
 </MainLayout>
+
 <style>
   .strand-references {
     line-height: 2;
+  }
+
+  .reference-category {
+    margin-bottom: 2rem;
+  }
+
+  .reference-category h2 {
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 0.4rem;
   }
 
   .reference {

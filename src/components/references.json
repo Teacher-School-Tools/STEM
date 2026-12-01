@@ -1,9 +1,9 @@
-
 {
   "references": [
     {
       "id": "ref001",
       "strand": "B",
+      "category": "content",
       "type": "journalArticle",
       "authors": [
         {
@@ -29,7 +29,39 @@
     },
     {
       "id": "ref002",
-      "strand": "C",
+      "strand": "B",
+      "category": "lesson",
+      "type": "webpage",
+      "authors": [
+        {
+          "family": "Smith",
+          "given": "John"
+        },
+        {
+          "family": "Smith",
+          "given": "Jane"
+        }
+      ],
+      "date": {
+        "year": 2025,
+        "month": 3,
+        "day": null
+      },
+      "title": "Introduction to Chemical Bonding Lesson",
+      "containerTitle": "Science Teaching Resources",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": "Example Education",
+      "edition": null,
+      "doi": null,
+      "url": "https://example.com/lesson",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref003",
+      "strand": "B",
+      "category": "additional",
       "type": "book",
       "authors": [
         {
@@ -42,7 +74,7 @@
         "month": null,
         "day": null
       },
-      "title": "Teaching science through exploration",
+      "title": "Teaching Science Through Exploration",
       "containerTitle": null,
       "volume": null,
       "issue": null,
@@ -51,6 +83,95 @@
       "edition": "2nd",
       "doi": null,
       "url": null,
+      "retrievalDate": null
+    },
+    {
+      "id": "ref004",
+      "strand": "B",
+      "category": "images",
+      "type": "webpage",
+      "authors": [
+        {
+          "family": "Brown",
+          "given": "Sarah"
+        }
+      ],
+      "date": {
+        "year": 2023,
+        "month": null,
+        "day": null
+      },
+      "title": "Diagram of Molecular Structures",
+      "containerTitle": "Chemistry Visuals",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": null,
+      "url": "https://example.com/image",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref002",
+      "strand": "B",
+      "category": "lesson",
+      "type": "webpage",
+      "authors": [
+        {
+          "family": "Smith",
+          "given": "John"
+        },
+        {
+          "family": "Smith",
+          "given": "Jane"
+        }
+      ],
+      "date": {
+        "year": 2025,
+        "month": 3,
+        "day": null
+      },
+      "title": "Introduction to Chemical Bonding Lesson",
+      "containerTitle": "Science Teaching Resources",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": "Example Education",
+      "edition": null,
+      "doi": null,
+      "url": "https://example.com/lesson",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref002",
+      "strand": "B",
+      "category": "lesson",
+      "type": "webpage",
+      "authors": [
+        {
+          "family": "Smith",
+          "given": "John"
+        },
+        {
+          "family": "Smith",
+          "given": "Jane"
+        }
+      ],
+      "date": {
+        "year": 2025,
+        "month": 3,
+        "day": null
+      },
+      "title": "Introduction to Chemical Bonding Lesson",
+      "containerTitle": "Science Teaching Resources",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": "Example Education",
+      "edition": null,
+      "doi": null,
+      "url": "https://example.com/lesson",
       "retrievalDate": null
     }
   ]
