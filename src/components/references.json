@@ -113,66 +113,31 @@
       "retrievalDate": null
     },
     {
-      "id": "ref002",
+      "id": "ref005",
       "strand": "B",
       "category": "lesson",
-      "type": "webpage",
+      "type": "video",
       "authors": [
         {
-          "family": "Smith",
-          "given": "John"
-        },
-        {
-          "family": "Smith",
-          "given": "Jane"
+          "family": "Secondary Science HQ 2",
+          "given": null
         }
       ],
       "date": {
-        "year": 2025,
-        "month": 3,
-        "day": null
+        "year": 2013,
+        "month": 2,
+        "day": 2
       },
-      "title": "Introduction to Chemical Bonding Lesson",
-      "containerTitle": "Science Teaching Resources",
+      "title": "Ionic Compounds and Molecules",
+      "containerTitle": "YouTube",
       "volume": null,
       "issue": null,
       "pages": null,
-      "publisher": "Example Education",
+      "publisher": null,
       "edition": null,
       "doi": null,
-      "url": "https://example.com/lesson",
-      "retrievalDate": null
-    },
-    {
-      "id": "ref002",
-      "strand": "B",
-      "category": "lesson",
-      "type": "webpage",
-      "authors": [
-        {
-          "family": "Smith",
-          "given": "John"
-        },
-        {
-          "family": "Smith",
-          "given": "Jane"
-        }
-      ],
-      "date": {
-        "year": 2025,
-        "month": 3,
-        "day": null
-      },
-      "title": "Introduction to Chemical Bonding Lesson",
-      "containerTitle": "Science Teaching Resources",
-      "volume": null,
-      "issue": null,
-      "pages": null,
-      "publisher": "Example Education",
-      "edition": null,
-      "doi": null,
-      "url": "https://example.com/lesson",
-      "retrievalDate": null
+      "url": "https://www.youtube.com/watch?v=1zCuTL81FVU",
+      "retrievalDate": "2026-12-01"
     }
   ]
 }

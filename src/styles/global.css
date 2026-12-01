@@ -334,3 +334,19 @@ hr {
         padding: 1em;
     }
 }
+
+  .two-columns {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 2rem;
+  }
+
+  .left {
+    text-align: left;
+  }
+
+  .right {
+    text-align: right;
+  }

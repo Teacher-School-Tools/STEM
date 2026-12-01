@@ -1,0 +1,61 @@
+---
+const {
+  file,
+  label = "Download file",
+  filename,
+  description,
+} = Astro.props;
+
+const base = import.meta.env.BASE_URL;
+
+const filePath = `${base.replace(/\/$/, "")}/${file.replace(/^\//, "")}`;
+---
+
+<div class="download-container">
+  <a
+    class="download-link"
+    href={filePath}
+    download={filename || true}
+  >
+    <span class="download-icon">↓</span>
+    <span>{label}</span>
+  </a>
+
+  {description && (
+    <span class="download-description">
+      {description}
+    </span>
+  )}
+</div>
+
+<style>
+  .download-container {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin: 10px 0;
+  }
+
+  .download-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    color: #2563eb;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .download-link:hover {
+    text-decoration: underline;
+  }
+
+  .download-icon {
+    font-size: 1.2rem;
+  }
+
+  .download-description {
+    font-size: 0.85rem;
+    color: #666;
+  }
+</style>

@@ -33,7 +33,14 @@ function formatInitials(given: string = "") {
 
 function formatAuthor(author: any) {
   if (author.literal) return author.literal;
-  return `${author.family}, ${formatInitials(author.given)}`;
+
+  const family = author.family ?? "";
+  const initials = formatInitials(author.given ?? "");
+
+  if (!family) return initials;
+  if (!initials) return family;
+
+  return `${family}, ${initials}`;
 }
 
 function formatAuthors(authors: any[] = []) {
@@ -88,7 +95,7 @@ function formatReference(reference: any) {
   const date = formatDate(reference.date);
   const authorPrefix = authors ? `${escapeHTML(authors)} ` : "";
   const datePart = `${date}.`;
-  const title = escapeHTML(reference.title);
+  const title = escapeHTML(reference.title ?? "Untitled");
   const publisher = escapeHTML(reference.publisher);
   const url = reference.doi || reference.url;
   const link = url ? ` ${escapeHTML(url)}` : "";
@@ -121,7 +128,7 @@ function formatReference(reference: any) {
       return `${authorPrefix}${datePart} ${title}. ${italic(reference.containerTitle ?? "")}${reference.pages ? `, ${escapeHTML(reference.pages)}` : ""}.${link}`;
 
     case "video":
-      return `${authorPrefix}${datePart} ${italic(reference.title)} [Video]. ${publisher}.${link}`;
+      return `${authorPrefix}${datePart} ${italic(reference.title)} [Video]. ${reference.publisher ? escapeHTML(reference.publisher) : italic(reference.containerTitle ?? "")}.${link}`;
 
     case "dataset":
       return `${authorPrefix}${datePart} ${italic(reference.title)} [Data set]${reference.version ? ` (Version ${escapeHTML(reference.version)})` : ""}. ${publisher}.${link}`;
@@ -134,11 +141,19 @@ function formatReference(reference: any) {
 // Sort references alphabetically by author/title
 function sortReferences(references: any[]) {
   return [...references].sort((a, b) => {
-    const authorA = a.authors?.[0]?.family ||
-      a.authors?.[0]?.literal || a.title;
+    const authorA = String(
+      a.authors?.[0]?.family ??
+      a.authors?.[0]?.literal ??
+      a.title ??
+      ""
+    );
 
-    const authorB = b.authors?.[0]?.family ||
-      b.authors?.[0]?.literal || b.title;
+    const authorB = String(
+      b.authors?.[0]?.family ??
+      b.authors?.[0]?.literal ??
+      b.title ??
+      ""
+    );
 
     return authorA.localeCompare(authorB);
   });
