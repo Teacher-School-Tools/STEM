@@ -1,24 +1,22 @@
 ---
-import BaseHead from '../../components/BaseHead.astro';
-import { SITE_DESCRIPTION, SITE_TITLE } from '../../consts';
 import MainLayout from '../../layouts/MainLayout.astro';
-export const description = "TEMP"
+import ITR from "../../components/InTextReference.astro"
+export const description = "A lesson on identifying ionic and molecular compounds, and nomenclature rules."
 
 ---
 
 <!doctype html>
 <html lang="en">
 	<MainLayout>
-	<head>
-		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
-	</head>
-	<body>
-		<main>
 			<h1>Lesson 1</h1>
+			<h2>Ionic and Molecular Compounds Review and Nomenclature</h2>
 			<p>
-				
+				Preamble
+				Preamble
+				Preamble
+				Preamble
+				Preamble <ITR strand="B" referenceId='ref001'></ITR>
 			</p>
-		</main>
-	</body>
+			 
 	</MainLayout>
 </html>
