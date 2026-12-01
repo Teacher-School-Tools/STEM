@@ -1,0 +1,66 @@
+---
+import referencesData from "../components/references.json";
+
+interface Props {
+  strand: string;
+  referenceId: string;
+}
+
+const { strand, referenceId } = Astro.props;
+
+// Find the matching reference
+const reference = referencesData.references.find(
+  ref => ref.strand === strand && ref.id === referenceId
+);
+
+// Generate APA in-text author citation
+function formatInTextAuthors(authors: any[] = []) {
+  if (authors.length === 0) return "";
+
+  // Corporate author
+  if (authors[0].literal) {
+    return authors[0].literal;
+  }
+
+  // One author
+  if (authors.length === 1) {
+    return authors[0].family;
+  }
+
+  // Two authors
+  if (authors.length === 2) {
+    return `${authors[0].family} & ${authors[1].family}`;
+  }
+
+  // Three or more authors (APA 7)
+  return `${authors[0].family} et al.`;
+}
+
+// Format publication year
+function formatYear(date: any) {
+  return date?.year ?? "n.d.";
+}
+
+const citation = reference
+  ? `(${formatInTextAuthors(reference.authors)}${formatInTextAuthors(reference.authors) ? ", " : ""}${formatYear(reference.date)})`
+  : null;
+---
+
+{citation ? (
+  <span class="in-text-reference">{citation}</span>
+) : (
+  <span class="reference-error">
+    [Reference not found: {strand}/{referenceId}]
+  </span>
+)}
+
+<style>
+  .in-text-reference {
+    white-space: nowrap;
+  }
+
+  .reference-error {
+    color: #c0392b;
+    font-weight: 600;
+  }
+</style>
