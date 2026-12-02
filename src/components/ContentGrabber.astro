@@ -7,73 +7,133 @@ interface Props {
 
 const { dirIn } = Astro.props;
 
-// Normalize directory path
-const directory = dirIn.endsWith("/")
-  ? dirIn
-  : `${dirIn}/`;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 
-// Automatically discover pages and import their descriptions
+// Normalize dirIn so it is always relative to ../pages/
+const directory = dirIn
+  .replace(/\\/g, "/")
+  .replace(/^(\.\.\/pages\/|pages\/)+/, "")
+  .replace(/^\/+|\/+$/g, "");
+
+const targetDirectory = `../pages/${directory}/`;
+
+// Discover all Astro pages and their exported descriptions
 const pageFiles = import.meta.glob("../pages/**/*.astro", {
   eager: true,
   import: "description"
 });
 
-// Build page information
-const pages = Object.entries(pageFiles)
-  .filter(([path]) => {
-    // Only include pages directly inside the specified directory
-    const normalizedPath = path.replace(/\\/g, "/");
+// Normalize discovered paths
+const allPages = Object.entries(pageFiles).map(([path, description]) => ({
+  path: path.replace(/\\/g, "/"),
+  description
+}));
 
-    return (
-      normalizedPath.startsWith(`../pages${directory}`) &&
-      normalizedPath.slice(`../pages${directory}`.length).indexOf("/") === -1 &&
-      !normalizedPath.endsWith("/index.astro")
-    );
+interface PageItem {
+  title: string;
+  href: string;
+  description: string;
+  filename: string;
+}
+
+const items: PageItem[] = [];
+
+// ------------------------------------------
+// 1. Find individual Astro pages
+// ------------------------------------------
+
+for (const page of allPages) {
+  if (!page.path.startsWith(targetDirectory)) continue;
+
+  const relativePath = page.path.slice(targetDirectory.length);
+
+  // Only include files directly inside the target directory
+  if (relativePath.includes("/") || !relativePath.endsWith(".astro")) {
+    continue;
+  }
+
+  // Exclude index pages
+  if (relativePath === "index.astro") continue;
+
+  const filename = relativePath.replace(/\.astro$/, "");
+
+  const title = filename
+    .replace(/^\d+-/, "")
+    .replace(/-/g, " ")
+    .replace(/\b\w/g, char => char.toUpperCase());
+
+  items.push({
+    title,
+    href: `${directory}/${filename}`,
+    description: page.description ?? "Temporary description",
+    filename
+  });
+}
+
+// ------------------------------------------
+// 2. Find subdirectories containing index.astro
+// ------------------------------------------
+
+const folders = new Set<string>();
+
+for (const page of allPages) {
+  if (!page.path.startsWith(targetDirectory)) continue;
+
+  const relativePath = page.path.slice(targetDirectory.length);
+  const folder = relativePath.split("/")[0];
+
+  // Identify immediate subdirectories
+  if (relativePath.includes("/")) {
+    folders.add(folder);
+  }
+}
+
+for (const folder of folders) {
+  const indexPath = `${targetDirectory}${folder}/index.astro`;
+
+  // Find the directory's index page
+  const indexPage = allPages.find(page => page.path === indexPath);
+
+  if (!indexPage) continue;
+
+  const title = folder
+    .replace(/^\d+-/, "")
+    .replace(/-/g, " ")
+    .replace(/\b\w/g, char => char.toUpperCase());
+
+  items.push({
+    title,
+    href: `${directory}/${folder}`,
+    description: indexPage.description ?? "Temporary description",
+    filename: folder
+  });
+}
+
+// ------------------------------------------
+// 3. Sort pages and directories
+// ------------------------------------------
+
+items.sort((a, b) =>
+  a.filename.localeCompare(b.filename, undefined, {
+    numeric: true,
+    sensitivity: "base"
   })
-  .map(([path, description]) => {
-    // Extract filename
-    const filename = path.split("/").pop().replace(/\.astro$/, "");
-
-    // Generate readable title
-    const title = filename
-      .replace(/^\d+-/, "")
-      .replace(/-/g, " ")
-      .replace(/\b\w/g, char => char.toUpperCase());
-
-    // Generate page URL
-    const href = path
-      .replace("../pages/", "")
-      .replace(/\.astro$/, "");
-
-    return {
-      title,
-      href,
-      description: description ?? "Temporary description",
-      filename
-    };
-  })
-  // Sort alphanumerically
-  .sort((a, b) =>
-    a.filename.localeCompare(b.filename, undefined, {
-      numeric: true,
-      sensitivity: "base"
-    })
-  );
+);
 ---
 
 <MainLayout>
   <h1>Contents</h1>
 
   <div class="page-list">
-    {pages.map((page) => (
+    {items.map((item) => (
       <div class="page-item">
         <h2>
-          <a href={`${import.meta.env.BASE_URL.replace(/\/$/, "")}/${page.href}/`}>
-            {page.title}
+          <a href={`${base}/${item.href}/`}>
+            {item.title}
           </a>
         </h2>
 
-        <p>{page.description}</p>
+        <p>{item.description}</p>
       </div>
     ))}
   </div>
