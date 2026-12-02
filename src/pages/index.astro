@@ -20,14 +20,12 @@ const directories = Object.entries(pages)
             .replace("/src/pages/", "")
             .replace("/index.astro", "");
 
-        // Ignore root index page
-        if (!relativePath || relativePath === "index") {
+        // Only include immediate subdirectories
+        if (!relativePath || relativePath.includes("/")) {
             return null;
         }
 
         const name = relativePath
-            .split("/")
-            .pop()
             .replace(/^\d+-/, "");
 
         const href = base + "/" +
