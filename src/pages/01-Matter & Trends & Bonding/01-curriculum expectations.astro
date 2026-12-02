@@ -1,8 +1,10 @@
 ---
 import CurriculumExpectations from "../../components/CurriculumExpectations.astro"
-import MainLayout from "../../layouts/MainLayout.astro";
+import MainLayoutSub from "../../layouts/MainLayoutSub.astro";
 export const description = "An overview of the curriculum expectations from the Government of Ontario website."
 ---
-<MainLayout>
-<CurriculumExpectations strandIn="B"/>
-</MainLayout>
+<MainLayoutSub>
+<CurriculumExpectations 
+strandIn="B"
+expectationsIn="B2.4, B2.5, B2.6, B2.7, B3.4, B3.5, "/>
+</MainLayoutSub>
