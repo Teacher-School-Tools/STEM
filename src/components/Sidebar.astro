@@ -5,10 +5,8 @@ function normalizePath(path) {
     return path.replace(/\/+$/, "") || "/";
 }
 
-// Deployment prefix
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 
-// Remove deployment prefix from URL
 const localPath = normalizePath(
     currentPath.startsWith(base + "/")
         ? currentPath.substring(base.length)
@@ -47,36 +45,55 @@ const currentPage = allPages.find(page =>
     normalizePath(page.route) === localPath
 );
 
-// Check whether viewing the main index page
 const isMainIndex =
     currentPage?.filename === "index" &&
     currentPage?.directory === "/";
 
-// Determine current directory
 const currentDirectory = currentPage
     ? currentPage.directory
     : "/";
 
-// Populate sidebar
+// Determine which directory's contents should be displayed
+const rootDirectory = isMainIndex
+    ? "/"
+    : currentDirectory;
+
+// Find pages in the current directory and all descendants
 const sidebarPages = allPages
     .filter(page => {
-        // Main index: include all directory pages
         if (isMainIndex) {
             return page.route !== "/";
         }
 
-        // Other pages: include pages in the same directory
-        return page.directory === currentDirectory;
+        return (
+            page.directory === rootDirectory ||
+            page.directory.startsWith(rootDirectory + "/")
+        );
     })
     .map(page => {
         const numberMatch = page.filename.match(/^(\d+)-/);
 
+        // Calculate nesting depth
+        const relativeDirectory =
+            page.directory === rootDirectory
+                ? ""
+                : page.directory.substring(rootDirectory === "/"
+                    ? 1
+                    : rootDirectory.length + 1);
+
+        const depth = relativeDirectory
+            ? relativeDirectory.split("/").length
+            : 0;
+
         // Generate readable page names
         const name = page.filename === "index"
-            ? page.directory.split("/").filter(Boolean).pop()
+            ? page.directory.split("/")
+                .filter(Boolean)
+                .pop()
                 ?.replace(/^\d+-/, "")
                 .replace(/[-_]/g, " ")
-                .replace(/\b\w/g, char => char.toUpperCase()) || "Home"
+                .replace(/\b\w/g, char => char.toUpperCase())
+                || "Home"
             : page.filename
                 .replace(/^\d+-/, "")
                 .replace(/[-_]/g, " ")
@@ -89,13 +106,14 @@ const sidebarPages = allPages
                 ? Number(numberMatch[1])
                 : page.filename === "index" ? 0 : Infinity,
             directory: page.directory,
+            depth,
             active: page.route === localPath,
             isIndex: page.filename === "index"
         };
     })
     .sort((a, b) => {
-        // Group pages by directory on the main index
-        if (isMainIndex && a.directory !== b.directory) {
+        // Sort directories hierarchically
+        if (a.directory !== b.directory) {
             return a.directory.localeCompare(b.directory);
         }
 
@@ -132,6 +150,7 @@ const sidebarPages = allPages
                         "active": page.active
                     }
                 ]}
+                style={`--depth: ${page.depth}`}
             >
                 {page.name}
             </a>
@@ -151,13 +170,11 @@ const sidebarPages = allPages
 
     const STORAGE_KEY = "sidebarCollapsed";
 
-    // Read the state already restored by MainLayout
     const initiallyCollapsed =
         document.documentElement.classList.contains(
             "sidebar-initially-collapsed"
         );
 
-    // Synchronize the sidebar and grid
     sidebar?.classList.toggle("collapsed", initiallyCollapsed);
 
     mainContainer?.classList.toggle(
@@ -165,12 +182,10 @@ const sidebarPages = allPages
         initiallyCollapsed
     );
 
-    // Remove temporary initialization class
     document.documentElement.classList.remove(
         "sidebar-initially-collapsed"
     );
 
-    // Update accessibility information
     function updateToggle() {
         const collapsed =
             sidebar?.classList.contains("collapsed") ?? false;
@@ -186,20 +201,17 @@ const sidebarPages = allPages
         );
     }
 
-    // Toggle sidebar
     function toggleSidebar() {
         sidebar?.classList.toggle("collapsed");
 
         const collapsed =
             sidebar?.classList.contains("collapsed") ?? false;
 
-        // Update main layout grid
         mainContainer?.classList.toggle(
             "sidebar-collapsed",
             collapsed
         );
 
-        // Save state
         localStorage.setItem(
             STORAGE_KEY,
             String(collapsed)
@@ -208,10 +220,8 @@ const sidebarPages = allPages
         updateToggle();
     }
 
-    // Click anywhere on header
     sidebarToggle?.addEventListener("click", toggleSidebar);
 
-    // Keyboard accessibility
     sidebarToggle?.addEventListener("keydown", event => {
         if (event.key === "Enter" || event.key === " ") {
             event.preventDefault();
@@ -219,12 +229,10 @@ const sidebarPages = allPages
         }
     });
 
-    // Set initial accessibility state
     updateToggle();
 </script>
 
 <style>
-
 
 /* =========================================
    Sidebar
@@ -317,8 +325,6 @@ const sidebarPages = allPages
     background-color: #e4eef8;
 }
 
-/* Header title */
-
 .sidebar-title {
     font-size: 1.1rem;
     font-weight: bold;
@@ -331,8 +337,6 @@ const sidebarPages = allPages
         opacity 0.2s ease 0.3s,
         visibility 0s linear 0.3s;
 }
-
-/* Toggle symbol */
 
 .sidebar-toggle-arrow {
     display: flex;
@@ -370,7 +374,6 @@ const sidebarPages = allPages
 
     box-sizing: border-box;
 
-    /* Scroll only when navigation exceeds available height */
     overflow-x: hidden;
     overflow-y: auto;
 
@@ -381,8 +384,6 @@ const sidebarPages = allPages
 
     background: transparent;
 }
-
-/* WebKit scrollbar */
 
 .sidebar-nav::-webkit-scrollbar {
     width: 6px;
@@ -401,13 +402,17 @@ const sidebarPages = allPages
     background-color: #8299b3;
 }
 
-/* Navigation links */
+/* =========================================
+   Navigation Links
+========================================= */
 
 .sidebar-link {
     display: block;
 
     width: 100%;
-    padding: 10px 12px;
+
+    /* Indent according to directory depth */
+    padding: 10px 12px 10px calc(12px + var(--depth, 0) * 18px);
 
     flex-shrink: 0;
 
@@ -435,14 +440,10 @@ const sidebarPages = allPages
     background-color: #dce8f5;
 }
 
-/* Active page */
-
 .sidebar-link.active {
     background-color: #c9dced;
     font-weight: bold;
 }
-
-/* Directory index pages */
 
 .sidebar-link.index-page {
     font-weight: bold;
@@ -466,8 +467,6 @@ const sidebarPages = allPages
     background-color: aliceblue;
 }
 
-/* Collapsed header */
-
 .sidebar.collapsed .sidebar-header {
     justify-content: center;
     align-items: flex-start;
@@ -481,8 +480,6 @@ const sidebarPages = allPages
     flex: 0 0 45px;
 }
 
-/* Hide header title immediately */
-
 .sidebar.collapsed .sidebar-title {
     display: none;
 
@@ -491,8 +488,6 @@ const sidebarPages = allPages
 
     transition: none;
 }
-
-/* Hide navigation text immediately */
 
 .sidebar.collapsed .sidebar-link,
 .sidebar.collapsed .sidebar-nav p {
@@ -503,13 +498,9 @@ const sidebarPages = allPages
     transition: none;
 }
 
-/* Disable scrolling when collapsed */
-
 .sidebar.collapsed .sidebar-nav {
     overflow: hidden;
 }
-
-/* Keep toggle symbol visible */
 
 .sidebar.collapsed .sidebar-toggle-arrow {
     display: flex;
@@ -580,7 +571,5 @@ const sidebarPages = allPages
 
     background-color: aliceblue;
 }
-
-
 
 </style>

@@ -3,13 +3,17 @@ import MainLayout from "../layouts/MainLayout.astro";
 
 interface Props {
   dirIn: string;
+  crawlSubdirs?: boolean;
 }
 
-const { dirIn } = Astro.props;
+const {
+  dirIn,
+  crawlSubdirs = false
+} = Astro.props;
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 
-// Normalize dirIn so it is always relative to ../pages/
+// Normalize input directory
 const directory = dirIn
   .replace(/\\/g, "/")
   .replace(/^(\.\.\/pages\/|pages\/)+/, "")
@@ -17,7 +21,7 @@ const directory = dirIn
 
 const targetDirectory = `../pages/${directory}/`;
 
-// Discover all Astro pages and their exported descriptions
+// Discover all Astro pages
 const pageFiles = import.meta.glob("../pages/**/*.astro", {
   eager: true,
   import: "description"
@@ -33,100 +37,144 @@ interface PageItem {
   title: string;
   href: string;
   description: string;
-  filename: string;
+  sortKey: string;
+  depth: number;
 }
 
 const items: PageItem[] = [];
 
 // ------------------------------------------
-// 1. Find individual Astro pages
+// Helper: Format titles
+// ------------------------------------------
+
+function formatTitle(name: string) {
+  return name
+    .replace(/^\d+-/, "")
+    .replace(/-/g, " ")
+    .replace(/\b\w/g, char => char.toUpperCase());
+}
+
+// ------------------------------------------
+// 1. Process all discovered pages
 // ------------------------------------------
 
 for (const page of allPages) {
+
+  // Only consider pages inside the requested directory
   if (!page.path.startsWith(targetDirectory)) continue;
 
   const relativePath = page.path.slice(targetDirectory.length);
 
-  // Only include files directly inside the target directory
-  if (relativePath.includes("/") || !relativePath.endsWith(".astro")) {
+  if (!relativePath.endsWith(".astro")) continue;
+
+  const parts = relativePath.split("/");
+  const filename = parts[parts.length - 1].replace(/\.astro$/, "");
+
+  const isIndex = filename === "index";
+  const folderParts = parts.slice(0, -1);
+
+  // ------------------------------------------
+  // 2. Handle root index
+  // ------------------------------------------
+
+  if (parts.length === 1 && isIndex) {
     continue;
   }
 
-  // Exclude index pages
-  if (relativePath === "index.astro") continue;
+  // ------------------------------------------
+  // 3. Handle individual pages
+  // ------------------------------------------
 
-  const filename = relativePath.replace(/\.astro$/, "");
+  if (!isIndex) {
 
-  const title = filename
-    .replace(/^\d+-/, "")
-    .replace(/-/g, " ")
-    .replace(/\b\w/g, char => char.toUpperCase());
+    // Without crawling, only show files directly
+    // inside the requested directory.
+    if (!crawlSubdirs && parts.length !== 1) {
+      continue;
+    }
 
-  items.push({
-    title,
-    href: `${directory}/${filename}`,
-    description: page.description ?? "Temporary description",
-    filename
-  });
-}
+    items.push({
+      title: formatTitle(filename),
 
-// ------------------------------------------
-// 2. Find subdirectories containing index.astro
-// ------------------------------------------
+      href: `${directory}/${parts
+        .map(part => part.replace(/\.astro$/, ""))
+        .join("/")}`,
 
-const folders = new Set<string>();
+      description: page.description ?? "Temporary description",
 
-for (const page of allPages) {
-  if (!page.path.startsWith(targetDirectory)) continue;
+      // Used for hierarchical numerical sorting
+      sortKey: parts
+        .map(part => part.replace(/\.astro$/, ""))
+        .join("/"),
 
-  const relativePath = page.path.slice(targetDirectory.length);
-  const folder = relativePath.split("/")[0];
+      depth: parts.length - 1
+    });
 
-  // Identify immediate subdirectories
-  if (relativePath.includes("/")) {
-    folders.add(folder);
+    continue;
+  }
+
+  // ------------------------------------------
+  // 4. Handle directory index pages
+  // ------------------------------------------
+
+  if (isIndex) {
+
+    // Without crawling, only show immediate subdirectories.
+    if (!crawlSubdirs && folderParts.length !== 1) {
+      continue;
+    }
+
+    const folder = folderParts[folderParts.length - 1];
+
+    items.push({
+      title: formatTitle(folder),
+
+      href: `${directory}/${folderParts.join("/")}`,
+
+      description: page.description ?? "Temporary description",
+
+      // Directory appears before its child pages
+      sortKey: folderParts.join("/"),
+
+      depth: folderParts.length - 1
+    });
   }
 }
 
-for (const folder of folders) {
-  const indexPath = `${targetDirectory}${folder}/index.astro`;
-
-  // Find the directory's index page
-  const indexPage = allPages.find(page => page.path === indexPath);
-
-  if (!indexPage) continue;
-
-  const title = folder
-    .replace(/^\d+-/, "")
-    .replace(/-/g, " ")
-    .replace(/\b\w/g, char => char.toUpperCase());
-
-  items.push({
-    title,
-    href: `${directory}/${folder}`,
-    description: indexPage.description ?? "Temporary description",
-    filename: folder
-  });
-}
-
 // ------------------------------------------
-// 3. Sort pages and directories
+// 5. Remove duplicate entries
 // ------------------------------------------
 
-items.sort((a, b) =>
-  a.filename.localeCompare(b.filename, undefined, {
-    numeric: true,
-    sensitivity: "base"
-  })
+const uniqueItems = Array.from(
+  new Map(items.map(item => [item.href, item])).values()
 );
+
+// ------------------------------------------
+// 6. Sort hierarchically
+// ------------------------------------------
+
+uniqueItems.sort((a, b) =>
+  a.sortKey.localeCompare(
+    b.sortKey,
+    undefined,
+    {
+      numeric: true,
+      sensitivity: "base"
+    }
+  )
+);
+
 ---
 
 <MainLayout>
   <h1>Contents</h1>
 
   <div class="page-list">
-    {items.map((item) => (
-      <div class="page-item">
+    {uniqueItems.map((item) => (
+      <div
+        class="page-item"
+        style={`--depth: ${item.depth}`}
+      >
         <h2>
           <a href={`${base}/${item.href}/`}>
             {item.title}
@@ -148,6 +196,7 @@ items.sort((a, b) =>
 
   .page-item {
     padding-bottom: 1rem;
+    padding-left: calc(var(--depth) * 1.5rem);
     border-bottom: 1px solid #ddd;
   }
 
