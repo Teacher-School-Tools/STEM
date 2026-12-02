@@ -350,3 +350,41 @@ hr {
   .right {
     text-align: right;
   }
+
+.glossary-term {
+    position: relative;
+    display: inline-block;
+    color: #2563eb;
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    text-underline-offset: 3px;
+    cursor: pointer;
+}
+
+.glossary-tooltip {
+    visibility: hidden;
+    opacity: 0;
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: 280px;
+    padding: 10px 12px;
+    background: #1f2937;
+    color: white;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    text-decoration: none;
+    z-index: 100;
+    pointer-events: none;
+    transition: opacity 0.15s ease;
+    font-weight: normal;
+}
+
+.glossary-term:hover .glossary-tooltip,
+.glossary-term:focus-visible .glossary-tooltip {
+    visibility: visible;
+    opacity: 1;
+}
