@@ -1,11 +1,47 @@
 ---
 const currentPath = decodeURIComponent(Astro.url.pathname);
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+
+// =========================================
+// Path Utilities
+// =========================================
 
 function normalizePath(path) {
     return path.replace(/\/+$/, "") || "/";
 }
 
-const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+function getNumber(value) {
+    const match = value?.match(/^(\d+)-/);
+    return match ? Number(match[1]) : Infinity;
+}
+
+function getDisplayName(value) {
+    return value
+        ?.replace(/^\d+-/, "")
+        .replace(/[-_]/g, " ")
+        .replace(/\b\w/g, char => char.toUpperCase());
+}
+
+function getParentDirectory(directory) {
+    if (directory === "/") return null;
+
+    return normalizePath(
+        directory.substring(0, directory.lastIndexOf("/")) || "/"
+    );
+}
+
+function getDepth(relativeDirectory, isIndex) {
+    const depth = relativeDirectory
+        .split("/")
+        .filter(Boolean)
+        .length;
+
+    return isIndex ? Math.max(0, depth - 1) : depth;
+}
+
+// =========================================
+// Current Page
+// =========================================
 
 const localPath = normalizePath(
     currentPath.startsWith(base + "/")
@@ -13,18 +49,14 @@ const localPath = normalizePath(
         : currentPath
 );
 
-// Extract numerical prefix
-function getNumber(value) {
-    const match = value?.match(/^(\d+)-/);
-    return match ? Number(match[1]) : Infinity;
-}
+// =========================================
+// Discover Astro Pages
+// =========================================
 
-// Discover all Astro pages
 const pageFiles = Object.keys(
     import.meta.glob("../pages/**/*.astro")
 ).map(path => path.replace(/\\/g, "/"));
 
-// Convert files into page objects
 const allPages = pageFiles.map(path => {
     const relativePath = path
         .replace("../pages/", "")
@@ -33,125 +65,142 @@ const allPages = pageFiles.map(path => {
     const parts = relativePath.split("/");
     const filename = parts.pop();
 
-    const directory = "/" + parts.join("/");
+    const directory = normalizePath("/" + parts.join("/"));
 
-    const route = filename === "index"
-        ? directory
-        : directory + "/" + filename;
+    const route = normalizePath(
+        filename === "index"
+            ? directory
+            : `${directory}/${filename}`
+    );
 
     return {
         filename,
-        directory: normalizePath(directory),
-        route: normalizePath(route)
+        directory,
+        route
     };
 });
 
-// Find current page
-const currentPage = allPages.find(page =>
-    page.route === localPath
+// =========================================
+// Determine Current Directory
+// =========================================
+
+const currentPage = allPages.find(
+    page => page.route === localPath
 );
 
 const isMainIndex =
     currentPage?.filename === "index" &&
     currentPage?.directory === "/";
 
-const currentDirectory = currentPage
-    ? currentPage.directory
-    : "/";
+const currentDirectory = currentPage?.directory ?? "/";
+const rootDirectory = isMainIndex ? "/" : currentDirectory;
+const parentDirectory = getParentDirectory(currentDirectory);
 
-const rootDirectory = isMainIndex
-    ? "/"
-    : currentDirectory;
+// =========================================
+// Sidebar Filtering
+// =========================================
 
-// Generate sidebar entries
-const sidebarPages = allPages
-    .filter(page => {
-        if (isMainIndex) {
-            return page.route !== "/";
-        }
+function isParentIndex(page) {
+    return (
+        page.filename === "index" &&
+        page.directory === parentDirectory &&
+        parentDirectory !== null
+    );
+}
 
-        return (
-            page.directory === rootDirectory ||
-            page.directory.startsWith(rootDirectory + "/")
-        );
-    })
-    .map(page => {
-        const relativeDirectory =
-            page.directory === rootDirectory
-                ? ""
-                : page.directory.substring(
-                    rootDirectory === "/"
-                        ? 1
-                        : rootDirectory.length + 1
-                );
+function isInCurrentTree(page) {
+    return (
+        page.directory === rootDirectory ||
+        page.directory.startsWith(rootDirectory + "/")
+    );
+}
 
-        const depth = page.filename === "index"
-            ? Math.max(0, relativeDirectory.split("/").filter(Boolean).length - 1)
-            : relativeDirectory
-                ? relativeDirectory.split("/").length
-                : 0;
+function shouldIncludePage(page) {
+    if (isMainIndex) {
+        return page.route !== "/";
+    }
 
-        const name = page.filename === "index"
-            ? page.directory.split("/")
-                .filter(Boolean)
-                .pop()
-                ?.replace(/^\d+-/, "")
-                .replace(/[-_]/g, " ")
-                .replace(/\b\w/g, char => char.toUpperCase())
-                || "Home"
-            : page.filename
-                .replace(/^\d+-/, "")
-                .replace(/[-_]/g, " ")
-                .replace(/\b\w/g, char => char.toUpperCase());
+    return isParentIndex(page) || isInCurrentTree(page);
+}
 
-        // Build a hierarchical sorting key.
-        // A directory is sorted using its own numerical prefix,
-        // exactly like a file in its parent directory.
-        const relativeParts = relativeDirectory
-            ? relativeDirectory.split("/")
-            : [];
+// =========================================
+// Sidebar Entry Generation
+// =========================================
 
-        const sortingKey = [
-            ...relativeParts.map(part => getNumber(part)),
-            page.filename === "index"
-                ? 0
-                : getNumber(page.filename)
-        ];
+function getSortingKey(page, relativeDirectory, parent) {
+    if (parent) return [-1];
 
-        return {
-            filename: page.filename,
-            name,
-            href: base + page.route,
-            directory: page.directory,
-            depth,
-            sortingKey,
-            active: page.route === localPath,
-            isIndex: page.filename === "index"
-        };
-    });
+    const directoryParts = relativeDirectory
+        ? relativeDirectory.split("/")
+        : [];
 
-// Compare hierarchical sorting keys
-sidebarPages.sort((a, b) => {
+    return [
+        ...directoryParts.map(getNumber),
+        page.filename === "index"
+            ? 0
+            : getNumber(page.filename)
+    ];
+}
+
+function createSidebarEntry(page) {
+    const parent = isParentIndex(page);
+
+    const relativeDirectory =
+        page.directory === rootDirectory
+            ? ""
+            : page.directory.substring(
+                rootDirectory === "/"
+                    ? 1
+                    : rootDirectory.length + 1
+            );
+
+    const isIndex = page.filename === "index";
+
+    const name = isIndex
+        ? getDisplayName(
+            page.directory.split("/").filter(Boolean).pop()
+        ) || "Home"
+        : getDisplayName(page.filename);
+
+    return {
+        name: parent ? `← ${name}` : name,
+        href: base + page.route,
+        directory: page.directory,
+        depth: parent ? 0 : getDepth(relativeDirectory, isIndex),
+        sortingKey: getSortingKey(page, relativeDirectory, parent),
+        active: page.route === localPath,
+        isIndex,
+        isParentIndex: parent
+    };
+}
+
+// =========================================
+// Sorting
+// =========================================
+
+function compareSortingKeys(a, b) {
     const length = Math.min(
-        a.sortingKey.length,
-        b.sortingKey.length
+        a.length,
+        b.length
     );
 
     for (let i = 0; i < length; i++) {
-        if (a.sortingKey[i] !== b.sortingKey[i]) {
-            return a.sortingKey[i] - b.sortingKey[i];
+        if (a[i] !== b[i]) {
+            return a[i] - b[i];
         }
     }
 
-    // Parent entry before its children
-    if (a.sortingKey.length !== b.sortingKey.length) {
-        return a.sortingKey.length - b.sortingKey.length;
-    }
+    return a.length - b.length;
+}
 
-    return a.name.localeCompare(b.name);
-});
+const sidebarPages = allPages
+    .filter(shouldIncludePage)
+    .map(createSidebarEntry)
+    .sort((a, b) =>
+        compareSortingKeys(a.sortingKey, b.sortingKey) ||
+        a.name.localeCompare(b.name)
+    );
 ---
-
 
 <aside class="sidebar" id="sidebar">
 
@@ -175,7 +224,8 @@ sidebarPages.sort((a, b) => {
                     "sidebar-link",
                     {
                         "index-page": page.isIndex,
-                        "active": page.active
+                        "active": page.active,
+                        "parent-page": page.isParentIndex
                     }
                 ]}
                 style={`--depth: ${page.depth}`}
@@ -198,6 +248,10 @@ sidebarPages.sort((a, b) => {
 
     const STORAGE_KEY = "sidebarCollapsed";
 
+    // =========================================
+    // Initial State
+    // =========================================
+
     const initiallyCollapsed =
         document.documentElement.classList.contains(
             "sidebar-initially-collapsed"
@@ -213,6 +267,10 @@ sidebarPages.sort((a, b) => {
     document.documentElement.classList.remove(
         "sidebar-initially-collapsed"
     );
+
+    // =========================================
+    // Toggle Functions
+    // =========================================
 
     function updateToggle() {
         const collapsed =
@@ -248,6 +306,10 @@ sidebarPages.sort((a, b) => {
         updateToggle();
     }
 
+    // =========================================
+    // Event Listeners
+    // =========================================
+
     sidebarToggle?.addEventListener("click", toggleSidebar);
 
     sidebarToggle?.addEventListener("keydown", event => {
@@ -269,7 +331,6 @@ sidebarPages.sort((a, b) => {
 .sidebar {
     display: flex;
     flex-direction: column;
-
     position: relative;
 
     width: 260px;
@@ -297,7 +358,6 @@ sidebarPages.sort((a, b) => {
     width: 44px;
     min-width: 44px;
     max-width: 44px;
-
     transition: none;
 }
 
@@ -335,14 +395,12 @@ sidebarPages.sort((a, b) => {
     height: 45px;
     min-height: 45px;
     max-height: 45px;
-
     flex: 0 0 45px;
 
     padding: 12px;
     box-sizing: border-box;
 
     background: transparent;
-
     cursor: pointer;
     user-select: none;
 
@@ -393,7 +451,6 @@ sidebarPages.sort((a, b) => {
     align-items: stretch;
 
     width: 100%;
-
     flex: 1 1 0;
     min-height: 0;
 
@@ -436,14 +493,11 @@ sidebarPages.sort((a, b) => {
 
 .sidebar-link {
     display: block;
-
     width: 100%;
 
-    /* Indent according to directory depth */
     padding: 10px 12px 10px calc(12px + var(--depth, 0) * 18px);
 
     flex-shrink: 0;
-
     box-sizing: border-box;
 
     color: #333;
@@ -478,6 +532,17 @@ sidebarPages.sort((a, b) => {
 }
 
 /* =========================================
+   Parent Directory Link
+========================================= */
+
+.sidebar-link.parent-page {
+    font-weight: bold;
+    border-bottom: 1px solid #c9dced;
+    border-radius: 0;
+    margin-bottom: 5px;
+}
+
+/* =========================================
    Collapsed Sidebar
 ========================================= */
 
@@ -491,7 +556,6 @@ sidebarPages.sort((a, b) => {
     max-height: 100%;
 
     overflow: hidden;
-
     background-color: aliceblue;
 }
 
@@ -504,16 +568,13 @@ sidebarPages.sort((a, b) => {
     min-height: 45px;
 
     padding: 10px 0 0;
-
     flex: 0 0 45px;
 }
 
 .sidebar.collapsed .sidebar-title {
     display: none;
-
     opacity: 0;
     visibility: hidden;
-
     transition: none;
 }
 
@@ -522,7 +583,6 @@ sidebarPages.sort((a, b) => {
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
-
     transition: none;
 }
 
@@ -532,7 +592,6 @@ sidebarPages.sort((a, b) => {
 
 .sidebar.collapsed .sidebar-toggle-arrow {
     display: flex;
-
     justify-content: center;
     align-items: center;
 
@@ -555,7 +614,6 @@ sidebarPages.sort((a, b) => {
 .sidebar:not(.collapsed) {
     width: 260px;
     min-width: 260px;
-
     background-color: aliceblue;
 }
 
@@ -596,7 +654,6 @@ sidebarPages.sort((a, b) => {
     min-height: 0;
 
     overflow: hidden;
-
     background-color: aliceblue;
 }
 
