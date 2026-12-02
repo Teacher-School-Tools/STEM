@@ -13,6 +13,12 @@ const localPath = normalizePath(
         : currentPath
 );
 
+// Extract numerical prefix
+function getNumber(value) {
+    const match = value?.match(/^(\d+)-/);
+    return match ? Number(match[1]) : Infinity;
+}
+
 // Discover all Astro pages
 const pageFiles = Object.keys(
     import.meta.glob("../pages/**/*.astro")
@@ -42,7 +48,7 @@ const allPages = pageFiles.map(path => {
 
 // Find current page
 const currentPage = allPages.find(page =>
-    normalizePath(page.route) === localPath
+    page.route === localPath
 );
 
 const isMainIndex =
@@ -53,12 +59,11 @@ const currentDirectory = currentPage
     ? currentPage.directory
     : "/";
 
-// Determine which directory's contents should be displayed
 const rootDirectory = isMainIndex
     ? "/"
     : currentDirectory;
 
-// Find pages in the current directory and all descendants
+// Generate sidebar entries
 const sidebarPages = allPages
     .filter(page => {
         if (isMainIndex) {
@@ -71,21 +76,21 @@ const sidebarPages = allPages
         );
     })
     .map(page => {
-        const numberMatch = page.filename.match(/^(\d+)-/);
-
-        // Calculate nesting depth
         const relativeDirectory =
             page.directory === rootDirectory
                 ? ""
-                : page.directory.substring(rootDirectory === "/"
-                    ? 1
-                    : rootDirectory.length + 1);
+                : page.directory.substring(
+                    rootDirectory === "/"
+                        ? 1
+                        : rootDirectory.length + 1
+                );
 
-        const depth = relativeDirectory
-            ? relativeDirectory.split("/").length
-            : 0;
+        const depth = page.filename === "index"
+            ? Math.max(0, relativeDirectory.split("/").filter(Boolean).length - 1)
+            : relativeDirectory
+                ? relativeDirectory.split("/").length
+                : 0;
 
-        // Generate readable page names
         const name = page.filename === "index"
             ? page.directory.split("/")
                 .filter(Boolean)
@@ -99,31 +104,54 @@ const sidebarPages = allPages
                 .replace(/[-_]/g, " ")
                 .replace(/\b\w/g, char => char.toUpperCase());
 
+        // Build a hierarchical sorting key.
+        // A directory is sorted using its own numerical prefix,
+        // exactly like a file in its parent directory.
+        const relativeParts = relativeDirectory
+            ? relativeDirectory.split("/")
+            : [];
+
+        const sortingKey = [
+            ...relativeParts.map(part => getNumber(part)),
+            page.filename === "index"
+                ? 0
+                : getNumber(page.filename)
+        ];
+
         return {
+            filename: page.filename,
             name,
             href: base + page.route,
-            order: numberMatch
-                ? Number(numberMatch[1])
-                : page.filename === "index" ? 0 : Infinity,
             directory: page.directory,
             depth,
+            sortingKey,
             active: page.route === localPath,
             isIndex: page.filename === "index"
         };
-    })
-    .sort((a, b) => {
-        // Sort directories hierarchically
-        if (a.directory !== b.directory) {
-            return a.directory.localeCompare(b.directory);
-        }
-
-        if (a.order !== b.order) {
-            return a.order - b.order;
-        }
-
-        return a.name.localeCompare(b.name);
     });
+
+// Compare hierarchical sorting keys
+sidebarPages.sort((a, b) => {
+    const length = Math.min(
+        a.sortingKey.length,
+        b.sortingKey.length
+    );
+
+    for (let i = 0; i < length; i++) {
+        if (a.sortingKey[i] !== b.sortingKey[i]) {
+            return a.sortingKey[i] - b.sortingKey[i];
+        }
+    }
+
+    // Parent entry before its children
+    if (a.sortingKey.length !== b.sortingKey.length) {
+        return a.sortingKey.length - b.sortingKey.length;
+    }
+
+    return a.name.localeCompare(b.name);
+});
 ---
+
 
 <aside class="sidebar" id="sidebar">
 
