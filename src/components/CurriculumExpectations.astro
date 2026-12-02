@@ -63,17 +63,15 @@ const filteredStrands = strandsToDisplay.map(([strandCode, strand]) => {
 ---
 
 <main>
-    <h1>Curriculum Expectations</h1>
-
     {filteredStrands.map(strand => (
         <div class="strand">
-            <h2>Category {strand.code}: {strand.description}</h2>
+            <h3>Category {strand.code}: {strand.description}</h3>
 
             {strand.expectations.map(expectation => (
                 <div class="expectation-group">
-                    <h3>
+                    <h4>
                         {expectation.code} : {expectation.description}
-                    </h3>
+                    </h4>
 
                     <ul>
                         {expectation.specificExpectations.map(([specificCode, description]) => (
