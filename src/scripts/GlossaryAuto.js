@@ -1,0 +1,149 @@
+import glossaryText from "../components/glossary.txt?raw";
+
+// Parse glossary file
+const glossary = glossaryText
+    .split("\n")
+    .map(line => {
+        const [term, ...definition] = line.split("|");
+
+        return {
+            term: term?.trim(),
+            definition: definition.join("|").trim()
+        };
+    })
+    .filter(entry => entry.term && entry.definition);
+
+// Sort longest terms first to prioritize multi-word matches
+glossary.sort((a, b) => b.term.length - a.term.length);
+
+// Escape regex special characters
+function escapeRegex(term) {
+    return term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+// Create matching regex
+const glossaryRegex = new RegExp(
+    `(?<![\\p{L}\\p{N}_])(${glossary
+        .map(entry => escapeRegex(entry.term))
+        .join("|")})(?![\\p{L}\\p{N}_])`,
+    "giu"
+);
+
+// Look up definition
+function getDefinition(term) {
+    return glossary.find(
+        entry => entry.term.toLowerCase() === term.toLowerCase()
+    )?.definition;
+}
+
+// Process text nodes
+function processTextNode(node) {
+    const text = node.textContent;
+
+    if (!text || !glossaryRegex.test(text)) {
+        glossaryRegex.lastIndex = 0;
+        return;
+    }
+
+    glossaryRegex.lastIndex = 0;
+
+    const fragment = document.createDocumentFragment();
+    let lastIndex = 0;
+
+    for (const match of text.matchAll(glossaryRegex)) {
+        const index = match.index;
+        const matchedTerm = match[0];
+
+        // Add preceding text
+        if (index > lastIndex) {
+            fragment.appendChild(
+                document.createTextNode(text.slice(lastIndex, index))
+            );
+        }
+
+        // Create glossary element
+        const definition = getDefinition(matchedTerm);
+
+        const span = document.createElement("span");
+        span.className = "glossary-term";
+        span.textContent = matchedTerm;
+        span.title = definition;
+
+        span.setAttribute("tabindex", "0");
+        span.setAttribute("role", "term");
+        span.setAttribute("aria-label", `${matchedTerm}: ${definition}`);
+
+        // Add definition tooltip
+        const tooltip = document.createElement("span");
+        tooltip.className = "glossary-tooltip";
+        tooltip.textContent = definition;
+
+        span.appendChild(tooltip);
+
+        fragment.appendChild(span);
+
+        lastIndex = index + matchedTerm.length;
+    }
+
+    // Add remaining text
+    if (lastIndex < text.length) {
+        fragment.appendChild(
+            document.createTextNode(text.slice(lastIndex))
+        );
+    }
+
+    node.parentNode.replaceChild(fragment, node);
+}
+
+// Traverse webpage and process text nodes
+function processElement(element) {
+    const walker = document.createTreeWalker(
+        element,
+        NodeFilter.SHOW_TEXT,
+        {
+            acceptNode(node) {
+                const parent = node.parentElement;
+
+                if (!parent || !node.textContent.trim()) {
+                    return NodeFilter.FILTER_REJECT;
+                }
+
+                // Only process text within <p> and <li> elements
+                if (!parent.closest("p, li")) {
+                    return NodeFilter.FILTER_REJECT;
+                }
+
+                // Ignore elements that should not be modified
+                if (parent.closest(
+                    "script, style, textarea, input, code, pre, " +
+                    "button, a, .glossary-term, .glossary-tooltip, " +
+                    "[contenteditable='true']"
+                )) {
+                    return NodeFilter.FILTER_REJECT;
+                }
+
+                return NodeFilter.FILTER_ACCEPT;
+            }
+        }
+    );
+
+    const nodes = [];
+
+    while (walker.nextNode()) {
+        nodes.push(walker.currentNode);
+    }
+
+    nodes.forEach(processTextNode);
+}
+
+// Initialize
+function initializeGlossary() {
+    processElement(document.body);
+}
+
+// Run after page loads
+if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initializeGlossary);
+} else {
+    initializeGlossary();
+}
