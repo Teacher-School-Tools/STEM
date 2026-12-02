@@ -1,16 +1,12 @@
 ---
-import BaseHead from '../components/BaseHead.astro';
-import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
-import GT from "../components/GlossaryTerm.astro";
-import glossaryText from '../components/glossary.txt?raw';
-
-import course from "../components/curriculum_expectations.json"
+import course from "../components/curriculum_expectations.json";
 
 interface Props {
     strandIn: string;
+    expectationsIn?: string;
 }
 
-const { strandIn } = Astro.props;
+const { strandIn, expectationsIn } = Astro.props;
 
 interface Expectation {
     description: string;
@@ -24,118 +20,70 @@ interface Strand {
 
 const strand_all: Record<string, Strand> = course.strands;
 
-const strand = strand_all[strandIn];
+// Parse specific expectations
+const selectedExpectations = expectationsIn
+    ? expectationsIn.split(",").map(code => code.trim()).filter(Boolean)
+    : null;
 
-// Extract glossary terms
-const glossaryTerms = glossaryText
-  .split("\n")
-  .map(line => line.split("|")[0].trim())
-  .filter(term => term.length > 0);
-
-// Sort longest terms first to prioritize multi-word matches
-const sortedTerms = [...glossaryTerms].sort(
-  (a, b) => b.length - a.length
-);
-
-// Escape special regex characters
-const escapeRegex = (term: string) =>
-  term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-
-// Create regex to identify glossary terms
-const glossaryRegex = sortedTerms.length
-  ? new RegExp(
-      `(?<![\\p{L}\\p{N}_])(${sortedTerms.map(escapeRegex).join("|")})(?![\\p{L}\\p{N}_])`,
-      "giu"
+// Determine which strands to display
+const strandsToDisplay = selectedExpectations
+    ? Object.entries(strand_all).filter(([strandCode]) =>
+        selectedExpectations.some(code => code.startsWith(strandCode))
     )
-  : null;
+    : [[strandIn, strand_all[strandIn]]] as [string, Strand][];
 
-// Split description into regular text and glossary terms
-function parseDescription(description: string) {
-  if (!glossaryRegex) {
-    return [{ text: description, isTerm: false }];
-  }
+// Filter expectations
+const filteredStrands = strandsToDisplay.map(([strandCode, strand]) => {
+    const filteredExpectations = Object.entries(strand)
+        .filter(([key]) => key !== "description")
+        .map(([expectationCode, expectation]) => {
+            const specificExpectations = Object.entries(expectation)
+                .filter(([key]) =>
+                    key !== "description" &&
+                    (!selectedExpectations ||
+                        selectedExpectations.includes(key))
+                );
 
-  const segments = [];
-  let lastIndex = 0;
+            return {
+                code: expectationCode,
+                description: expectation.description,
+                specificExpectations
+            };
+        })
+        .filter(expectation =>
+            !selectedExpectations || expectation.specificExpectations.length > 0
+        );
 
-  for (const match of description.matchAll(glossaryRegex)) {
-    const index = match.index!;
-
-    // Add text preceding the glossary term
-    if (index > lastIndex) {
-      segments.push({
-        text: description.slice(lastIndex, index),
-        isTerm: false
-      });
-    }
-
-    // Add glossary term
-    segments.push({
-      text: match[0],
-      isTerm: true
-    });
-
-    lastIndex = index + match[0].length;
-  }
-
-  // Add remaining text
-  if (lastIndex < description.length) {
-    segments.push({
-      text: description.slice(lastIndex),
-      isTerm: false
-    });
-  }
-
-  return segments;
-}
+    return {
+        code: strandCode,
+        description: strand.description,
+        expectations: filteredExpectations
+    };
+});
 ---
 
-<!doctype html>
-<html lang="en">
-	<head>
-		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
-	</head>
-	<body>
-		<main>
-			<h1>Curriculum Expectations</h1>
-			<p>
-				
-<div class="strand">
-  <h2>Category {strandIn}: {strand.description}</h2>
+<main>
+    <h1>Curriculum Expectations</h1>
 
-  {Object.entries(strand)
-    .filter(([key]) => key !== "description")
-    .map(([expectationCode, expectation]) => (
-      <div class="expectation-group">
+    {filteredStrands.map(strand => (
+        <div class="strand">
+            <h2>Category {strand.code}: {strand.description}</h2>
 
-        <h3>
-          {expectationCode} : {expectation.description}
-        </h3>
+            {strand.expectations.map(expectation => (
+                <div class="expectation-group">
+                    <h3>
+                        {expectation.code} : {expectation.description}
+                    </h3>
 
-        <ul>
-          {Object.entries(expectation)
-            .filter(([key]) => key !== "description")
-            .map(([specificCode, description]) => (
-              <li>
-                <strong>{specificCode}</strong> : {parseDescription(description).map(segment =>
-                  segment.isTerm ? (
-                    <GT
-                      term={segment.text}
-                    />
-                  ):(
-                    segment.text
-                  )
-                )}
-
-                
-              </li>
+                    <ul>
+                        {expectation.specificExpectations.map(([specificCode, description]) => (
+                            <li>
+                                <strong>{specificCode}</strong> : {description}
+                            </li>
+                        ))}
+                    </ul>
+                </div>
             ))}
-        </ul>
-
-      </div>
+        </div>
     ))}
-</div>
-			</p>
-		</main>
-	</body>
-</html>
+</main>
