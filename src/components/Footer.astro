@@ -1,28 +1,171 @@
 ---
 const today = new Date();
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+
+// Current page URL
+const currentPath = decodeURI(Astro.url.pathname)
+    .replace(/\/$/, "");
+
+// Discover all Astro pages
+const allPages = Object.keys(
+    import.meta.glob("../pages/**/*.astro")
+);
+
+// Convert Astro paths into website URLs
+const pages = allPages.map(path => {
+    const relativePath = path.replace("../pages", "");
+
+    const fileName = path.split("/").pop();
+    const match = fileName.match(/^(\d+)-/);
+
+    const isIndex = fileName === "index.astro";
+
+    const url = decodeURI(
+        relativePath
+            .replace(/\/index\.astro$/, "/")
+            .replace(/\.astro$/, "")
+    );
+
+    return {
+        number: match ? Number(match[1]) : null,
+        isIndex,
+        url: (base + url).replace(/\/+/g, "/"),
+        directory: url.substring(0, url.lastIndexOf("/"))
+    };
+});
+
+// Find current directory
+const currentDirectory = currentPath.substring(
+    0,
+    currentPath.lastIndexOf("/")
+);
+
+// Find all direct numbered pages and subdirectories
+const entries = [];
+
+// Numbered Astro pages
+for (const page of pages) {
+    if (
+        page.number !== null &&
+        (base + page.directory).replace(/\/+/g, "/") === currentDirectory
+    ) {
+        entries.push({
+            number: page.number,
+            url: page.url,
+            type: "page"
+        });
+    }
+}
+
+// Numbered subdirectories
+const directories = new Set();
+
+for (const page of pages) {
+    const relativeDirectory = page.directory;
+
+    if (
+        relativeDirectory.startsWith(currentDirectory + "/") &&
+        relativeDirectory !== currentDirectory
+    ) {
+        const subdirectory = relativeDirectory
+            .substring(currentDirectory.length + 1)
+            .split("/")[0];
+
+        directories.add(subdirectory);
+    }
+}
+
+for (const directory of directories) {
+    const match = directory.match(/^(\d+)-/);
+
+    if (match) {
+        entries.push({
+            number: Number(match[1]),
+            url: currentDirectory + "/" + directory + "/",
+            type: "directory"
+        });
+    }
+}
+
+// Sort all entries numerically
+entries.sort((a, b) => a.number - b.number);
+
+// Find current page or directory
+const currentIndex = entries.findIndex(entry =>
+    entry.url.replace(/\/$/, "") === currentPath
+);
+
+// Previous page
+const previousPage = currentIndex > 0
+    ? {
+        url: entries[currentIndex - 1].url,
+        label: "Previous"
+    }
+    : currentIndex === 0
+        ? {
+            url: currentDirectory + "/",
+            label: "Back to Index"
+        }
+        : null;
+
+// Next page
+const nextPage = currentIndex >= 0 &&
+    currentIndex < entries.length - 1
+        ? {
+            url: entries[currentIndex + 1].url,
+            label: "Next"
+        }
+        : null;
 ---
 
 <footer>
-	&copy; {today.getFullYear()}. All rights reserved.
+    <nav class="page-navigation">
+        {previousPage && (
+            <a class="nav-button" href={previousPage.url}>
+                &larr; {previousPage.label}
+            </a>
+        )}
+
+        {nextPage && (
+            <a class="nav-button" href={nextPage.url}>
+                {nextPage.label} &rarr;
+            </a>
+        )}
+    </nav>
+
+    <p>&copy; {today.getFullYear()}. All rights reserved.</p>
 </footer>
+
 <style>
-	footer {
-		padding: 2em 1em 6em 1em;
-		background: linear-gradient(var(--gray-gradient)) no-repeat;
-		color: rgb(var(--gray));
-		text-align: center;
-	}
-	.social-links {
-		display: flex;
-		justify-content: center;
-		gap: 1em;
-		margin-top: 1em;
-	}
-	.social-links a {
-		text-decoration: none;
-		color: rgb(var(--gray));
-	}
-	.social-links a:hover {
-		color: rgb(var(--gray-dark));
-	}
+    footer {
+        padding: 2em 1em 6em 1em;
+        background: linear-gradient(var(--gray-gradient)) no-repeat;
+        color: rgb(var(--gray));
+        text-align: center;
+    }
+
+    .page-navigation {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 800px;
+        margin: 0 auto 2em auto;
+        gap: 1em;
+    }
+
+    .nav-button {
+        display: inline-block;
+        padding: 0.6em 1.2em;
+        border: 1px solid black;
+        border-radius: 4px;
+        color: black;
+        text-decoration: none;
+        transition: background-color 0.2s, color 0.2s;
+    }
+
+    .nav-button:hover {
+        background-color: black;
+        color: white;
+    }
 </style>
