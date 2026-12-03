@@ -3,9 +3,13 @@ const today = new Date();
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 
-// Current page URL
-const currentPath = decodeURI(Astro.url.pathname)
-    .replace(/\/$/, "");
+const normalizePath = (path) =>
+    decodeURI(path)
+        .replace(/\/+/g, "/")
+        .replace(/\/$/, "");
+
+// Current page
+const currentPath = normalizePath(Astro.url.pathname);
 
 // Discover all Astro pages
 const allPages = Object.keys(
@@ -14,110 +18,270 @@ const allPages = Object.keys(
 
 // Convert Astro paths into website URLs
 const pages = allPages.map(path => {
-    const relativePath = path.replace("../pages", "");
+    const relativePath = path
+        .replace("../pages", "")
+        .replace(/\\/g, "/");
 
     const fileName = path.split("/").pop();
-    const match = fileName.match(/^(\d+)-/);
 
     const isIndex = fileName === "index.astro";
 
-    const url = decodeURI(
-        relativePath
+    const match = fileName.match(/^(\d+)-/);
+
+    const url = normalizePath(
+        base + relativePath
             .replace(/\/index\.astro$/, "/")
             .replace(/\.astro$/, "")
     );
 
+    const directory = url.substring(0, url.lastIndexOf("/"));
+
     return {
         number: match ? Number(match[1]) : null,
+        title: fileName.replace(/\.astro$/, ""),
         isIndex,
-        url: (base + url).replace(/\/+/g, "/"),
-        directory: url.substring(0, url.lastIndexOf("/"))
+        url: isIndex ? url + "/" : url,
+        directory
     };
 });
 
-// Find current directory
+// -----------------------------------------
+// Find current directory and parent
+// -----------------------------------------
+
 const currentDirectory = currentPath.substring(
     0,
     currentPath.lastIndexOf("/")
 );
 
-// Find all direct numbered pages and subdirectories
-const entries = [];
-
-// Numbered Astro pages
-for (const page of pages) {
-    if (
-        page.number !== null &&
-        (base + page.directory).replace(/\/+/g, "/") === currentDirectory
-    ) {
-        entries.push({
-            number: page.number,
-            url: page.url,
-            type: "page"
-        });
-    }
-}
-
-// Numbered subdirectories
-const directories = new Set();
-
-for (const page of pages) {
-    const relativeDirectory = page.directory;
-
-    if (
-        relativeDirectory.startsWith(currentDirectory + "/") &&
-        relativeDirectory !== currentDirectory
-    ) {
-        const subdirectory = relativeDirectory
-            .substring(currentDirectory.length + 1)
-            .split("/")[0];
-
-        directories.add(subdirectory);
-    }
-}
-
-for (const directory of directories) {
-    const match = directory.match(/^(\d+)-/);
-
-    if (match) {
-        entries.push({
-            number: Number(match[1]),
-            url: currentDirectory + "/" + directory + "/",
-            type: "directory"
-        });
-    }
-}
-
-// Sort all entries numerically
-entries.sort((a, b) => a.number - b.number);
-
-// Find current page or directory
-const currentIndex = entries.findIndex(entry =>
-    entry.url.replace(/\/$/, "") === currentPath
+// Check whether current page is an index
+const currentPage = pages.find(page =>
+    normalizePath(page.url) === currentPath
 );
 
-// Previous page
-const previousPage = currentIndex > 0
-    ? {
+const isIndex = currentPage?.isIndex ?? false;
+
+// -----------------------------------------
+// Determine navigation directory
+// -----------------------------------------
+
+// If inside a subdirectory, use that directory.
+// Otherwise, use the current directory.
+const navigationDirectory = currentDirectory;
+
+// Find the parent directory
+const parentDirectory = currentDirectory.substring(
+    0,
+    currentDirectory.lastIndexOf("/")
+);
+
+// -----------------------------------------
+// Collect numbered pages
+// -----------------------------------------
+
+const getNumberedPages = (directory) => {
+    return pages
+        .filter(page =>
+            page.number !== null &&
+            page.directory === directory
+        )
+        .map(page => ({
+            number: page.number,
+            title: page.title,
+            url: page.url,
+            type: "page"
+        }));
+};
+
+// -----------------------------------------
+// Collect immediate subdirectories
+// -----------------------------------------
+
+const getSubdirectories = (directory) => {
+    const directories = new Set();
+
+    for (const page of pages) {
+        if (
+            page.directory.startsWith(directory + "/")
+        ) {
+            const relativeDirectory = page.directory
+                .substring(directory.length + 1);
+
+            const subdirectory = relativeDirectory.split("/")[0];
+
+            directories.add(subdirectory);
+        }
+    }
+
+    return [...directories]
+        .map(name => {
+            const match = name.match(/^(\d+)-/);
+
+            if (!match) return null;
+
+            return {
+                number: Number(match[1]),
+                title: name,
+                url: directory + "/" + name + "/",
+                type: "directory"
+            };
+        })
+        .filter(Boolean);
+};
+
+// -----------------------------------------
+// Build sorted navigation entries
+// -----------------------------------------
+
+
+const getEntries = (directory) => {
+
+    // Find index page for this directory
+    const indexPage = pages.find(page =>
+        page.isIndex &&
+        normalizePath(page.url) === normalizePath(directory)
+    );
+
+    // Add index as the first entry
+    const entries = [];
+
+    if (indexPage) {
+        entries.push({
+            number: -1,
+            title: "index",
+            url: indexPage.url,
+            type: "index"
+        });
+    }
+
+    // Add numbered pages
+    entries.push(...getNumberedPages(directory));
+
+    // Add numbered subdirectories
+    entries.push(...getSubdirectories(directory));
+
+    // Sort while keeping index first
+    entries.sort((a, b) => {
+        if (a.type === "index") return -1;
+        if (b.type === "index") return 1;
+
+        if (a.number !== b.number) {
+            return a.number - b.number;
+        }
+
+        return a.title.localeCompare(b.title);
+    });
+
+    return entries;
+};
+
+
+// -----------------------------------------
+// Determine whether current page is inside
+// a numbered subdirectory
+// -----------------------------------------
+
+const parentEntries = getEntries(parentDirectory);
+
+const currentSubdirectory = parentEntries.find(entry =>
+    entry.type === "directory" &&
+    normalizePath(entry.url) === currentDirectory
+);
+
+// Use parent navigation when inside a subdirectory
+const entries = currentSubdirectory
+    ? getEntries(currentDirectory)
+    : getEntries(currentDirectory);
+
+// -----------------------------------------
+// Find current page position
+// -----------------------------------------
+
+const currentIndex = entries.findIndex(entry =>
+    normalizePath(entry.url) === currentPath
+);
+
+// -----------------------------------------
+// Previous navigation
+// -----------------------------------------
+
+let previousPage = null;
+
+if (currentIndex > 0) {
+
+    previousPage = {
         url: entries[currentIndex - 1].url,
         label: "Previous"
-    }
-    : currentIndex === 0
-        ? {
-            url: currentDirectory + "/",
-            label: "Back to Index"
-        }
-        : null;
+    };
 
-// Next page
-const nextPage = currentIndex >= 0 &&
+} else if (currentSubdirectory) {
+
+    // At the beginning of a subdirectory:
+    // Go to the previous item in the parent directory.
+
+    const subdirectoryIndex = parentEntries.findIndex(entry =>
+        normalizePath(entry.url) === normalizePath(currentSubdirectory.url)
+    );
+
+    if (subdirectoryIndex > 0) {
+        previousPage = {
+            url: parentEntries[subdirectoryIndex - 1].url,
+            label: "Previous"
+        };
+    } else {
+        previousPage = {
+            url: parentDirectory + "/",
+            label: "Back to Index"
+        };
+    }
+
+} else if (currentIndex === 0) {
+
+    previousPage = {
+        url: currentDirectory + "/",
+        label: "Back to Index"
+    };
+}
+
+// -----------------------------------------
+// Next navigation
+// -----------------------------------------
+
+let nextPage = null;
+
+if (
+    currentIndex >= 0 &&
     currentIndex < entries.length - 1
-        ? {
-            url: entries[currentIndex + 1].url,
+) {
+
+    // Continue within the current directory
+    nextPage = {
+        url: entries[currentIndex + 1].url,
+        label: "Next"
+    };
+
+} else if (currentSubdirectory) {
+
+    // At the end of a subdirectory:
+    // Return to the parent sequence and go to
+    // the item following this subdirectory.
+
+    const subdirectoryIndex = parentEntries.findIndex(entry =>
+        normalizePath(entry.url) === normalizePath(currentSubdirectory.url)
+    );
+
+    if (
+        subdirectoryIndex >= 0 &&
+        subdirectoryIndex < parentEntries.length - 1
+    ) {
+        nextPage = {
+            url: parentEntries[subdirectoryIndex + 1].url,
             label: "Next"
-        }
-        : null;
+        };
+    }
+}
 ---
+
 
 <footer>
     <nav class="page-navigation">
