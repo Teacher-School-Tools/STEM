@@ -1,0 +1,1622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chemical Nomenclature Practice</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap');
+
+  :root {
+    --bg:        #ffffff;
+    --surface:   #f5f5f5;
+    --surface2:  #ebebeb;
+    --border:    #cccccc;
+    --accent:    #c0392b;
+    --accent2:   #333333;
+    --danger:    #c0392b;
+    --success:   #2e7d32;
+    --text:      #111111;
+    --muted:     #666666;
+    --radius:    10px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header {
+    width: 100%;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 18px 32px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .logo-atom { font-size: 28px; }
+  header h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.45rem;
+    color: var(--accent);
+    letter-spacing: 0.02em;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 980px;
+    padding: 28px 20px 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  /* ── Mode selector tabs ──────────────────────────────── */
+  .mode-tabs {
+    display: flex;
+    gap: 0;
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--border);
+  }
+  .mode-tab {
+    flex: 1;
+    padding: 14px 10px;
+    background: var(--surface);
+    border: none;
+    color: var(--muted);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    transition: background 0.15s, color 0.15s;
+    border-right: 1px solid var(--border);
+  }
+  .mode-tab:last-child { border-right: none; }
+  .mode-tab .tab-icon { font-size: 1.4rem; }
+  .mode-tab .tab-sub { font-size: 0.72rem; font-weight: 400; color: var(--muted); }
+  .mode-tab:hover { background: var(--surface2); }
+  .mode-tab.active { background: var(--surface2); color: var(--text); }
+  .mode-tab.active.tab-practice { border-bottom: 3px solid var(--accent); color: var(--accent); }
+  .mode-tab.active.tab-spot     { border-bottom: 3px solid var(--accent2); color: var(--accent2); }
+  .mode-tab.active.tab-test     { border-bottom: 3px solid var(--danger); color: var(--danger); }
+
+  /* ── Shared panel styles ────────────────────────────── */
+  .setup-panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px 32px;
+    display: none;
+  }
+  .setup-panel.active { display: block; }
+  .setup-panel h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.2rem;
+    margin-bottom: 6px;
+  }
+  #panel-practice h2 { color: var(--accent); }
+  #panel-spot h2     { color: var(--accent2); }
+  #panel-test h2     { color: var(--danger); }
+  .panel-desc {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 20px;
+    line-height: 1.5;
+  }
+
+  /* ── Test panel card style ──────────────────────────── */
+  #panel-test {
+    background: linear-gradient(135deg, rgba(192,57,43,0.06), var(--surface));
+    border-color: rgba(192,57,43,0.35);
+  }
+
+  /* ── Options grids ──────────────────────────────────── */
+  .opt-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 36px;
+  }
+  .opt-group label.group-label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 10px;
+  }
+  .checkbox-list { display: flex; flex-direction: column; gap: 8px; }
+  .checkbox-list label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.92rem;
+    cursor: pointer;
+    color: var(--text);
+  }
+  .checkbox-list input[type=checkbox] {
+    width: 16px; height: 16px;
+    accent-color: var(--accent);
+    cursor: pointer;
+  }
+  .radio-list { display: flex; flex-direction: column; gap: 8px; }
+  .radio-list label {
+    display: flex; align-items: center;
+    gap: 10px; font-size: 0.92rem;
+    cursor: pointer; color: var(--text);
+  }
+  .radio-list input[type=radio] { accent-color: var(--accent); cursor: pointer; }
+  .opt-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+  }
+  .opt-row label { font-size: 0.9rem; color: var(--muted); }
+  .opt-row select, .opt-row input[type=number] {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text);
+    padding: 6px 10px;
+    font-size: 0.9rem;
+    font-family: inherit;
+  }
+  .opt-row select:focus, .opt-row input[type=number]:focus {
+    outline: none; border-color: var(--accent);
+  }
+
+  /* ── Test panel checklist ───────────────────────────── */
+  .fq-checklist {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 24px;
+    margin-bottom: 4px;
+  }
+
+  /* ── Buttons ─────────────────────────────────────────── */
+  .btn {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 24px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: filter 0.15s, transform 0.1s;
+  }
+  .btn:hover { filter: brightness(1.12); }
+  .btn:active { transform: scale(0.97); }
+  .btn-primary   { background: var(--accent);   color: #ffffff; }
+  .btn-amber     { background: var(--accent2);  color: #ffffff; }
+  .btn-secondary { background: var(--surface2); color: var(--text); border: 1px solid var(--border); }
+  .btn-danger    { background: var(--danger);   color: #ffffff; }
+  .btn-success   { background: var(--success);  color: #ffffff; }
+  .btn:disabled  { opacity: 0.4; cursor: not-allowed; }
+
+  /* ── Quiz panel ──────────────────────────────────────── */
+  #quiz-panel { display: none; }
+
+  .quiz-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .stats-bar { display: flex; gap: 20px; align-items: center; }
+  .stat-pill {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 5px 14px;
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  .stat-pill strong { color: var(--text); }
+  .stat-pill.correct strong { color: var(--success); }
+  .stat-pill.wrong   strong { color: var(--danger); }
+
+  /* quiz mode banner */
+  .quiz-mode-banner {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 4px;
+  }
+  .quiz-mode-banner.mode-practice { background: rgba(192,57,43,0.08);  color: var(--accent); }
+  .quiz-mode-banner.mode-spot     { background: rgba(51,51,51,0.08);   color: var(--accent2); }
+  .quiz-mode-banner.mode-test     { background: rgba(192,57,43,0.08);  color: var(--danger); }
+
+  .progress-bar-wrap {
+    background: var(--surface2);
+    border-radius: 4px;
+    height: 5px;
+    margin-top: 4px;
+    overflow: hidden;
+  }
+  .progress-bar-fill {
+    background: var(--accent);
+    height: 100%;
+    transition: width 0.4s ease;
+    border-radius: 4px;
+  }
+
+  .question-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px 32px;
+    margin-top: 16px;
+  }
+  .q-type-badge {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    background: var(--surface2);
+    color: var(--accent2);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 2px 8px;
+    margin-bottom: 12px;
+  }
+  .q-prompt { font-size: 0.88rem; color: var(--muted); margin-bottom: 6px; }
+  .q-body {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2rem;
+    color: var(--text);
+    line-height: 1.2;
+    margin-bottom: 20px;
+    word-break: break-word;
+  }
+  .q-body sub { font-size: 0.65em; vertical-align: sub; font-family: 'DM Mono', monospace; }
+  .q-body sup { font-size: 0.55em; vertical-align: super; color: var(--accent2); font-family: 'DM Mono', monospace; }
+
+  .answer-row { display: flex; gap: 10px; align-items: stretch; flex-wrap: wrap; }
+  #answer-input {
+    flex: 1;
+    min-width: 200px;
+    background: var(--surface2);
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    color: var(--text);
+    padding: 10px 16px;
+    font-size: 1.05rem;
+    font-family: 'DM Mono', monospace;
+    outline: none;
+    transition: border-color 0.2s;
+    line-height: 1.4;
+    white-space: nowrap;
+    overflow-x: auto;
+  }
+  #answer-input:empty::before {
+    content: attr(data-placeholder);
+    color: var(--muted);
+  }
+  #answer-input sub { font-size: 0.7em; vertical-align: sub; }
+  #answer-input:focus { border-color: var(--accent); }
+  #answer-input.correct { border-color: var(--success); background: rgba(46,125,50,0.07); }
+  #answer-input.wrong   { border-color: var(--danger);  background: rgba(192,57,43,0.07); }
+
+  .feedback-box {
+    margin-top: 14px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 0.93rem;
+    display: none;
+  }
+  .feedback-box.correct { background: rgba(46,125,50,0.08);  border: 1px solid var(--success); color: var(--success); }
+  .feedback-box.wrong   { background: rgba(192,57,43,0.08);  border: 1px solid var(--danger);  color: var(--danger); }
+  .feedback-box .correct-answer { color: var(--text); font-family: 'DM Mono', monospace; font-size: 1rem; margin-top: 4px; }
+  .feedback-box sub { font-size: 0.65em; vertical-align: sub; }
+  .feedback-box sup { font-size: 0.55em; vertical-align: super; }
+
+  .quiz-actions { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+  .input-hint { font-size: 0.75rem; color: var(--muted); margin-top: 6px; }
+
+  /* ── Help / reference panel ──────────────────────────── */
+  #help-panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: none;
+  }
+  .help-toggle {
+    width: 100%;
+    background: none;
+    border: none;
+    border-bottom: 1px solid var(--border);
+    padding: 12px 20px;
+    color: var(--accent);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .help-body { display: none; padding: 20px; overflow-x: auto; }
+  .help-body.open { display: block; }
+
+  .ref-tables { display: flex; flex-wrap: wrap; gap: 20px; }
+  .ref-table-wrap h4 {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent2);
+    margin-bottom: 8px;
+  }
+  table.ref { border-collapse: collapse; font-size: 0.82rem; min-width: 180px; }
+  table.ref th {
+    background: var(--surface2);
+    color: var(--muted);
+    font-weight: 600;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    padding: 5px 10px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+  }
+  table.ref td {
+    padding: 4px 10px;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+    color: var(--text);
+    font-family: 'DM Mono', monospace;
+    font-size: 0.8rem;
+  }
+  table.ref td.name { font-family: 'DM Sans', sans-serif; color: var(--muted); }
+  table.ref sub { font-size: 0.65em; vertical-align: sub; }
+  table.ref sup { font-size: 0.55em; vertical-align: super; color: var(--accent2); }
+
+  /* ── Results screen ──────────────────────────────────── */
+  #results-panel {
+    display: none;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 36px 32px;
+    text-align: center;
+  }
+  #results-panel h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2rem;
+    color: var(--accent);
+    margin-bottom: 6px;
+  }
+  .big-score { font-size: 3.5rem; font-weight: 700; margin: 20px 0; }
+  .score-detail { color: var(--muted); font-size: 0.95rem; margin-bottom: 28px; }
+  .result-history { margin-top: 24px; text-align: left; max-height: 320px; overflow-y: auto; }
+  .result-row {
+    display: flex; align-items: flex-start;
+    gap: 10px; padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.85rem;
+  }
+  .result-row .icon { font-size: 1rem; margin-top: 1px; }
+  .result-row .rq  { color: var(--muted); flex: 1; }
+  .result-row .ra  { font-family: 'DM Mono', monospace; }
+  .result-row .ra sub { font-size: 0.65em; vertical-align: sub; }
+  .result-row .ra sup { font-size: 0.55em; vertical-align: super; }
+  .result-row.r-correct .ra { color: var(--success); }
+  .result-row.r-wrong   .ra { color: var(--danger); }
+  .result-row.r-wrong .your-ans { color: var(--muted); text-decoration: line-through; font-size: 0.78rem; }
+
+  @media (max-width: 640px) {
+    .opt-grid { grid-template-columns: 1fr; }
+    .fq-checklist { grid-template-columns: 1fr; }
+    .q-body { font-size: 1.5rem; }
+    header h1 { font-size: 1.1rem; }
+    .mode-tab .tab-sub { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <span class="logo-atom">⚗️</span>
+  <div><h1>Chemical Nomenclature Practice</h1></div>
+</header>
+
+<div class="container">
+
+  <!-- ═══ MODE TABS ═════════════════════════════════════ -->
+  <div class="mode-tabs">
+    <button class="mode-tab tab-practice active" onclick="selectMode('practice')">
+      <span class="tab-icon">📚</span>
+      <span>Practice</span>
+      <span class="tab-sub">with hints &amp; feedback</span>
+    </button>
+    <button class="mode-tab tab-spot" onclick="selectMode('spot')">
+      <span class="tab-icon">🔍</span>
+      <span>Spot the Error</span>
+      <span class="tab-sub">identify mistakes</span>
+    </button>
+    <button class="mode-tab tab-test" onclick="selectMode('test')">
+      <span class="tab-icon">📝</span>
+      <span>Testing</span>
+      <span class="tab-sub">graded, no hints</span>
+    </button>
+  </div>
+
+  <!-- ═══ PRACTICE PANEL ════════════════════════════════ -->
+  <div id="panel-practice" class="setup-panel active">
+    <h2>Practice Session</h2>
+    <p class="panel-desc">Choose compound types and question direction. Reference tables are available during practice, and you can give up to see the answer.</p>
+    <div class="opt-grid">
+
+      <div class="opt-group">
+        <label class="group-label">Compound Types</label>
+        <div class="checkbox-list">
+          <label><input type="checkbox" id="opt-binary-ionic" checked> Binary Ionic (monovalent metals)</label>
+          <label><input type="checkbox" id="opt-multi-ionic" checked> Binary Ionic (multivalent + Roman numerals)</label>
+          <label><input type="checkbox" id="opt-poly-ionic" checked> Polyatomic Ionic</label>
+          <label><input type="checkbox" id="opt-covalent" checked> Covalent (molecular)</label>
+          <label><input type="checkbox" id="opt-binary-acids"> Binary Acids (HCl, HBr…)</label>
+          <label><input type="checkbox" id="opt-oxyacids"> Oxyacids (H₂SO₄, HNO₃…)</label>
+          <label><input type="checkbox" id="opt-hydrates"> Hydrates</label>
+        </div>
+      </div>
+
+      <div class="opt-group">
+        <label class="group-label">Question Direction</label>
+        <div class="radio-list">
+          <label><input type="radio" name="qdir" value="both" checked> Mixed (name→formula &amp; formula→name)</label>
+          <label><input type="radio" name="qdir" value="name2formula"> Name → Formula only</label>
+          <label><input type="radio" name="qdir" value="formula2name"> Formula → Name only</label>
+        </div>
+      </div>
+
+    </div>
+    <div class="opt-row">
+      <label for="opt-count">Questions:</label>
+      <input type="number" id="opt-count" value="20" min="5" max="50" style="width:70px">
+      <button class="btn btn-primary" onclick="startSession('practice')" style="margin-left:auto">Start Practice →</button>
+    </div>
+  </div>
+
+  <!-- ═══ SPOT THE ERROR PANEL ══════════════════════════ -->
+  <div id="panel-spot" class="setup-panel">
+    <h2>Spot the Error</h2>
+    <p class="panel-desc">Each question shows a name/formula pair — some are correct, some contain a deliberate mistake. Type <strong>"correct"</strong> if the pair is right, or type the <strong>corrected formula</strong> if it's wrong. Reference tables are available.</p>
+    <div class="opt-grid">
+
+      <div class="opt-group">
+        <label class="group-label">Compound Types</label>
+        <div class="checkbox-list">
+          <label><input type="checkbox" id="se-binary-ionic" checked> Binary Ionic (monovalent metals)</label>
+          <label><input type="checkbox" id="se-multi-ionic" checked> Binary Ionic (multivalent + Roman numerals)</label>
+          <label><input type="checkbox" id="se-poly-ionic" checked> Polyatomic Ionic</label>
+          <label><input type="checkbox" id="se-covalent" checked> Covalent (molecular)</label>
+          <label><input type="checkbox" id="se-binary-acids"> Binary Acids</label>
+          <label><input type="checkbox" id="se-oxyacids"> Oxyacids</label>
+          <label><input type="checkbox" id="se-hydrates"> Hydrates</label>
+        </div>
+      </div>
+
+      <div class="opt-group">
+        <label class="group-label">Error Frequency</label>
+        <div class="radio-list">
+          <label><input type="radio" name="se-errfreq" value="0.5" checked> ~50% have errors (balanced)</label>
+          <label><input type="radio" name="se-errfreq" value="0.7"> ~70% have errors (more errors)</label>
+          <label><input type="radio" name="se-errfreq" value="0.3"> ~30% have errors (mostly correct)</label>
+        </div>
+      </div>
+
+    </div>
+    <div class="opt-row">
+      <label for="se-count">Questions:</label>
+      <input type="number" id="se-count" value="20" min="5" max="50" style="width:70px">
+      <button class="btn btn-amber" onclick="startSession('spot')" style="margin-left:auto">Start Spot the Error →</button>
+    </div>
+  </div>
+
+  <!-- ═══ TESTING PANEL ═════════════════════════════════ -->
+  <div id="panel-test" class="setup-panel">
+    <h2>Testing</h2>
+    <p class="panel-desc">Choose which compound types to include. Direction is always mixed. No reference tables, no give-up — just a graded result printable for your teacher.</p>
+    <div class="checkbox-list fq-checklist">
+      <label><input type="checkbox" id="fq-binary-ionic" checked> Binary Ionic (monovalent)</label>
+      <label><input type="checkbox" id="fq-multi-ionic" checked> Binary Ionic (multivalent + Roman numerals)</label>
+      <label><input type="checkbox" id="fq-poly-ionic" checked> Polyatomic Ionic</label>
+      <label><input type="checkbox" id="fq-covalent" checked> Covalent (molecular)</label>
+      <label><input type="checkbox" id="fq-binary-acids" checked> Binary Acids</label>
+      <label><input type="checkbox" id="fq-oxyacids" checked> Oxyacids</label>
+      <label><input type="checkbox" id="fq-hydrates"> Hydrates</label>
+    </div>
+    <div class="opt-row" style="margin-top:18px">
+      <label for="fq-count">Questions:</label>
+      <input type="number" id="fq-count" value="30" min="10" max="60" style="width:70px">
+      <button class="btn btn-danger" onclick="startSession('test')" style="margin-left:auto">Start Test →</button>
+    </div>
+  </div>
+
+  <!-- ═══ QUIZ PANEL ════════════════════════════════════ -->
+  <div id="quiz-panel">
+    <div class="quiz-top">
+      <div class="stats-bar">
+        <span class="quiz-mode-banner" id="quiz-mode-banner">Practice</span>
+        <div class="stat-pill">Q <strong id="stat-q">1</strong> / <strong id="stat-total">20</strong></div>
+        <div class="stat-pill correct">✓ <strong id="stat-right">0</strong></div>
+        <div class="stat-pill wrong">✗ <strong id="stat-wrong">0</strong></div>
+      </div>
+      <button class="btn btn-secondary" onclick="endSession()" style="font-size:0.8rem;padding:6px 14px">End Session</button>
+    </div>
+    <div class="progress-bar-wrap"><div class="progress-bar-fill" id="progress-fill" style="width:0%"></div></div>
+
+    <div class="question-card">
+      <div class="q-type-badge" id="q-badge">—</div>
+      <div class="q-prompt" id="q-prompt">—</div>
+      <div class="q-body" id="q-body">—</div>
+
+      <div class="answer-row">
+        <div id="answer-input" class="answer-editable" contenteditable="true" data-placeholder="Your answer…" spellcheck="false"></div>
+        <button class="btn btn-primary" id="btn-check" onclick="checkAnswer()">Check</button>
+      </div>
+      <div class="input-hint" id="input-hint"></div>
+      <div class="feedback-box" id="feedback"></div>
+
+      <div class="quiz-actions">
+        <button class="btn btn-secondary" id="btn-giveup" onclick="giveUp()">Give Up / Show Answer</button>
+        <button class="btn btn-primary" id="btn-next" onclick="nextQuestion()" style="display:none">Next Question →</button>
+      </div>
+    </div>
+
+    <div id="help-panel">
+      <button class="help-toggle" onclick="toggleHelp()">
+        <span>📋 Reference Tables</span>
+        <span id="help-arrow">▼</span>
+      </button>
+      <div class="help-body" id="help-body"></div>
+    </div>
+  </div>
+
+  <!-- ═══ RESULTS PANEL ════════════════════════════════ -->
+  <div id="results-panel">
+    <h2 id="res-title">Session Complete</h2>
+    <div class="big-score" id="res-score">—</div>
+    <div class="score-detail" id="res-detail"></div>
+    <div class="opt-row" id="res-print-row" style="display:none;justify-content:center;margin:4px 0 20px">
+      <button class="btn btn-secondary" onclick="printResults()">🖨️ Print / Save for Teacher</button>
+    </div>
+    <div class="opt-row" style="justify-content:center;gap:12px">
+      <button class="btn btn-primary" onclick="showHome()">Home</button>
+      <button class="btn btn-secondary" id="btn-redo-missed" onclick="redoMissed()" style="display:none">↻ Redo Missed</button>
+    </div>
+    <div class="result-history" id="result-history"></div>
+  </div>
+
+</div>
+
+<script>
+// ═══════════════════════════════════════════════════════════════
+// DATA
+// ═══════════════════════════════════════════════════════════════
+
+const MONOVALENT_CATIONS = [
+  {name:"aluminum",   formula:"Al", charge:3},
+  {name:"barium",     formula:"Ba", charge:2},
+  {name:"calcium",    formula:"Ca", charge:2},
+  {name:"cesium",     formula:"Cs", charge:1},
+  {name:"lithium",    formula:"Li", charge:1},
+  {name:"magnesium",  formula:"Mg", charge:2},
+  {name:"potassium",  formula:"K",  charge:1},
+  {name:"rubidium",   formula:"Rb", charge:1},
+  {name:"silver",     formula:"Ag", charge:1},
+  {name:"sodium",     formula:"Na", charge:1},
+  {name:"strontium",  formula:"Sr", charge:2},
+  {name:"zinc",       formula:"Zn", charge:2},
+];
+
+const MULTIVALENT_CATIONS = [
+  {name:"antimony",  formula:"Sb", charges:[3,5]},
+  {name:"chromium",  formula:"Cr", charges:[2,3]},
+  {name:"cobalt",    formula:"Co", charges:[2,3]},
+  {name:"copper",    formula:"Cu", charges:[1,2]},
+  {name:"gold",      formula:"Au", charges:[1,3]},
+  {name:"iron",      formula:"Fe", charges:[2,3]},
+  {name:"lead",      formula:"Pb", charges:[2,4]},
+  {name:"manganese", formula:"Mn", charges:[2,3,4]},
+  {name:"mercury",   formula:"Hg", charges:[1,2]},
+  {name:"nickel",    formula:"Ni", charges:[2,3]},
+  {name:"tin",       formula:"Sn", charges:[2,4]},
+];
+
+const SIMPLE_ANIONS = [
+  {name:"bromide",   formula:"Br", charge:1},
+  {name:"carbide",   formula:"C",  charge:4},
+  {name:"chloride",  formula:"Cl", charge:1},
+  {name:"fluoride",  formula:"F",  charge:1},
+  {name:"hydride",   formula:"H",  charge:1},
+  {name:"iodide",    formula:"I",  charge:1},
+  {name:"nitride",   formula:"N",  charge:3},
+  {name:"oxide",     formula:"O",  charge:2},
+  {name:"phosphide", formula:"P",  charge:3},
+  {name:"sulfide",   formula:"S",  charge:2},
+  {name:"selenide",  formula:"Se", charge:2},
+  {name:"telluride", formula:"Te", charge:2},
+];
+
+const POLYATOMIC_ANIONS = [
+  // Chlorine oxyanion series
+  {name:"perchlorate",          formula:"ClO₄",   fraw:"ClO4",   charge:1},
+  {name:"chlorate",             formula:"ClO₃",   fraw:"ClO3",   charge:1},
+  {name:"chlorite",             formula:"ClO₂",   fraw:"ClO2",   charge:1},
+  {name:"hypochlorite",         formula:"ClO",     fraw:"ClO",    charge:1},
+  // Bromine / Iodine oxyanions
+  {name:"bromate",              formula:"BrO₃",   fraw:"BrO3",   charge:1},
+  {name:"iodate",               formula:"IO₃",    fraw:"IO3",    charge:1},
+  {name:"periodate",            formula:"IO₄",    fraw:"IO4",    charge:1},
+  // Nitrogen family
+  {name:"nitrate",              formula:"NO₃",    fraw:"NO3",    charge:1},
+  {name:"nitrite",              formula:"NO₂",    fraw:"NO2",    charge:1},
+  {name:"phosphate",            formula:"PO₄",    fraw:"PO4",    charge:3},
+  {name:"phosphite",            formula:"PO₃",    fraw:"PO3",    charge:3},
+  {name:"dihydrogen phosphate", formula:"H₂PO₄",  fraw:"H2PO4",  charge:1},
+  {name:"hydrogen phosphate",   formula:"HPO₄",   fraw:"HPO4",   charge:2},
+  {name:"arsenate",             formula:"AsO₄",   fraw:"AsO4",   charge:3},
+  // Sulfur family
+  {name:"sulfate",              formula:"SO₄",    fraw:"SO4",    charge:2},
+  {name:"sulfite",              formula:"SO₃",    fraw:"SO3",    charge:2},
+  {name:"thiosulfate",          formula:"S₂O₃",   fraw:"S2O3",   charge:2},
+  {name:"persulfate",           formula:"S₂O₈",   fraw:"S2O8",   charge:2},
+  {name:"hydrogen sulfate",     formula:"HSO₄",   fraw:"HSO4",   charge:1},
+  {name:"hydrogen sulfite",     formula:"HSO₃",   fraw:"HSO3",   charge:1},
+  // Carbon family
+  {name:"carbonate",            formula:"CO₃",    fraw:"CO3",    charge:2},
+  {name:"hydrogen carbonate",   formula:"HCO₃",   fraw:"HCO3",   charge:1},
+  {name:"oxalate",              formula:"C₂O₄",   fraw:"C2O4",   charge:2},
+  {name:"acetate",              formula:"C₂H₃O₂", fraw:"C2H3O2", charge:1},
+  // Chromium / Manganese
+  {name:"chromate",             formula:"CrO₄",   fraw:"CrO4",   charge:2},
+  {name:"dichromate",           formula:"Cr₂O₇",  fraw:"Cr2O7",  charge:2},
+  {name:"permanganate",         formula:"MnO₄",   fraw:"MnO4",   charge:1},
+  // Other common
+  {name:"hydroxide",            formula:"OH",      fraw:"OH",     charge:1},
+  {name:"cyanide",              formula:"CN",      fraw:"CN",     charge:1},
+  {name:"thiocyanate",          formula:"SCN",     fraw:"SCN",    charge:1},
+  {name:"peroxide",             formula:"O₂",     fraw:"O2",     charge:2},
+  {name:"superoxide",           formula:"O₂",     fraw:"O2",     charge:1},
+  {name:"silicate",             formula:"SiO₄",   fraw:"SiO4",   charge:4},
+  {name:"hydrogen sulfide",     formula:"HS",      fraw:"HS",     charge:1},
+  // Ammonium-related (shown in table only — ammonium is a cation handled separately in generators)
+];
+
+// Ammonium cation (positive polyatomic)
+const AMMONIUM = {name:"ammonium", formula:"NH₄", fraw:"NH4", charge:1};
+
+const GREEK = ["","mono","di","tri","tetra","penta","hexa","hepta","octa","nona","deca"];
+
+const COVALENT_COMPOUNDS = [
+  {formula:"CO",    name:"carbon monoxide"},
+  {formula:"CO2",   name:"carbon dioxide"},
+  {formula:"CCl4",  name:"carbon tetrachloride"},
+  {formula:"CF4",   name:"carbon tetrafluoride"},
+  {formula:"CS2",   name:"carbon disulfide"},
+  {formula:"CBr4",  name:"carbon tetrabromide"},
+  {formula:"CHCl3", name:"carbon trichloride"},
+  {formula:"NO",    name:"nitrogen monoxide"},
+  {formula:"NO2",   name:"nitrogen dioxide"},
+  {formula:"N2O",   name:"dinitrogen monoxide"},
+  {formula:"N2O3",  name:"dinitrogen trioxide"},
+  {formula:"N2O4",  name:"dinitrogen tetroxide"},
+  {formula:"N2O5",  name:"dinitrogen pentoxide"},
+  {formula:"NCl3",  name:"nitrogen trichloride"},
+  {formula:"NF3",   name:"nitrogen trifluoride"},
+  {formula:"PCl3",  name:"phosphorus trichloride"},
+  {formula:"PCl5",  name:"phosphorus pentachloride"},
+  {formula:"PF3",   name:"phosphorus trifluoride"},
+  {formula:"PF5",   name:"phosphorus pentafluoride"},
+  {formula:"PBr3",  name:"phosphorus tribromide"},
+  {formula:"SO2",   name:"sulfur dioxide"},
+  {formula:"SO3",   name:"sulfur trioxide"},
+  {formula:"SF4",   name:"sulfur tetrafluoride"},
+  {formula:"SF6",   name:"sulfur hexafluoride"},
+  {formula:"S2F2",  name:"disulfur difluoride"},
+  {formula:"SCl4",  name:"sulfur tetrachloride"},
+  {formula:"S2Cl2", name:"disulfur dichloride"},
+  {formula:"SiO2",  name:"silicon dioxide"},
+  {formula:"SiCl4", name:"silicon tetrachloride"},
+  {formula:"SiF4",  name:"silicon tetrafluoride"},
+  {formula:"ClF3",  name:"chlorine trifluoride"},
+  {formula:"ClF",   name:"chlorine monofluoride"},
+  {formula:"BrF3",  name:"bromine trifluoride"},
+  {formula:"BrF5",  name:"bromine pentafluoride"},
+  {formula:"IF5",   name:"iodine pentafluoride"},
+  {formula:"IF7",   name:"iodine heptafluoride"},
+  {formula:"OF2",   name:"oxygen difluoride"},
+  {formula:"AsCl3", name:"arsenic trichloride"},
+  {formula:"As2O5", name:"diarsenic pentoxide"},
+  {formula:"XeF2",  name:"xenon difluoride"},
+  {formula:"XeF4",  name:"xenon tetrafluoride"},
+];
+
+// Binary acids: HX(aq) → hydro[stem]ic acid
+const BINARY_ACID_ANIONS = [
+  {stem:"fluor",  formula:"HF",   fraw:"HF",   name:"hydrofluoric acid"},
+  {stem:"chlor",  formula:"HCl",  fraw:"HCl",  name:"hydrochloric acid"},
+  {stem:"brom",   formula:"HBr",  fraw:"HBr",  name:"hydrobromic acid"},
+  {stem:"iod",    formula:"HI",   fraw:"HI",   name:"hydroiodic acid"},
+  {stem:"sulf",   formula:"H₂S",  fraw:"H2S",  name:"hydrosulfuric acid"},
+  {stem:"cyan",   formula:"HCN",  fraw:"HCN",  name:"hydrocyanic acid"},
+];
+
+// Oxyacids: derived from polyatomic anions
+const OXYACID_MAP = [
+  {anion:"perchlorate",  formula:"HClO₄",   fraw:"HClO4",   name:"perchloric acid"},
+  {anion:"chlorate",     formula:"HClO₃",   fraw:"HClO3",   name:"chloric acid"},
+  {anion:"chlorite",     formula:"HClO₂",   fraw:"HClO2",   name:"chlorous acid"},
+  {anion:"hypochlorite", formula:"HClO",    fraw:"HClO",    name:"hypochlorous acid"},
+  {anion:"bromate",      formula:"HBrO₃",   fraw:"HBrO3",   name:"bromic acid"},
+  {anion:"iodate",       formula:"HIO₃",    fraw:"HIO3",    name:"iodic acid"},
+  {anion:"periodate",    formula:"HIO₄",    fraw:"HIO4",    name:"periodic acid"},
+  {anion:"nitrate",      formula:"HNO₃",    fraw:"HNO3",    name:"nitric acid"},
+  {anion:"nitrite",      formula:"HNO₂",    fraw:"HNO2",    name:"nitrous acid"},
+  {anion:"sulfate",      formula:"H₂SO₄",   fraw:"H2SO4",   name:"sulfuric acid"},
+  {anion:"sulfite",      formula:"H₂SO₃",   fraw:"H2SO3",   name:"sulfurous acid"},
+  {anion:"phosphate",    formula:"H₃PO₄",   fraw:"H3PO4",   name:"phosphoric acid"},
+  {anion:"phosphite",    formula:"H₃PO₃",   fraw:"H3PO3",   name:"phosphorous acid"},
+  {anion:"carbonate",    formula:"H₂CO₃",   fraw:"H2CO3",   name:"carbonic acid"},
+  {anion:"oxalate",      formula:"H₂C₂O₄",  fraw:"H2C2O4",  name:"oxalic acid"},
+  {anion:"chromate",     formula:"H₂CrO₄",  fraw:"H2CrO4",  name:"chromic acid"},
+  {anion:"permanganate", formula:"HMnO₄",   fraw:"HMnO4",   name:"permanganic acid"},
+  {anion:"acetate",      formula:"HC₂H₃O₂", fraw:"HC2H3O2", name:"acetic acid"},
+  {anion:"arsenate",     formula:"H₃AsO₄",  fraw:"H3AsO4",  name:"arsenic acid"},
+];
+
+// Hydrates
+const HYDRATES = [
+  {anhydrous:"CuSO4",   anhydrousName:"copper (II) sulfate",       water:5},
+  {anhydrous:"MgSO4",   anhydrousName:"magnesium sulfate",         water:7},
+  {anhydrous:"CaCl2",   anhydrousName:"calcium chloride",          water:2},
+  {anhydrous:"CaSO4",   anhydrousName:"calcium sulfate",           water:2},
+  {anhydrous:"Na2CO3",  anhydrousName:"sodium carbonate",          water:10},
+  {anhydrous:"Na2SO4",  anhydrousName:"sodium sulfate",            water:10},
+  {anhydrous:"CoCl2",   anhydrousName:"cobalt (II) chloride",      water:6},
+  {anhydrous:"NiCl2",   anhydrousName:"nickel (II) chloride",      water:6},
+  {anhydrous:"FeSO4",   anhydrousName:"iron (II) sulfate",         water:7},
+  {anhydrous:"BaCl2",   anhydrousName:"barium chloride",           water:2},
+  {anhydrous:"Na2S2O3", anhydrousName:"sodium thiosulfate",        water:5},
+  {anhydrous:"ZnSO4",   anhydrousName:"zinc sulfate",              water:7},
+  {anhydrous:"AlCl3",   anhydrousName:"aluminum chloride",         water:6},
+  {anhydrous:"Na2HPO4", anhydrousName:"sodium hydrogen phosphate", water:7},
+  {anhydrous:"MgCl2",   anhydrousName:"magnesium chloride",        water:6},
+  {anhydrous:"SnCl2",   anhydrousName:"tin (II) chloride",         water:2},
+  {anhydrous:"Na2B4O7", anhydrousName:"sodium borate",             water:10},
+  {anhydrous:"FeCl3",   anhydrousName:"iron (III) chloride",       water:6},
+  {anhydrous:"CuCl2",   anhydrousName:"copper (II) chloride",      water:2},
+  {anhydrous:"MnSO4",   anhydrousName:"manganese (II) sulfate",    water:4},
+];
+
+// ═══════════════════════════════════════════════════════════════
+// SESSION STATE
+// ═══════════════════════════════════════════════════════════════
+let session = {
+  current: 0, right: 0, wrong: 0,
+  answered: false, history: [], total: 20,
+  mode: 'practice',   // 'practice' | 'spot' | 'test'
+  redoQueue: null,    // when set, pulls these q objects instead of generating
+  spotErrorRate: 0.5, // for spot mode
+};
+let currentQ = null;
+
+// ═══════════════════════════════════════════════════════════════
+// UI — MODE TABS
+// ═══════════════════════════════════════════════════════════════
+function selectMode(mode){
+  document.querySelectorAll('.mode-tab').forEach(t=>t.classList.remove('active'));
+  document.querySelector(`.tab-${mode}`).classList.add('active');
+  document.querySelectorAll('.setup-panel').forEach(p=>{
+    p.classList.remove('active');
+    p.style.display='none';
+  });
+  const active = document.getElementById(`panel-${mode}`);
+  active.classList.add('active');
+  active.style.display='block';
+}
+
+function showHome(){
+  document.getElementById('results-panel').style.display='none';
+  document.getElementById('quiz-panel').style.display='none';
+  document.getElementById('help-panel').style.display='none';
+  // show whatever mode tab was last active
+  document.querySelector('.mode-tabs').style.display='flex';
+  document.querySelectorAll('.setup-panel').forEach(p=>{
+    if(p.classList.contains('active')) p.style.display='block';
+    else p.style.display='none';
+  });
+  // ensure at least one panel shows
+  const active = document.querySelector('.setup-panel.active');
+  if(active) active.style.display='block';
+}
+
+// ═══════════════════════════════════════════════════════════════
+// UTILITY
+// ═══════════════════════════════════════════════════════════════
+function rand(arr){ return arr[Math.floor(Math.random()*arr.length)]; }
+function gcd(a,b){ return b===0?a:gcd(b,a%b); }
+function lcm(a,b){ return a*b/gcd(a,b); }
+function toRoman(n){
+  const r={1:"I",2:"II",3:"III",4:"IV",5:"V",6:"VI",7:"VII"};
+  return r[n]||n;
+}
+
+function normalizeFormula(s){
+  // Convert unicode subscripts to plain digits, collapse whitespace, normalise hydrate dot.
+  // Do NOT lowercase — element symbols are case-sensitive (HCl ≠ HCL).
+  return s.trim()
+    .replace(/[\u2080-\u2089]/g, d => String.fromCharCode(d.charCodeAt(0)-8272))
+    .replace(/\s+/g,"")
+    .replace(/[.*\u00B7]/g, "\u00B7");
+}
+
+function normalizeName(s){
+  return s.trim().toLowerCase().replace(/\s+/g," ");
+}
+
+// Build ionic formula from charges, returns {display, raw}
+function buildIonicFormula(catFormula, catCharge, anFormula, anCharge, isPolyAnion, isCatAmmonium){
+  const lcmVal = lcm(catCharge, anCharge);
+  const catN = lcmVal / catCharge;
+  const anN  = lcmVal / anCharge;
+
+  const useCatParen = isCatAmmonium && catN > 1;
+  const useAnParen  = isPolyAnion && anN > 1;
+
+  const toSub = n => n > 1 ? n.toString().split('').map(c=>'₀₁₂₃₄₅₆₇₈₉'[+c]).join('') : '';
+  const digitsToSub = s => s.replace(/\d+/g, d => d.split('').map(c=>'₀₁₂₃₄₅₆₇₈₉'[+c]).join(''));
+
+  function buildPart(f, n, useParen){
+    const fSub = digitsToSub(f);
+    if(n===1) return fSub;
+    if(useParen) return `(${fSub})${toSub(n)}`;
+    return `${fSub}${toSub(n)}`;
+  }
+  const display = buildPart(catFormula, catN, useCatParen) + buildPart(anFormula, anN, useAnParen);
+
+  function buildPartRaw(f, n, useParen){
+    const fd = f.replace(/[\u2080-\u2089]/g, d=>String.fromCharCode(d.charCodeAt(0)-8272));
+    if(n===1) return fd;
+    if(useParen) return `(${fd})${n}`;
+    return `${fd}${n}`;
+  }
+  const raw = buildPartRaw(catFormula, catN, useCatParen)
+            + buildPartRaw(anFormula.replace(/[\u2080-\u2089]/g,d=>String.fromCharCode(d.charCodeAt(0)-8272)), anN, useAnParen);
+
+  return {display, raw};
+}
+
+// HTML formula: subscript digits after element symbols/parens; leave hydrate coefficient alone
+// The middle dot · and the coefficient before H in hydrates must NOT be subscripted.
+function htmlFormula(raw){
+  // Handle hydrate dot notation: split on ·, process each part, rejoin
+  if(raw.includes('\u00B7')){
+    const parts = raw.split('\u00B7');
+    return parts.map((p,i) => i===0 ? htmlFormulaSimple(p) : htmlHydrateSuffix(p)).join('\u00B7');
+  }
+  return htmlFormulaSimple(raw);
+}
+function htmlFormulaSimple(raw){
+  return raw
+    .replace(/\(([^)]+)\)(\d+)/g, (_,g,n)=>`(${htmlFormulaSimple(g)})<sub>${n}</sub>`)
+    .replace(/([A-Za-z)])(\d+)/g,  (_,l,n)=>`${l}<sub>${n}</sub>`);
+}
+// For the suffix after · in hydrates, e.g. "5H2O" — "5" is a coefficient (normal), "2" is subscript
+function htmlHydrateSuffix(s){
+  // Match optional leading coefficient digits, then the rest
+  return s.replace(/^(\d+)(.+)$/, (_,coef,rest) => `${coef}${htmlFormulaSimple(rest)}`);
+}
+
+function formatAnswerForDisplay(q){
+  if(q.mode==='formula') return htmlFormula(q.answerRaw);
+  if(q.mode==='spot-error'){
+    return q.wasError
+      ? `${htmlFormula(q.answerRaw)} <span style="color:var(--muted);font-size:0.85em">(wrong as shown)</span>`
+      : 'Correct as shown — no error';
+  }
+  return q.answerRaw;
+}
+
+// ═══════════════════════════════════════════════════════════════
+// QUESTION GENERATORS
+// ═══════════════════════════════════════════════════════════════
+
+// Build the type list from checkboxes (prefix = 'opt', 'se', or 'fq')
+function getTypes(prefix){
+  const types = [];
+  const m = (id, type) => { if(document.getElementById(id)?.checked) types.push(type); };
+  m(`${prefix}-binary-ionic`, 'binary-ionic');
+  m(`${prefix}-multi-ionic`,  'multi-ionic');
+  m(`${prefix}-poly-ionic`,   'poly-ionic');
+  m(`${prefix}-covalent`,     'covalent');
+  m(`${prefix}-binary-acids`, 'binary-acid');
+  m(`${prefix}-oxyacids`,     'oxyacid');
+  m(`${prefix}-hydrates`,     'hydrate');
+  return types.length ? types : ['binary-ionic'];
+}
+
+function makeQuestion(types, direction){
+  const type = rand(types);
+  let q;
+  switch(type){
+    case 'binary-ionic': q = makeBinaryIonicQ(direction, false); break;
+    case 'multi-ionic':  q = makeBinaryIonicQ(direction, true);  break;
+    case 'poly-ionic':   q = makePolyIonicQ(direction); break;
+    case 'covalent':     q = makeCovalentQ(direction); break;
+    case 'binary-acid':  q = makeBinaryAcidQ(direction); break;
+    case 'oxyacid':      q = makeOxyacidQ(direction); break;
+    case 'hydrate':      q = makeHydrateQ(direction); break;
+  }
+  return q;
+}
+
+function getDirection(){
+  const v = document.querySelector('input[name=qdir]:checked')?.value || 'both';
+  if(v==='name2formula') return 'n2f';
+  if(v==='formula2name') return 'f2n';
+  return Math.random()<0.5 ? 'n2f' : 'f2n';
+}
+
+function makeBinaryIonicQ(direction, multi){
+  const cat = multi ? rand(MULTIVALENT_CATIONS) : rand(MONOVALENT_CATIONS);
+  const an  = rand(SIMPLE_ANIONS);
+  const catCharge = multi ? rand(cat.charges) : cat.charge;
+  const {display, raw} = buildIonicFormula(cat.formula, catCharge, an.formula, an.charge, false, false);
+
+  const romanStr = multi ? ` (${toRoman(catCharge)})` : '';
+  const fullName = `${cat.name}${romanStr} ${an.name}`;
+  const badge    = multi ? 'Binary Ionic (multivalent)' : 'Binary Ionic';
+  const ct       = multi ? 'multi-ionic' : 'binary-ionic';
+
+  return direction==='n2f' ? {
+    badge, prompt:"Write the chemical formula for:",
+    body:fullName, bodyHtml:fullName,
+    answerDisplay:display, answerRaw:raw,
+    inputHint:'e.g. NaCl, Fe2O3',
+    mode:'formula', askType:'n2f', compoundType:ct,
+  } : {
+    badge, prompt:"Name this compound:",
+    body:display, bodyHtml:htmlFormula(raw),
+    answerDisplay:fullName, answerRaw:fullName,
+    inputHint: multi ? 'Include Roman numeral, e.g. iron (II) chloride' : 'e.g. sodium chloride',
+    mode:'name', askType:'f2n', compoundType:ct,
+  };
+}
+
+function makePolyIonicQ(direction){
+  const useAmmonium = Math.random() < 0.2;
+  let catName, catFormula, catCharge, catIsPoly;
+
+  if(useAmmonium){
+    catName='ammonium'; catFormula='NH₄'; catCharge=1; catIsPoly=true;
+  } else {
+    const useMulti = Math.random()<0.4;
+    if(useMulti){
+      const cat = rand(MULTIVALENT_CATIONS);
+      catCharge=rand(cat.charges); catName=cat.name; catFormula=cat.formula; catIsPoly=false;
+    } else {
+      const cat = rand(MONOVALENT_CATIONS);
+      catName=cat.name; catFormula=cat.formula; catCharge=cat.charge; catIsPoly=false;
+    }
+  }
+
+  const an = rand(POLYATOMIC_ANIONS);
+  const {display, raw} = buildIonicFormula(
+    catIsPoly ? 'NH₄' : catFormula, catCharge,
+    an.formula, an.charge, true, catIsPoly
+  );
+
+  const isMulti = !catIsPoly && MULTIVALENT_CATIONS.some(m=>m.name===catName);
+  const romanStr = isMulti ? ` (${toRoman(catCharge)})` : '';
+  const fullName = `${catName}${romanStr} ${an.name}`;
+
+  return direction==='n2f' ? {
+    badge:'Polyatomic Ionic', prompt:"Write the chemical formula for:",
+    body:fullName, bodyHtml:fullName,
+    answerDisplay:display, answerRaw:raw,
+    inputHint:'Use ( ) around polyatomic groups when subscript > 1',
+    mode:'formula', askType:'n2f', compoundType:'poly-ionic',
+  } : {
+    badge:'Polyatomic Ionic', prompt:"Name this compound:",
+    body:display, bodyHtml:htmlFormula(raw),
+    answerDisplay:fullName, answerRaw:fullName,
+    inputHint: isMulti ? 'Include Roman numeral, e.g. iron (II) sulfate' : 'e.g. sodium nitrate',
+    mode:'name', askType:'f2n', compoundType:'poly-ionic',
+  };
+}
+
+function makeCovalentQ(direction){
+  const c = rand(COVALENT_COMPOUNDS);
+  const displayFormula = c.formula.replace(/\d+/g, d=>d.split('').map(ch=>'₀₁₂₃₄₅₆₇₈₉'[+ch]).join(''));
+  return direction==='n2f' ? {
+    badge:'Covalent (Molecular)', prompt:'Write the chemical formula for:',
+    body:c.name, bodyHtml:c.name,
+    answerDisplay:displayFormula, answerRaw:c.formula,
+    inputHint:'e.g. CO2, N2O4',
+    mode:'formula', askType:'n2f', compoundType:'covalent',
+  } : {
+    badge:'Covalent (Molecular)', prompt:'Name this compound:',
+    body:displayFormula, bodyHtml:htmlFormula(c.formula),
+    answerDisplay:c.name, answerRaw:c.name,
+    inputHint:'Use Greek prefixes, e.g. dinitrogen tetroxide',
+    mode:'name', askType:'f2n', compoundType:'covalent',
+  };
+}
+
+function makeBinaryAcidQ(direction){
+  const a = rand(BINARY_ACID_ANIONS);
+  return direction==='n2f' ? {
+    badge:'Binary Acid', prompt:'Write the chemical formula for:',
+    body:a.name, bodyHtml:a.name,
+    answerDisplay:htmlFormula(a.fraw), answerRaw:a.fraw,
+    inputHint:'e.g. HCl, H2S',
+    mode:'formula', askType:'n2f', compoundType:'binary-acid',
+  } : {
+    badge:'Binary Acid', prompt:'Name this acid:',
+    body:htmlFormula(a.fraw), bodyHtml:htmlFormula(a.fraw),
+    answerDisplay:a.name, answerRaw:a.name,
+    inputHint:'Format: hydro[stem]ic acid',
+    mode:'name', askType:'f2n', compoundType:'binary-acid',
+  };
+}
+
+function makeOxyacidQ(direction){
+  const a = rand(OXYACID_MAP);
+  return direction==='n2f' ? {
+    badge:'Oxyacid', prompt:'Write the chemical formula for:',
+    body:a.name, bodyHtml:a.name,
+    answerDisplay:a.formula, answerRaw:a.fraw,
+    inputHint:'e.g. H2SO4, HNO3',
+    mode:'formula', askType:'n2f', compoundType:'oxyacid',
+  } : {
+    badge:'Oxyacid', prompt:'Name this acid:',
+    body:a.formula, bodyHtml:htmlFormula(a.fraw),
+    answerDisplay:a.name, answerRaw:a.name,
+    inputHint:'e.g. sulfuric acid, nitrous acid',
+    mode:'name', askType:'f2n', compoundType:'oxyacid',
+  };
+}
+
+function makeHydrateQ(direction){
+  const h = rand(HYDRATES);
+  const prefix = GREEK[h.water] || String(h.water);
+  const hydrateWord = prefix + 'hydrate';
+  const fullName = `${h.anhydrousName} ${hydrateWord}`;
+
+  // Raw: CuSO4·5H2O  (middle dot, then digit coefficient, then H2O)
+  const rawFormula = `${h.anhydrous}\u00B7${h.water}H2O`;
+
+  // Display: CuSO₄·5H₂O  (anhydrous subscripted, dot, coefficient normal, H₂O subscripted)
+  const anhydrousDisplay = h.anhydrous.replace(/\d+/g, d => d.split('').map(c=>'₀₁₂₃₄₅₆₇₈₉'[+c]).join(''));
+  const displayFormula   = `${anhydrousDisplay}\u00B7${h.water}H\u2082O`;
+
+  // bodyHtml for formula→name question (uses htmlFormula which now knows about ·)
+  const bodyHtml = htmlFormula(rawFormula);
+
+  return direction==='n2f' ? {
+    badge:'Hydrate', prompt:'Write the chemical formula for:',
+    body:fullName, bodyHtml:fullName,
+    answerDisplay:displayFormula, answerRaw:rawFormula,
+    inputHint:'Use a dot (·) or period between compound and water, e.g. CuSO4·5H2O or CuSO4.5H2O',
+    mode:'formula', askType:'n2f', compoundType:'hydrate',
+  } : {
+    badge:'Hydrate', prompt:'Name this hydrate:',
+    body:displayFormula, bodyHtml,
+    answerDisplay:fullName, answerRaw:fullName,
+    inputHint:'e.g. copper (II) sulfate pentahydrate',
+    mode:'name', askType:'f2n', compoundType:'hydrate',
+  };
+}
+
+// ── Spot the Error ──────────────────────────────────────────────
+function wrapAsSpotError(q, errorRate){
+  const nameRaw            = q.mode==='formula' ? q.body            : q.answerRaw;
+  const correctFormulaRaw  = q.mode==='formula' ? q.answerRaw       : q.body;
+
+  const makeError = Math.random() < errorRate;
+  const shownFormulaRaw = makeError ? injectFormulaError(correctFormulaRaw) : correctFormulaRaw;
+
+  return {
+    badge: q.badge + ' · Spot the Error',
+    prompt: 'Is this name/formula pair correct? If not, type the corrected formula. If correct, type "correct".',
+    body: `${nameRaw}  =  ${shownFormulaRaw}`,
+    bodyHtml: `${nameRaw}&nbsp;&nbsp;=&nbsp;&nbsp;${htmlFormula(shownFormulaRaw)}`,
+    answerDisplay: makeError ? htmlFormula(correctFormulaRaw) : 'correct',
+    answerRaw: makeError ? correctFormulaRaw : 'correct',
+    inputHint: 'Type "correct" if no error, or the corrected formula if wrong.',
+    mode:'spot-error', askType:'spot-error',
+    compoundType: q.compoundType,
+    wasError: makeError, shownFormulaRaw,
+  };
+}
+
+function injectFormulaError(formulaRaw){
+  // Don't corrupt the hydrate coefficient (the number right after ·)
+  // Work only on the anhydrous part if it's a hydrate
+  let workOn = formulaRaw, suffix = '';
+  const dotIdx = formulaRaw.indexOf('\u00B7');
+  if(dotIdx !== -1){
+    workOn = formulaRaw.slice(0, dotIdx);
+    suffix = formulaRaw.slice(dotIdx);
+  }
+
+  const digitMatches = [...workOn.matchAll(/\d+/g)];
+  if(digitMatches.length === 0){
+    const m = workOn.match(/([A-Z][a-z]?)$/);
+    return m ? workOn.slice(0, m.index) + m[1] + '2' + suffix : workOn + '2' + suffix;
+  }
+  const pick = rand(digitMatches);
+  const oldVal = parseInt(pick[0]);
+  const candidates = [oldVal+1, oldVal-1, oldVal+2].filter(v=>v>=2 && v!==oldVal);
+  const newVal = candidates.length ? rand(candidates) : oldVal+1;
+  const corrupted = workOn.slice(0, pick.index) + newVal + workOn.slice(pick.index + pick[0].length);
+  return corrupted + suffix;
+}
+
+// ═══════════════════════════════════════════════════════════════
+// ANSWER CHECKING
+// ═══════════════════════════════════════════════════════════════
+function checkAnswerCorrect(userInput, q){
+  const expected = q.answerRaw;
+
+  if(q.mode==='spot-error'){
+    const userN = normalizeName(userInput).replace(/[!.]/g,'');
+    if(!q.wasError){
+      return ['correct','ok','okay','yes','no error','none','right'].includes(userN);
+    } else {
+      // Formulas are case-sensitive: HCl ≠ HCL
+      return normalizeFormula(userInput) === normalizeFormula(expected);
+    }
+  }
+
+  if(q.mode==='formula'){
+    // Case-sensitive: HCl ≠ HCL, NaCl ≠ NaCL
+    return normalizeFormula(userInput) === normalizeFormula(expected);
+  } else {
+    // Names are case-insensitive
+    const userN = normalizeName(userInput);
+    const expN  = normalizeName(expected);
+    if(userN===expN) return true;
+    const strip = s=>s.replace(/[\s()]/g,'').toLowerCase();
+    return strip(userN)===strip(expN);
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════
+// SESSION CONTROL
+// ═══════════════════════════════════════════════════════════════
+function startSession(mode){
+  // Gather config based on mode
+  let types, total, direction;
+
+  if(mode==='practice'){
+    types = getTypes('opt');
+    total = parseInt(document.getElementById('opt-count').value)||20;
+    direction = null; // getDirection() called per-question
+  } else if(mode==='spot'){
+    types = getTypes('se');
+    total = parseInt(document.getElementById('se-count').value)||20;
+    session.spotErrorRate = parseFloat(document.querySelector('input[name=se-errfreq]:checked')?.value||'0.5');
+    direction = null;
+  } else { // test
+    types = getTypes('fq');
+    total = parseInt(document.getElementById('fq-count').value)||30;
+    if(!confirm(`Start the test? ${total} questions, mixed direction. No reference tables or give-up option.`)) return;
+  }
+
+  if(!types.length){ alert('Select at least one compound type.'); return; }
+
+  session.mode        = mode;
+  session.types       = types;
+  session.total       = total;
+  session.current     = 0;
+  session.right       = 0;
+  session.wrong       = 0;
+  session.history     = [];
+  session.answered    = false;
+  session.redoQueue   = null;
+
+  // Hide home panels
+  document.querySelector('.mode-tabs').style.display='none';
+  document.querySelectorAll('.setup-panel').forEach(p=>p.style.display='none');
+  document.getElementById('results-panel').style.display='none';
+  document.getElementById('quiz-panel').style.display='block';
+
+  // Reference panel: shown for practice+spot, hidden for test
+  const showHelp = (mode !== 'test');
+  document.getElementById('help-panel').style.display = showHelp ? 'block' : 'none';
+
+  // Mode banner
+  const banner = document.getElementById('quiz-mode-banner');
+  if(mode==='practice'){ banner.className='quiz-mode-banner mode-practice'; banner.textContent='📚 Practice'; }
+  else if(mode==='spot'){ banner.className='quiz-mode-banner mode-spot'; banner.textContent='🔍 Spot the Error'; }
+  else { banner.className='quiz-mode-banner mode-test'; banner.textContent='📝 Testing'; }
+
+  updateStats();
+  loadQuestion();
+}
+
+function loadQuestion(){
+  if(session.current >= session.total){ showResults(); return; }
+
+  let q;
+  if(session.redoQueue){
+    q = session.redoQueue[session.current];
+  } else if(session.mode==='spot'){
+    // generate a base question, then always wrap it as spot-error
+    const baseTypes = session.types;
+    const base = makeQuestion(baseTypes, Math.random()<0.5?'n2f':'f2n');
+    q = wrapAsSpotError(base, session.spotErrorRate);
+  } else {
+    const dir = session.mode==='test' ? (Math.random()<0.5?'n2f':'f2n') : getDirection();
+    q = makeQuestion(session.types, dir);
+  }
+  currentQ = q;
+  session.answered = false;
+
+  document.getElementById('q-badge').textContent   = currentQ.badge;
+  document.getElementById('q-prompt').textContent  = currentQ.prompt;
+  document.getElementById('q-body').innerHTML      = currentQ.bodyHtml;
+  document.getElementById('input-hint').textContent= currentQ.inputHint;
+
+  const inp = document.getElementById('answer-input');
+  inp.innerHTML = '';
+  inp.className = 'answer-editable';
+  inp.contentEditable = 'true';
+  inp.setAttribute('data-placeholder',
+    currentQ.mode==='formula' ? 'Formula… (digits auto-subscript)' :
+    currentQ.mode==='spot-error' ? '"correct" or the fixed formula…' : 'Name…');
+  inp.focus();
+
+  const fb = document.getElementById('feedback');
+  fb.style.display='none'; fb.className='feedback-box'; fb.innerHTML='';
+
+  document.getElementById('btn-check').disabled=false;
+  document.getElementById('btn-giveup').style.display = session.mode==='test' ? 'none' : '';
+  document.getElementById('btn-next').style.display='none';
+
+  updateStats();
+  if(session.mode!=='test') buildHelp();
+}
+
+function checkAnswer(){
+  if(session.answered) return;
+  const inp = document.getElementById('answer-input');
+  const userInput = getAnswerText(inp).trim();
+  if(!userInput) return;
+
+  session.answered = true;
+  session.current++;
+  const correct = checkAnswerCorrect(userInput, currentQ);
+  if(correct) session.right++; else session.wrong++;
+  session.history.push({q:currentQ, userInput, correct});
+
+  inp.classList.add(correct?'correct':'wrong');
+  inp.contentEditable='false';
+
+  const fb = document.getElementById('feedback');
+  fb.style.display='block';
+  if(correct){
+    fb.classList.add('correct');
+    fb.innerHTML='✓ Correct!';
+  } else {
+    fb.classList.add('wrong');
+    fb.innerHTML=`✗ Not quite. The correct answer is:<br><span class="correct-answer">${formatAnswerForDisplay(currentQ)}</span>`;
+  }
+
+  document.getElementById('btn-check').disabled=true;
+  document.getElementById('btn-giveup').style.display='none';
+  document.getElementById('btn-next').style.display='';
+  updateStats();
+}
+
+function giveUp(){
+  if(session.answered) return;
+  session.answered=true; session.current++; session.wrong++;
+  const inp=document.getElementById('answer-input');
+  inp.contentEditable='false'; inp.classList.add('wrong');
+  session.history.push({q:currentQ, userInput:'—', correct:false, gaveUp:true});
+  const fb=document.getElementById('feedback');
+  fb.style.display='block'; fb.classList.add('wrong');
+  fb.innerHTML=`Answer: <span class="correct-answer">${formatAnswerForDisplay(currentQ)}</span>`;
+  document.getElementById('btn-check').disabled=true;
+  document.getElementById('btn-giveup').style.display='none';
+  document.getElementById('btn-next').style.display='';
+  updateStats();
+}
+
+function nextQuestion(){ loadQuestion(); }
+
+function updateStats(){
+  document.getElementById('stat-q').textContent     = Math.min(session.current+1, session.total);
+  document.getElementById('stat-total').textContent = session.total;
+  document.getElementById('stat-right').textContent = session.right;
+  document.getElementById('stat-wrong').textContent = session.wrong;
+  const pct = session.total>0 ? (session.current/session.total)*100 : 0;
+  document.getElementById('progress-fill').style.width = pct+'%';
+}
+
+function endSession(){
+  if(!confirm('End this session early and see results?')) return;
+  showResults();
+}
+
+function showResults(){
+  document.getElementById('quiz-panel').style.display='none';
+  document.getElementById('help-panel').style.display='none';
+  document.getElementById('results-panel').style.display='block';
+
+  const missed = session.history.filter(h=>!h.correct);
+  document.getElementById('btn-redo-missed').style.display = missed.length>0 ? '' : 'none';
+  document.getElementById('btn-redo-missed').textContent = `↻ Redo ${missed.length} Missed`;
+
+  const total = session.right+session.wrong;
+  const pct   = total>0 ? Math.round((session.right/total)*100) : 0;
+  const grade = pct>=90?'🏆':pct>=70?'👍':pct>=50?'📖':'💡';
+
+  const titles = {practice:'Practice Complete',spot:'Spot the Error — Complete',test:'Test Complete'};
+  document.getElementById('res-title').textContent = titles[session.mode]||'Session Complete';
+  document.getElementById('res-print-row').style.display = session.mode==='test' ? 'flex' : 'none';
+
+  document.getElementById('res-score').innerHTML =
+    `<span style="color:var(--accent)">${session.right}</span><span style="color:var(--muted);font-size:1.8rem"> / ${total}</span>`;
+  document.getElementById('res-detail').textContent = `${pct}% correct  ${grade}`;
+
+  const hist = document.getElementById('result-history');
+  hist.innerHTML='<div style="font-size:0.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px">Question Review</div>';
+  session.history.forEach((h,i)=>{
+    const cls  = h.correct?'r-correct':'r-wrong';
+    const icon = h.correct?'✓':'✗';
+    const qLabel = h.q.askType==='spot-error'
+      ? `Spot the Error: <em>${h.q.body}</em>`
+      : h.q.askType==='n2f'
+        ? `Name → Formula: <em>${h.q.body}</em>`
+        : `Formula → Name: <em>${htmlFormula(h.q.answerRaw.replace(/[\u2080-\u2089]/g,d=>String.fromCharCode(d.charCodeAt(0)-8272)))}</em>`;
+    const ans = h.correct
+      ? formatAnswerForDisplay(h.q)
+      : `<span class="your-ans">${h.gaveUp?'gave up':h.userInput}</span> → ${formatAnswerForDisplay(h.q)}`;
+    hist.innerHTML+=`<div class="result-row ${cls}"><span class="icon">${icon}</span><span class="rq">${i+1}. ${qLabel}</span><span class="ra">${ans}</span></div>`;
+  });
+}
+
+function redoMissed(){
+  const missed = session.history.filter(h=>!h.correct).map(h=>h.q);
+  if(!missed.length) return;
+
+  session.total=missed.length; session.current=0; session.right=0; session.wrong=0;
+  session.history=[]; session.answered=false; session.redoQueue=missed;
+  // Redo is always practice-style
+  const prevMode = session.mode;
+  session.mode = prevMode==='test' ? 'practice' : prevMode;
+
+  document.getElementById('results-panel').style.display='none';
+  document.querySelector('.mode-tabs').style.display='none';
+  document.querySelectorAll('.setup-panel').forEach(p=>p.style.display='none');
+  document.getElementById('quiz-panel').style.display='block';
+  document.getElementById('help-panel').style.display='block';
+
+  const banner=document.getElementById('quiz-mode-banner');
+  banner.className='quiz-mode-banner mode-practice'; banner.textContent='↻ Redo Missed';
+
+  updateStats(); loadQuestion();
+}
+
+function printResults(){
+  const name = prompt('Enter your name (optional):','') || '';
+  const total = session.right+session.wrong;
+  const pct   = total>0 ? Math.round((session.right/total)*100) : 0;
+  const date  = new Date().toLocaleDateString();
+  let rows='';
+  session.history.forEach((h,i)=>{
+    const dir = h.q.askType==='spot-error' ? 'Spot the Error' : h.q.askType==='n2f' ? 'Name → Formula' : 'Formula → Name';
+    rows+=`<tr style="background:${h.correct?'#eafaf0':'#fdeeee'}">
+      <td>${i+1}</td><td>${h.q.badge}</td><td>${dir}</td>
+      <td>${h.q.body}</td><td>${h.gaveUp?'(gave up)':h.userInput}</td>
+      <td>${h.q.answerRaw}</td><td>${h.correct?'✓':'✗'}</td></tr>`;
+  });
+  const win=window.open('','_blank');
+  win.document.write(`<html><head><title>Nomenclature Test Results</title><style>
+    body{font-family:Arial,sans-serif;padding:30px;color:#222;}
+    h1{font-size:1.4rem;margin-bottom:4px;}
+    .meta{color:#555;font-size:0.9rem;margin-bottom:20px;}
+    table{border-collapse:collapse;width:100%;font-size:0.85rem;}
+    th,td{border:1px solid #ccc;padding:6px 8px;text-align:left;}
+    th{background:#333;color:#fff;}
+    .score{font-size:1.3rem;font-weight:bold;margin:14px 0;}
+  </style></head><body>
+  <h1>Chemical Nomenclature — Test Results</h1>
+  <div class="meta">Name: ${name||'_______________'} &nbsp;|&nbsp; Date: ${date}</div>
+  <div class="score">Score: ${session.right} / ${total} (${pct}%)</div>
+  <table><tr><th>#</th><th>Type</th><th>Direction</th><th>Question</th><th>Your Answer</th><th>Correct</th><th>✓/✗</th></tr>
+  ${rows}</table></body></html>`);
+  win.document.close(); win.focus(); win.print();
+}
+
+// ═══════════════════════════════════════════════════════════════
+// HELP / REFERENCE TABLES
+// ═══════════════════════════════════════════════════════════════
+let helpOpen=false;
+function toggleHelp(){
+  helpOpen=!helpOpen;
+  document.getElementById('help-body').classList.toggle('open',helpOpen);
+  document.getElementById('help-arrow').textContent=helpOpen?'▲':'▼';
+}
+
+function buildHelp(){
+  const body=document.getElementById('help-body');
+  body.innerHTML='';
+  const wrap=document.createElement('div');
+  wrap.className='ref-tables';
+
+  const ct = currentQ?.compoundType;
+  if(ct==='covalent' || ct==='hydrate') wrap.appendChild(tableGreek());
+  if(ct==='hydrate')      wrap.appendChild(tableHydrates());
+  if(ct==='binary-acid')  wrap.appendChild(tableBinaryAcids());
+  if(ct==='oxyacid')      wrap.appendChild(tableOxyacids());
+
+  // Always show relevant ion tables
+  const prefix = session.mode==='spot' ? 'se' : 'opt';
+  const get = id => document.getElementById(id)?.checked;
+  if(get(`${prefix}-binary-ionic`) || get(`${prefix}-poly-ionic`))
+    wrap.appendChild(tableCations(MONOVALENT_CATIONS,'Monovalent Cations'));
+  if(get(`${prefix}-multi-ionic`) || get(`${prefix}-poly-ionic`))
+    wrap.appendChild(tableCationsMulti());
+  if(get(`${prefix}-poly-ionic`))
+    wrap.appendChild(tablePolyAnions());
+  if(get(`${prefix}-binary-ionic`) || get(`${prefix}-multi-ionic`) || get(`${prefix}-poly-ionic`))
+    wrap.appendChild(tableSimpleAnions());
+
+  body.appendChild(wrap);
+}
+
+function makeTable(title, headers, rows){
+  const div=document.createElement('div');
+  div.className='ref-table-wrap';
+  div.innerHTML=`<h4>${title}</h4>`;
+  const t=document.createElement('table');
+  t.className='ref';
+  t.innerHTML='<tr>'+headers.map(h=>`<th>${h}</th>`).join('')+'</tr>'+
+    rows.map(r=>`<tr>${r.map((c,i)=>`<td class="${i===0?'name':''}">${c}</td>`).join('')}</tr>`).join('');
+  div.appendChild(t);
+  return div;
+}
+
+function tableCations(list, title){
+  return makeTable(title,['Name','Symbol','Charge'],list.map(c=>[c.name,c.formula,`${c.charge}+`]));
+}
+function tableCationsMulti(){
+  return makeTable('Multivalent Cations',['Name','Symbol','Charges'],
+    MULTIVALENT_CATIONS.map(c=>[c.name,c.formula,c.charges.map(ch=>ch+'+').join(', ')]));
+}
+function tableSimpleAnions(){
+  return makeTable('Simple Anions',['Name','Symbol','Charge'],
+    SIMPLE_ANIONS.map(a=>[a.name,a.formula,`${a.charge}−`]));
+}
+function tablePolyAnions(){
+  // Show all polyatomic anions
+  return makeTable('Polyatomic Ions',['Name','Formula','Charge'],
+    POLYATOMIC_ANIONS.map(a=>[a.name,a.formula,`${a.charge}−`]));
+}
+function tableGreek(){
+  return makeTable('Greek Prefixes',['#','Prefix'],GREEK.slice(1).map((g,i)=>[(i+1).toString(),g]));
+}
+function tableHydrates(){
+  // Anhydrous column uses htmlFormula, water column shows e.g. 5·H₂O
+  return makeTable('Common Hydrates',['Name','Formula','Waters'],
+    HYDRATES.map(h=>[
+      h.anhydrousName,
+      htmlFormula(h.anhydrous),
+      `${h.water} H<sub>2</sub>O`
+    ]));
+}
+function tableBinaryAcids(){
+  return makeTable('Binary Acids',['Name','Formula'],
+    BINARY_ACID_ANIONS.map(a=>[a.name, htmlFormula(a.fraw)]));
+}
+function tableOxyacids(){
+  return makeTable('Oxyacids',['Name','Formula','From anion'],
+    OXYACID_MAP.map(a=>[a.name, htmlFormula(a.fraw), a.anion]));
+}
+
+// ═══════════════════════════════════════════════════════════════
+// LIVE SUBSCRIPT INPUT
+// ═══════════════════════════════════════════════════════════════
+function getAnswerText(el){
+  let out='';
+  el.childNodes.forEach(node=>{
+    if(node.nodeType===Node.TEXT_NODE) out+=node.textContent;
+    else if(node.nodeName==='SUB') out+=node.textContent;
+    else out+=node.textContent||'';
+  });
+  return out;
+}
+
+// Render subscripts in the answer field.
+// Rule: digits after element symbols / closing parens → subscript.
+//       digits immediately after · (hydrate coefficient) → NOT subscript.
+function renderSubscripts(el){
+  const text = getAnswerText(el);
+
+  // Detect hydrate separator: ·, ., or * between formula and coefficient
+  // Pattern: a letter or digit, then the separator, then a digit (coefficient)
+  const DOT = '\u00B7';
+  // Normalise any . or * that looks like a hydrate separator into ·
+  // Only normalise a period/asterisk that comes after an element letter/digit
+  // and is followed by a digit (the coefficient)
+  const normalised = text.replace(/([A-Za-z0-9])[.*](?=\d)/g, (_,pre) => pre + DOT);
+
+  let html;
+  if(normalised.includes(DOT)){
+    const dotIdx = normalised.indexOf(DOT);
+    const anhydrous = normalised.slice(0, dotIdx);
+    const suffix    = normalised.slice(dotIdx + 1); // e.g. "5H2O" or "10H2O"
+
+    // Anhydrous part: subscript all digits
+    const anhydrousHtml = anhydrous.replace(/\d+/g, m=>`<sub>${m}</sub>`);
+
+    // Suffix: leading digits = coefficient (normal size), rest gets element subscripting
+    const suffixHtml = suffix.replace(/^(\d+)(.*)$/s, (_,coef,rest) =>
+      `${coef}${rest.replace(/\d+/g, m=>`<sub>${m}</sub>`)}`
+    );
+
+    html = anhydrousHtml + DOT + suffixHtml;
+  } else {
+    html = normalised.replace(/\d+/g, m=>`<sub>${m}</sub>`);
+  }
+
+  if(el.innerHTML !== html){
+    el.innerHTML = html;
+    const range = document.createRange();
+    const sel   = window.getSelection();
+    range.selectNodeContents(el);
+    range.collapse(false);
+    sel.removeAllRanges();
+    sel.addRange(range);
+  }
+}
+
+const answerInputEl=document.getElementById('answer-input');
+answerInputEl.addEventListener('input',()=>renderSubscripts(answerInputEl));
+answerInputEl.addEventListener('keydown',e=>{
+  if(e.key==='Enter'){
+    e.preventDefault();
+    if(!session.answered) checkAnswer();
+    else nextQuestion();
+  }
+});
+answerInputEl.addEventListener('paste',e=>{
+  e.preventDefault();
+  const text=(e.clipboardData||window.clipboardData).getData('text/plain');
+  document.execCommand('insertText',false,text);
+});
+
+// Init: make sure the right panel is visible on load
+document.querySelector('.setup-panel.active').style.display='block';
+</script>
+</body>
+</html>
