@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap');
 
 /*
@@ -254,7 +253,34 @@ select:disabled {
 ========================================= */
 
 table {
-    width: 100%;
+    width: auto;
+    margin: 1.5rem auto;
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* Table headers */
+th {
+    padding: 0.65rem 1rem;
+    font-weight: 700;
+    text-align: left;
+    border-bottom: 2px solid #ccc;
+}
+
+/* Table cells */
+td {
+    padding: 0.6rem 1rem;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+/* Remove border from the last row */
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* Subtle hover effect */
+tbody tr:hover {
+    background-color: #f8f8f8;
 }
 
 img {
@@ -335,21 +361,29 @@ hr {
     }
 }
 
-  .two-columns {
+/* =========================================
+   Two Columns
+========================================= */
+
+.two-columns {
     display: flex;
     justify-content: space-between;
     align-items: center;
     width: 100%;
     gap: 2rem;
-  }
+}
 
-  .left {
+.left {
     text-align: left;
-  }
+}
 
-  .right {
+.right {
     text-align: right;
-  }
+}
+
+/* =========================================
+   Glossary
+========================================= */
 
 .glossary-term {
     position: relative;
@@ -387,4 +421,9 @@ hr {
 .glossary-term:focus-visible .glossary-tooltip {
     visibility: visible;
     opacity: 1;
+}
+
+iframe {
+    border: 1px solid #000;
+    border-radius: 4px;
 }
