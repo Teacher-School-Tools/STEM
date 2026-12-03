@@ -1,0 +1,25 @@
+---
+interface Props {
+    strand: string;
+    imageName: string;
+    alt?: string;
+    width?: string;
+}
+
+const {
+    strand,
+    imageName,
+    alt = "",
+    width = "auto"
+} = Astro.props;
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+
+const imagePath = `${base}/downloads/${strand}/${imageName}`;
+---
+
+<img
+    src={imagePath}
+    alt={alt}
+    style={`width: ${width}; max-width: 100%; height: auto;`}
+/>

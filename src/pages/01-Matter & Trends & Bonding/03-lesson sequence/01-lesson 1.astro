@@ -4,6 +4,7 @@ import YTE from "../../../components/YoutubeEmbed.astro"
 import DF from "../../../components/DownloadFile.astro"
 import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
 import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import Image from "../../../components/Image.astro"
 export const description = "A lesson on identifying ionic and molecular compounds, and nomenclature rules."
 
 ---
@@ -19,13 +20,104 @@ export const description = "A lesson on identifying ionic and molecular compound
 			<p>
 				In this lesson, students will review ionic and covalent bonds from SNC2D chemistry, as well as the nomenclature steps for naming these compounds.
 			</p>
+			<Image
+			strand="B"
+			imageName="img1.png"
+			width="50%"></Image>
 			<p>
 				The lesson will start with a sorting activity, where students are given 3 lists of words. Students will sort the words into two categories, and provide rationale for each one in a thinking classroom style.
 			</p>
 			<p>
-				The lists are as follows:
+				Sample lists are as follows:
 			</p>
-			
+			<table>
+				<thead>
+					<tr>
+						<th>List 1</th>
+						<th>List 2</th>
+						<th>List 3</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td>Oxygen</td>
+						<td>
+							Sodium chloride
+							<p>$(NaCl)$</p>
+						</td>
+						<td>
+							Carbon dioxide
+							<p>$(CO_2)$</p>
+						</td>
+					</tr>
+					<tr>
+						<td>Water</td>
+						<td>
+							Calcium carbonate
+							<p>$(CaCO_3)$</p>
+						</td>
+						<td>
+							Sodium oxide
+							<p>$(Na_2O)$</p>
+						</td>
+					</tr>
+					<tr>
+						<td>Carbon dioxide</td>
+						<td>
+							Magnesium oxide
+							<p>$(MgO)$</p>
+						</td>
+						<td>
+							Water
+							<p>$(H_2O)$</p>
+						</td>
+					</tr>
+					<tr>
+						<td>Ethanol</td>
+						<td>
+							Potassium nitrate
+							<p>$(KNO_3)$</p>
+						</td>
+						<td>
+							Calcium chloride
+							<p>$(CaCl_2)$</p>
+						</td>
+					</tr>
+					<tr>
+						<td>Nitrogen</td>
+						<td>
+							Lithium fluoride
+							<p>$(LiF)$</p>
+						</td>
+						<td>
+							Sulfur dioxide
+							<p>$(SO_2)$</p>
+						</td>
+					</tr>
+					<tr>
+						<td>Ammonia</td>
+						<td>
+							Ammonium chloride
+							<p>$(NH_4Cl)$</p>
+						</td>
+						<td>
+							Ammonia
+							<p>$(NH_3)$</p>
+						</td>
+					</tr>
+					<tr>
+						<td>Acetone</td>
+						<td>
+							Sodium sulfate
+							<p>$(Na_2SO_4)$</p>
+						</td>
+						<td>
+							Magnesium nitrate
+							<p>$(Mg(NO_3)_2)$</p>
+						</td>
+					</tr>
+				</tbody>
+			</table>
 			<p>
 				The following video can be played in its entirety as a quick review for students on how to identify ionic vs molecular compounds.
 			</p>
@@ -77,6 +169,19 @@ export const description = "A lesson on identifying ionic and molecular compound
 					</tr>
 				</tbody>
 			</table>
+
+			<p>
+				The nomenclature practicing and testing tool can be accessed by the link <a href="https://chemicalnomenclature.netlify.app/">here</a>, or the embedded app.
+			</p>
+
+			<iframe
+				src={`${import.meta.env.BASE_URL}/scripts/Hambley - Nomen Ver C (White).html`}
+				width="100%"
+				height="750"
+				title="Embedded HTML page"
+				style="border: none;"
+			></iframe>
+			<h2>Downloads</h2>
 			<p>The lesson plan and associated slidedeck can be downloaded below.</p>
 			<div class="two-columns">
 				<div class="left">
