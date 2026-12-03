@@ -1,7 +1,10 @@
 ---
 import ContentGrabber from "../../components/ContentGrabber.astro";
+import MainLayout from "../../layouts/MainLayout.astro";
 export const description = "This page contains all the links to the additional resources that do not belong to any specific strand."
 ---
-
+<MainLayout>
+    <h1>Contents</h1>
 <ContentGrabber
-dirIn="/09-Appendices"/>
+dirIn="/09-Appendices"></ContentGrabber>
+</MainLayout>

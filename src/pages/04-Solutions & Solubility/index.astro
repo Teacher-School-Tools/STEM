@@ -1,6 +1,11 @@
 ---
 import ContentGrabber from "../../components/ContentGrabber.astro";
+import MainLayout from "../../layouts/MainLayout.astro";
 export const description = "The content within Solutions & Solubility."
 ---
-<ContentGrabber dirIn="/04-Solutions & Solubility"></ContentGrabber>
+<MainLayout>
+    <h1>Contents</h1>
+<ContentGrabber 
+dirIn="/04-Solutions & Solubility"></ContentGrabber>
 
+</MainLayout>

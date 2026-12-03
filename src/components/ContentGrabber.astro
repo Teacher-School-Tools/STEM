@@ -1,6 +1,4 @@
 ---
-import MainLayout from "../layouts/MainLayout.astro";
-
 interface Props {
   dirIn: string;
   crawlSubdirs?: boolean;
@@ -166,26 +164,22 @@ uniqueItems.sort((a, b) =>
 
 ---
 
-<MainLayout>
-  <h1>Contents</h1>
+<div class="page-list">
+  {uniqueItems.map((item) => (
+    <div
+      class="page-item"
+      style={`--depth: ${item.depth}`}
+    >
+      <h2>
+        <a href={`${base}/${item.href}/`}>
+          {item.title}
+        </a>
+      </h2>
 
-  <div class="page-list">
-    {uniqueItems.map((item) => (
-      <div
-        class="page-item"
-        style={`--depth: ${item.depth}`}
-      >
-        <h2>
-          <a href={`${base}/${item.href}/`}>
-            {item.title}
-          </a>
-        </h2>
-
-        <p>{item.description}</p>
-      </div>
-    ))}
-  </div>
-</MainLayout>
+      <p>{item.description}</p>
+    </div>
+  ))}
+</div>
 
 <style>
   .page-list {
