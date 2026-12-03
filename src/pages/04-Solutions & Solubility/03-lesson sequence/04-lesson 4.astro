@@ -1,14 +1,55 @@
 ---
-import MainLayout from '../../../layouts/MainLayout.astro';
-export const description = "A lesson on intermolecular forces."
+import ITR from "../../../components/InTextReference.astro"
+import YTE from "../../../components/YoutubeEmbed.astro"
+import DF from "../../../components/DownloadFile.astro"
+import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
+import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import Image from "../../../components/Image.astro"
+export const description = "A lesson on identifying ionic and molecular compounds, and nomenclature rules."
+
 ---
 
 <!doctype html>
 <html lang="en">
-	<MainLayout>
-			<h1>Lesson 4</h1>
-			<p>
-				
-			</p>
-	</MainLayout>
+	<MainLayoutSub>
+		<h1>Lesson 4: Solubility Curve Formative Lab</h1>
+		<CurriculumExpectations
+		expectationsIn="E2.1, E2.3, E2.6, E3.4"></CurriculumExpectations>
+		<h2>Lesson Overview</h2>
+		<p>
+			In this lesson, students will be evaluated for learning through a 
+			lab experiment. In the experiment, students will be tasked with 
+			constructing a solubility curve for potassium nitrate in a water solution 
+			at varying temperatures.
+		</p>
+		<p>
+			A pre-lab worksheet will have students explain the reasonings 
+			behind their developed method, while a post-lab worksheet will 
+			have students use their constructed curves to answer calculation 
+			and conceptual questions.
+		</p>
+		<Image
+		strand="E"
+		imageName="img3.png"
+		width="70%"
+		caption="Figure E3.3 - Solubility curve of sucrose in water."></Image>
+		<h2>Downloads</h2>
+		<div class="two-columns">
+			<div class="left">
+				<DF 
+			file="public/downloads/E/Strand E Lesson 4 Plan.docx"
+			label="Download Lesson Plan"
+			filename="Strand E Lesson 4 Plan.docx"
+			description="Lesson plan on Solubility Curve Formative Lab"/>
+			</div>
+
+			<div class="right">
+				<DF
+			file="public/downloads/B/Strand E Lesson 4 Slidedeck.pptx"
+			label="Download Slidedeck"
+			filename="Strand E Lesson 4 Slidedeck.ppt"
+			description="Slide deck on Solubility Curve Formative Lab"/>
+			</div>
+		</div>
+	</MainLayoutSub>
 </html>

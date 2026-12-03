@@ -1,14 +1,58 @@
 ---
-import MainLayout from '../../../layouts/MainLayout.astro';
-export const description = "A lesson on how determine molecular polarity."
+import ITR from "../../../components/InTextReference.astro"
+import YTE from "../../../components/YoutubeEmbed.astro"
+import DF from "../../../components/DownloadFile.astro"
+import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
+import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import Image from "../../../components/Image.astro"
+export const description = "A lesson on identifying ionic and molecular compounds, and nomenclature rules."
+
 ---
 
 <!doctype html>
 <html lang="en">
-	<MainLayout>
-			<h1>Lesson 3</h1>
-			<p>
-				
-			</p>
-	</MainLayout>
+	<MainLayoutSub>
+		<h1>Lesson 3: Concentrations & Dilutions</h1>
+		<CurriculumExpectations
+		expectationsIn="E2.1, E2.2, E2.3"></CurriculumExpectations>
+		<h2>Lesson Overview</h2>
+		<p>
+			In this lesson, students will be formally introduced to the 
+			concentration equation and dilution equation. 
+		</p>
+		<Image
+		strand="E"
+		imageName="img2.png"
+		width="70%"
+		caption="Figure E3.2 - PhET Simulation UI."></Image>
+		<p>
+			Students will be asked to explore the following simulation and 
+			reflect on their findings to determine the relationship between 
+			concentration, volume, and moles. The simulation can be accessed
+			by the link <a href="https://phet.colorado.edu/sims/html/molarity/latest/molarity_all.html">here</a>.
+		</p>
+		<p>
+			Students will then explore the concentration equation through a thinking 
+			classroom format before elaborating their understanding to develop the 
+			dilution equation. 
+		</p>
+		<h2>Downloads</h2>
+		<div class="two-columns">
+			<div class="left">
+				<DF 
+			file="public/downloads/E/Strand E Lesson 3 Plan.docx"
+			label="Download Lesson Plan"
+			filename="Strand E Lesson 3 Plan.docx"
+			description="Lesson plan on Concentrations & Dilutions"/>
+			</div>
+
+			<div class="right">
+				<DF
+			file="public/downloads/B/Strand E Lesson 3 Slidedeck.pptx"
+			label="Download Slidedeck"
+			filename="Strand E Lesson 3 Slidedeck.ppt"
+			description="Slide deck on Concentrations & Dilutions"/>
+			</div>
+		</div>
+	</MainLayoutSub>
 </html>
