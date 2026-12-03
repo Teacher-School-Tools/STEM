@@ -3,6 +3,7 @@ import ITR from "../../../components/InTextReference.astro"
 import YTE from "../../../components/YoutubeEmbed.astro"
 import DF from "../../../components/DownloadFile.astro"
 import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
+import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
 export const description = "A lesson on identifying ionic and molecular compounds, and nomenclature rules."
 
 ---
@@ -10,8 +11,11 @@ export const description = "A lesson on identifying ionic and molecular compound
 <!doctype html>
 <html lang="en">
 	<MainLayoutSub>
-			<h1>Lesson 1</h1>
-			<h2>Ionic and Molecular Compounds Review and Nomenclature</h2>
+			<h1>Lesson 1: Ionic and Molecular Compounds Review and Nomenclature</h1>
+			<h2>Curriculum Expectations</h2>
+			<CurriculumExpectations
+			expectationsIn="B2.7, B3.4"/>
+			<h2>Lesson Overview</h2>
 			<p>
 				In this lesson, students will review ionic and covalent bonds from SNC2D chemistry, as well as the nomenclature steps for naming these compounds.
 			</p>
@@ -19,15 +23,60 @@ export const description = "A lesson on identifying ionic and molecular compound
 				The lesson will start with a sorting activity, where students are given 3 lists of words. Students will sort the words into two categories, and provide rationale for each one in a thinking classroom style.
 			</p>
 			<p>
+				The lists are as follows:
+			</p>
+			
+			<p>
 				The following video can be played in its entirety as a quick review for students on how to identify ionic vs molecular compounds.
 			</p>
 			<YTE 
 			id="1zCuTL81FVU"
 			title="Identifying Ionic vs. Molecular Compounds"/>
 			<p>
-				The steps of naming chemical compounds will then be reviewed
+				The steps of naming chemical compounds will then be reviewed. Below are a few examples that can be used to review binary compounds, binary acids, and polyatomic compounds.
 			</p>
-			
+			<table>
+				<thead>
+					<tr>
+						<th>Chemical Name</th>
+						<th>Chemical Formula</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td>sodium hydroxide</td>
+						<td><p is:raw>$NaOH$</p></td>
+					</tr>
+					<tr>
+						<td>aluminum sulfate</td>
+						<td><p is:raw>$Al_2 (SO_4 )_3$</p></td>
+					</tr>
+					<tr>
+						<td>gold nitrate</td>
+						<td><p is:raw>$Au(NO_3 )_3$</p></td>
+					</tr>
+					<tr>
+						<td>sodium phosfate</td>
+						<td><p is:raw>$Na_3 PO_4$</p></td>
+					</tr>
+					<tr>
+						<td>hydrochloric acid</td>
+						<td><p is:raw>$HCl$</p></td>
+					</tr>
+					<tr>
+						<td>hydrobromic acid</td>
+						<td><p is:raw>$HBr$</p></td>
+					</tr>
+					<tr>
+						<td>hydroiodic acid</td>
+						<td><p is:raw>$HI$</p></td>
+					</tr>
+					<tr>
+						<td>hydrosulfuric acid</td>
+						<td><p is:raw>$H_2 S$</p></td>
+					</tr>
+				</tbody>
+			</table>
 			<p>The lesson plan and associated slidedeck can be downloaded below.</p>
 			<div class="two-columns">
 				<div class="left">
