@@ -1,14 +1,63 @@
 ---
-import MainLayout from "../../../layouts/MainLayout.astro";
-export const description = "A lesson on how to draw Lewis structures."
+import ITR from "../../../components/InTextReference.astro"
+import YTE from "../../../components/YoutubeEmbed.astro"
+import DF from "../../../components/DownloadFile.astro"
+import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
+import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import Image from "../../../components/Image.astro"
+export const description = "A lesson on atmospheric pressure, the Kelvin scale, and Boyle's Law."
+
 ---
 
 <!doctype html>
 <html lang="en">
-	<MainLayout>
-			<h1>Lesson 2</h1>
-			<p>
-				
-			</p>
-	</MainLayout>
+	<MainLayoutSub>
+		<h1>Lesson 2: Atmospheric Pressure, Kelvin Scale and Boyle's Law </h1>
+		<h2>Curriculum Expectations</h2>
+		<CurriculumExpectations
+		expectationsIn="F2.2, F2.3"/>
+		<h2>Lesson Overview</h2>
+		<p>
+			In this lesson, students will:
+		</p>
+		<ol>
+			<li><p>Perform unit conversions of gas pressure (kPa, atm, mmHg, psi) and temperature (°C to K)</p></li>
+			<li>Collect and graph data to show the inverse relationship between pressure and volume</li>
+			<li><p>Calculate unknown variables in problems involving Boyle's Law $(P_1V_1 = P_2V_2)$, maintaining correct number of significant digits.</p></li>
+		</ol>
+		<h2>Downloads</h2>
+		<p>The lesson plan and associated slidedeck can be downloaded below.</p>
+		<div class="two-columns">
+			<div class="left">
+				<DF 
+			file="public/downloads/F/Strand F Lesson 2 Plan.docx"
+			label="Download Lesson Plan"
+			filename="Strand E Lesson 2 Plan.docx"
+			description="Lesson plan on KMT and the Atmosphere"/>
+			</div>
+
+			<div class="right">
+				<DF
+			file="public/downloads/F/Strand F Lesson 2 Slidedeck.pptx"
+			label="Download Slidedeck"
+			filename="Strand E Lesson 2 Slidedeck.ppt"/>
+			</div>
+		</div>
+		<p>The associated activities and assessments can be downloaded below.</p>
+		<div class="two-columns">
+			<div class="left">
+				<DF 
+			file="public/downloads/F/Strand F Lesson 2 Boyles Law Questions.docx"
+			label="Download Lesson Plan"
+			filename="Strand E Lesson 2 Boyles Law Questions.docx"/>
+			</div>
+
+			<div class="right">
+				<DF
+			file="public/downloads/F/Strand F Lesson 2 Exit Ticket.pdf"
+			label="Download Slidedeck"
+			filename="Strand E Lesson 2 Exit Ticket.pdf"/>
+			</div>
+		</div>
+	</MainLayoutSub>
 </html>

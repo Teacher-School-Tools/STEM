@@ -1,14 +1,64 @@
 ---
-import MainLayout from '../../../layouts/MainLayout.astro';
-export const description = "A lesson on intermolecular forces."
+import ITR from "../../../components/InTextReference.astro"
+import YTE from "../../../components/YoutubeEmbed.astro"
+import DF from "../../../components/DownloadFile.astro"
+import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
+import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import Image from "../../../components/Image.astro"
+export const description = "A lesson on the named gas laws."
+
 ---
 
 <!doctype html>
 <html lang="en">
-	<MainLayout>
-			<h1>Lesson 4</h1>
-			<p>
-				
-			</p>
-	</MainLayout>
+	<MainLayoutSub>
+		<h1>Lesson 4: Avogadro's Law; Molar Volume; Ideal Gas Law</h1>
+		<h2>Curriculum Expectations</h2>
+		<CurriculumExpectations
+		expectationsIn="F2.3, F3.6"/>
+		<h2>Lesson Overview</h2>
+		<p>
+			In this lesson, students will:
+		</p>
+		<ol>
+			<li>State Avogadro's Law and describe the ratio between number of moles and volume of gas, given constant temperature and pressure</li>
+			<li>Determine the number of moles, or the volume, of a gas sample at STP and SATP</li>
+			<li><p is:raw>Determine unknown values of $P, V, T, n$ and molar mass given the other variables, 
+				ensuring appropriate units are used for $P, V, T$ to correspond with $R = 8.314 \frac{kPa \cdot L}{mol \cdot K}$</p></li>
+		</ol>
+		<h2>Downloads</h2>
+		<p>The lesson plan and associated slidedeck can be downloaded below.</p>
+		<div class="two-columns">
+			<div class="left">
+				<DF 
+			file="public/downloads/F/Strand F Lesson 4 Plan.docx"
+			label="Download Lesson Plan"
+			filename="Strand E Lesson 4 Plan.docx"
+			description="Lesson plan on Avogadro's Law; Molar Volume; Ideal Gas Law"/>
+			</div>
+
+			<div class="right">
+				<DF
+			file="public/downloads/F/Strand F Lesson 4 Slidedeck.pptx"
+			label="Download Slidedeck"
+			filename="Strand E Lesson 4 Slidedeck.ppt"/>
+			</div>
+		</div>
+		<p>The associated activities and assessments can be downloaded below.</p>
+		<div class="two-columns">
+			<div class="left">
+				<DF 
+			file="public/downloads/F/Strand F Lesson 4 Ideal Gas Law Questions.docx"
+			label="Download Lesson Plan"
+			filename="Strand E Lesson 4 Ideal Gas Law Questions.docx"/>
+			</div>
+
+			<div class="right">
+				<DF
+			file="public/downloads/F/Strand F Lesson 4 Exit Ticket.pdf"
+			label="Download Slidedeck"
+			filename="Strand E Lesson 4 Exit Ticket.pdf"/>
+			</div>
+		</div>
+	</MainLayoutSub>
 </html>

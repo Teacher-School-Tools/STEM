@@ -1,14 +1,63 @@
 ---
-import MainLayout from '../../../layouts/MainLayout.astro';
-export const description = "A lesson on how determine molecular polarity."
+import ITR from "../../../components/InTextReference.astro"
+import YTE from "../../../components/YoutubeEmbed.astro"
+import DF from "../../../components/DownloadFile.astro"
+import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
+import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import Image from "../../../components/Image.astro"
+export const description = "A lesson on the named gas laws."
+
 ---
 
 <!doctype html>
 <html lang="en">
-	<MainLayout>
-			<h1>Lesson 3</h1>
-			<p>
-				
-			</p>
-	</MainLayout>
+	<MainLayoutSub>
+		<h1>Lesson 3: Charles's Law, Gay-Lussac's Law and the Combined Gas Law</h1>
+		<h2>Curriculum Expectations</h2>
+		<CurriculumExpectations
+		expectationsIn="F2.2, F2.3"/>
+		<h2>Lesson Overview</h2>
+		<p>
+			In this lesson, students will:
+		</p>
+		<ol>
+			<li>Describe the directly proportional relationship of temperature to volume and of temperature to pressure, based on the Kinetic Molecular Theory</li>
+			<li>Recall the temperatures and pressures at STP and SATP </li>
+			<li>Calculate appropriate quantities given various information, applying Charles's Law, Gay-Lussac's Law, and the Combined Gas Law (converting all temperatures to K) </li>
+		</ol>
+		<h2>Downloads</h2>
+		<p>The lesson plan and associated slidedeck can be downloaded below.</p>
+		<div class="two-columns">
+			<div class="left">
+				<DF 
+			file="public/downloads/F/Strand F Lesson 3 Plan.docx"
+			label="Download Lesson Plan"
+			filename="Strand E Lesson 3 Plan.docx"
+			description="Lesson plan on Charles's Law, Gay-Lussac's Law and the Combined Gas Law"/>
+			</div>
+
+			<div class="right">
+				<DF
+			file="public/downloads/F/Strand F Lesson 3 Slidedeck.pptx"
+			label="Download Slidedeck"
+			filename="Strand E Lesson 3 Slidedeck.ppt"/>
+			</div>
+		</div>
+		<p>The associated activities and assessments can be downloaded below.</p>
+		<div class="two-columns">
+			<div class="left">
+				<DF 
+			file="public/downloads/F/Strand F Lesson 3 Combined Gas Law Worksheet.docx"
+			label="Download Lesson Plan"
+			filename="Strand E Lesson 3 Combined Gas Law Worksheet.docx"/>
+			</div>
+
+			<div class="right">
+				<DF
+			file="public/downloads/F/Strand F Lesson 3 Exit Ticket.pdf"
+			label="Download Slidedeck"
+			filename="Strand E Lesson 3 Exit Ticket.pdf"/>
+			</div>
+		</div>
+	</MainLayoutSub>
 </html>
