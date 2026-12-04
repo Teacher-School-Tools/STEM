@@ -1,14 +1,64 @@
 ---
-import MainLayout from '../../../layouts/MainLayout.astro';
-export const description = "A lesson on how determine molecular polarity."
+import ITR from "../../../components/InTextReference.astro"
+import YTE from "../../../components/YoutubeEmbed.astro"
+import DF from "../../../components/DownloadFile.astro"
+import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
+import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import Image from "../../../components/Image.astro"
+export const description = "A lesson on determining the composition of unknown compounds."
+
 ---
 
 <!doctype html>
 <html lang="en">
-	<MainLayout>
-			<h1>Lesson 3</h1>
-			<p>
-				
-			</p>
-	</MainLayout>
+	<MainLayoutSub>
+		<h1>Lesson 3: Composition of Unknown Compounds</h1>
+		<CurriculumExpectations
+		expectationsIn="A1.8, A1.13, D2.2, D3.1"></CurriculumExpectations>
+		<h2>Lesson Overview</h2>
+		<p>
+			In this lesson, students be introduced to the law of definite 
+			proportions to and apply it to calculate mass percent and 
+			percentage composition from formulas and from data. Then, 
+			they will carry out a lab to determine the percentage of sugar 
+			in bubble-gum, comparing their result against the labelled nutrition facts.  
+		</p>
+		<YTE
+		id="xMoJkNOXdWI"
+		title="Calculating Percent Composition Of A Compound"></YTE>
+
+		<h2>Downloads</h2>
+		<div class="two-columns">
+			<div class="left">
+				<DF 
+			file="public/downloads/D/Strand D Lesson 3 Plan.docx"
+			label="Download Lesson Plan"
+			filename="Strand D Lesson 3 Plan.docx"
+			description="Lesson plan on Composition of Unknown Compounds"/>
+			</div>
+
+			<div class="right">
+				<DF
+			file="public/downloads/D/Strand D Lesson 3 Slidedeck.pptx"
+			label="Download Slidedeck"
+			filename="Strand D Lesson 3 Slidedeck.ppt"/>
+			</div>
+		</div>
+		<p>The associated activities and assessments can be downloaded below.</p>
+		<div class="two-columns">
+			<div class="left">
+				<DF 
+			file="public/downloads/D/Strand D Lesson 3 Exit Ticket"
+			label="Download Jellybean Activity"
+			filename="Strand D Lesson 3 Plan.docx"/>
+			</div>
+
+			<div class="right">
+				<DF
+			file="public/downloads/D/Strand D Lesson 3 Lab Activity Instructions"
+			label="Download Lab Activity Instructions"
+			filename="Strand D Lesson 3 Lab Activity Instructions"/>
+			</div>
+		</div>
+	</MainLayoutSub>
 </html>
