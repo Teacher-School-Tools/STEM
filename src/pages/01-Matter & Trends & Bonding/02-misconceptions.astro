@@ -1,15 +1,84 @@
 ---
-import MainLayout from '../../layouts/MainLayout.astro';
-export const description = "Common misconceptions when it comes to learning about matter, chemical trends, and chemical bonding."
+import MainLayoutSub from '../../layouts/MainLayoutSub.astro';
+export const description = "Common misconceptions when it comes to learning about matter, chemical trends, and chemical bonding.";
+import Image from "../../components/Image.astro";
 
 ---
 
 <!doctype html>
 <html lang="en">
-	<MainLayout>
+	<MainLayoutSub>
 			<h1>Misconceptions</h1>
 			<p>
-				
+				The following are common misconceptions encountered 
+				when teaching this unit.
 			</p>
-	</MainLayout>
+			<table>
+				<tr>
+					<th>
+						Misconception
+					</th>
+					<th>
+						Explanation
+					</th>
+				</tr>
+				<tr>
+					<td>
+						The Rutherford atomic model from SNC2D is accurate.
+					</td>
+					<td>
+						<p>
+							The model was accurate at the time with the 
+							information the scientists had. Overtime, the 
+							model has been refined with new discoveries. The 
+							model they were previously taught (the Rutherford 
+							model) is accurate and works for what was being 
+							taught at the time. To address this misconception, 
+							explain that models are only as good as the data 
+							which scientists are receiving. Recreating or explaining 
+							the experiments that scientists performed such as the 
+							gold foil experiment or the flame test 
+							experiment can help in addressing this misconception.
+						</p>
+						<div>
+						<Image
+						strand='B'
+						imageName='atomic_model.jpg'
+						width="70%"
+						caption="Figure B2.1 - History of the atomic models."></Image>
+						<Image
+						strand='B'
+						imageName='gold_leaf.jpg'
+						width="70%"
+						caption="Figure B2.2 - Rutherford's gold leaf experiment."></Image>
+						</div>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						The identity of an element is dependent on its subatomic particles.
+					</td>
+					<td>
+						<p>
+							The only subatomic particle that determines an element is 
+							the number of protons. Changing the number of electrons 
+							creates an ion, while changing the number of neutrons creates 
+							an isotope. The mass may change, but the element remains the 
+							same. This misconception can be encountered in several places 
+							but can be addressed directly in Lesson 2 on atomic theory, 
+							and Lesson 3 regarding radioactive decay.
+						</p>
+						<div>
+						<Image
+						strand='B'
+						imageName='element_isotope.webp'
+						width="60%"
+						caption="Figure B2.3 - Isotopes of carbon."></Image>
+						</div>
+					</td>
+				</tr>
+			</table>
+
+			
+	</MainLayoutSub>
 </html>
