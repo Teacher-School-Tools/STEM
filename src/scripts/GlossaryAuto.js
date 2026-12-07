@@ -61,26 +61,33 @@ function processTextNode(node) {
             );
         }
 
-        // Create glossary element
+        // Look up definition
         const definition = getDefinition(matchedTerm);
 
-        const span = document.createElement("span");
-        span.className = "glossary-term";
-        span.textContent = matchedTerm;
-        span.title = definition;
+        // Create glossary hyperlink
+        const link = document.createElement("a");
+        link.className = "glossary-term";
+        link.textContent = matchedTerm;
 
-        span.setAttribute("tabindex", "0");
-        span.setAttribute("role", "term");
-        span.setAttribute("aria-label", `${matchedTerm}: ${definition}`);
+        // Generate glossary anchor
+        const slug = matchedTerm
+            .trim()
+            .replace(/\s+/g, "-");
+
+        link.href = `/STEM/09-Appendices/01-glossary/#${encodeURIComponent(slug)}`;
+
+        // Accessibility
+        link.setAttribute("tabindex", "0");
+        link.setAttribute("aria-label", `${matchedTerm}: ${definition}`);
 
         // Add definition tooltip
         const tooltip = document.createElement("span");
         tooltip.className = "glossary-tooltip";
         tooltip.textContent = definition;
 
-        span.appendChild(tooltip);
+        link.appendChild(tooltip);
 
-        fragment.appendChild(span);
+        fragment.appendChild(link);
 
         lastIndex = index + matchedTerm.length;
     }
@@ -136,7 +143,7 @@ function processElement(element) {
     nodes.forEach(processTextNode);
 }
 
-// Initialize
+// Initialize glossary
 function initializeGlossary() {
     processElement(document.body);
 }
