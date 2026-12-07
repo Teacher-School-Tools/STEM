@@ -1,0 +1,30 @@
+---
+import ITR from "../../../components/InTextReference.astro"
+import YTE from "../../../components/YoutubeEmbed.astro"
+import DF from "../../../components/DownloadFile.astro"
+import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
+import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import Image from "../../../components/Image.astro"
+import PDF from "../../../components/PDFViewer.astro"
+import ExternalPdf from "../../../components/ExternalPDF.astro";
+export const description = "The flame colour lab which indicates the electron jumps."
+---
+
+<!doctype html>
+<html lang="en">
+	<MainLayoutSub>
+		<h1>Lesson 10: Review</h1>
+		<h2>Lesson Overview</h2>
+		<p>
+			In preperation for the test, students will review the content from 
+			this unit. Below is a sample test which questions can be taken from 
+			and completed in class as review.
+		</p>
+		
+		<PDF
+		file="downloads/B/Strand B Lesson 10 Test.pdf"
+		label="Test Viewer"></PDF>
+
+
+	</MainLayoutSub>
+</html>

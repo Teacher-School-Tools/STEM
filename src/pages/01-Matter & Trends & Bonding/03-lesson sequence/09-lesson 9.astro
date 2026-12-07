@@ -1,0 +1,99 @@
+---
+import ITR from "../../../components/InTextReference.astro"
+import YTE from "../../../components/YoutubeEmbed.astro"
+import DF from "../../../components/DownloadFile.astro"
+import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
+import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import Image from "../../../components/Image.astro"
+import PDF from "../../../components/PDFViewer.astro"
+export const description = "A lesson on intermolecular forces and the causes behind them."
+---
+
+<!doctype html>
+<html lang="en">
+	<MainLayoutSub>
+		<h1>Lesson 10: Intermolecular Forces</h1>
+		<h2>Curriculum Expectations</h2>
+		<CurriculumExpectations
+		expectationsIn="B3.5"></CurriculumExpectations>
+		<h2>Lesson Overview</h2>
+		<p>
+			In this lesson, students will explore the different intermolecular 
+			forces, and how they result in many of the phenomena we see in daily life.
+		</p>
+		<Image
+		strand="B"
+		imageName="img6.jpeg"
+		width="30%"
+		caption="Figure B3.6 - Intermolecular and intramolecular forces on a water molecule."></Image>
+		<p>
+			The class will begin with a discussion on various natural phenomena that 
+			are powered by intermolecular forces. Examples include how geckos are able
+			to stick to virtually any surface (large surface area, interaction of 
+			London-Dispersion forces), water striders being able to stay on the 
+			surface of water (water tension).
+		</p>
+		<p>
+			The three main intermolecular forces can then be explored in more detail. 
+			The driving force behind each can be explained, as well as the situations which they 
+			arise from.
+		</p>
+		<p>
+			The following video has Canadian astronaut Chris Hadfield wringing a wet towel in space,
+			where there is no gravity. The water clings to the surface of the towel and his hands 
+			due to surface tension, which is caused by intermolecular forces. Have students explain 
+			this phenomenon using language learned within the class. All three intermolecular forces 
+			are present here.
+		</p>
+
+		<YTE
+		id="lMtXfwk7PXg"></YTE>
+
+		<p>
+			The physical properties of compounds are determined by intermolular forces. Compounds 
+			with weak intermolecular forces tend to be liquids or gases, while compounds with 
+			strong intermolecular forces tend to be solids and sometimes liquids, such as table salt. 
+			Melting point and boiling points are also affected by intermolecular forces.
+		</p>
+
+		<p>
+			Sample exit ticket questions for students are as follows:
+		</p>
+		<ol>
+			<li>Is this molecule polar overall?</li>
+			<li>Are there intermolecular forces present?</li>
+			<li>What intermolecular forces are present?</li>
+		</ol>
+		<p>
+			Sample molecules that can be given to students are as follows:
+		</p>
+		<div class="two-columns">
+			<Image
+			strand="B"
+			imageName="img7.png"
+			width="20%"
+			caption="Figure B3.7 - Hydrochloric acid."></Image>
+			<Image
+			strand="B"
+			imageName="img8.png"
+			width="20%"
+			caption="Figure B3.8 - Ammonia."></Image>
+			<Image
+			strand="B"
+			imageName="img9.png"
+			width="20%"
+			caption="Figure B3.9 - Water."></Image>
+		</div>
+		<h2>Downloads</h2>
+		<p>The lesson plan and associated slidedeck can be downloaded below.</p>
+		<PDF
+			file="downloads/B/Strand B Lesson 9 Plan.pdf"
+			label="Lesson Plan Viewer"
+			/>
+		<PDF
+			file="downloads/B/Strand B Lesson 9 Slidedeck.pdf"
+			label="Slidedeck Viewer"
+			/>
+
+	</MainLayoutSub>
+</html>

@@ -1,0 +1,90 @@
+---
+import ITR from "../../../components/InTextReference.astro"
+import YTE from "../../../components/YoutubeEmbed.astro"
+import DF from "../../../components/DownloadFile.astro"
+import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
+import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import Image from "../../../components/Image.astro"
+import PDF from "../../../components/PDFViewer.astro"
+export const description = "A lesson on how determine molecular polarity."
+---
+
+<!doctype html>
+<html lang="en">
+	<MainLayoutSub>
+		<h1>Lesson 9: Molecular Polarity</h1>
+		<h2>Curriculum Expectations</h2>
+		<CurriculumExpectations
+		expectationsIn="B2.5"></CurriculumExpectations>
+		<h2>Lesson Overview</h2>
+		<p>
+			In this lesson, students will use the principal
+			electronegativity to determine the overall polarity of molecules.
+		</p>
+		<p>
+			Tug of war can be used as a metaphor for the pull of electrons
+			between elements to create bonds. When the pull is uneven, the electrons 
+			tend to one side of the molecule, making a higher electron density zone. 
+		</p>
+		<Image
+		strand="B"
+		imageName="img5.png"
+		width="50%"
+		caption="Figure B3.4 - Tug of war at the atomic level for electrons."></Image>
+
+		<p>
+			This in turn creates two dipoles, a slightly positive and slightly negative 
+			zone in the molecule. 
+		</p>
+		<Image
+		strand="B"
+		imageName="img10.png"
+		width="20%"
+		caption="Figure B3.5 - Electron density clouds, with red being high and blue being low density respectively."></Image>
+		<p>
+			The degree which elements pull electrons is dependent on their 
+			electronegativity value, as seen in the figure below.
+		</p>
+		<Image
+		strand="B"
+		imageName="img4.png"
+		width="40%"
+		caption="Figure B3.6 - Electronegativity values of most elements."></Image>
+
+		<p>
+			Students will determine the $\Delta EN$ of binary compounds and compare 
+			it with the bond strength continuum to determine if the bond is 
+			ionic, polar covalent, or non-polar covalent. From this, students will have to 
+			analyze the 3D structure to determine if the electron pulls are canceled by 
+			geometry. This can be done with the model kits.
+		</p>
+
+		<p>
+			Using a thinking classroom, students will perform a Molecular Polarity Study. Given 
+			a molecule, they will perform the analysis mentioned above, and present their findings 
+			on the vertical non-permanent surfaces. The following molecules can be used:
+		</p>
+		<ol>
+			<li><p>$CO_2$</p></li>
+			<li><p>$H_2O$</p></li>
+			<li><p>$NH_3$</p></li>
+			<li><p>$CCl_4$</p></li>
+		</ol>
+		<p>
+			At this point, hopefully students have noticed that molecules which are symmetrical 
+			typically result in non-polar molecules, no matter the bond polarity, as the force 
+			vectors cancel.
+		</p>
+
+		<h2>Downloads</h2>
+		<p>The lesson plan and associated slidedeck can be downloaded below.</p>
+		<PDF
+			file="downloads/B/Strand B Lesson 8 Plan.pdf"
+			label="Lesson Plan Viewer"
+			/>
+		<PDF
+			file="downloads/B/Strand B Lesson 8 Slidedeck.pdf"
+			label="Slidedeck Viewer"
+			/>
+	</MainLayoutSub>
+</html>

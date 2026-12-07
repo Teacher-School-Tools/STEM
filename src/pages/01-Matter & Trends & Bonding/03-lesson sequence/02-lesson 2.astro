@@ -6,89 +6,60 @@ import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
 import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
 import Image from "../../../components/Image.astro"
 import PDF from "../../../components/PDFViewer.astro"
-export const description = "A lesson on how to draw Lewis structures."
+export const description = "A lesson on the atomic particles that have been discovered and atomic theory."
 ---
 
 <!doctype html>
 <html lang="en">
 	<MainLayoutSub>
-		<h1>Lesson 2: Lewis Structures</h1>
-		<h2>Curriculum Expectations</h2>
-		<CurriculumExpectations
-		expectationsIn="B2.4, B2.6"></CurriculumExpectations>
+		<h1>Lesson 2: Atomic Particles and Theory</h1>
 		<h2>Lesson Overview</h2>
 		<p>
-			In this lesson, students will learn the steps of drawing Lewis structures for 
-			both ionic and molecular compounds by creating a foldable note alongside the teacher.
-		</p>
-		<Image
-		strand="B"
-		imageName="img2.jpg"
-		width="40%"
-		caption="Figure B3.2 - Lewis structures for atoms, compounds, and ions."></Image>
-		<p>
-			The lesson will start with a review of the previous days learnings. Students 
-			will be presented with several chemical formulae and will be asked to identify the following:
-		</p>
-		<ol>
-			<li>Name the chemical compound using IUPAC nomenclature.</li>
-			<li>Identify the number of valence electrons within the compound.</li>
-		</ol>
-		<p>
-			These can be taken up as a class, which leads to drawing Lewis structures.
+			In this lesson, students will learn about the experiments which 
+			lead to the discovery of electrons, protons, and neutrons, as 
+			well as the theories that surround them.
 		</p>
 		<p>
-			The steps for drawing Lewis structures can be summarized in a foldable note. The 
-			foldable note contains both steps and a real worked example with respect to the 
-			step. They are as follows:
-		</p>
-		<ol>
-			<li>Identify the total number of valence electrons present in all atoms.</li>
-			<li>Identify the central bonding atom.</li>
-			<li>Satisfy the octet rule on the central atom, which applies to most atoms 
-				by placing a single bond between it and all neighbouring atoms</li>
-			<li>Place the remaining electrons to satisfy the octet rule. If there are 
-				remaining electrons, create double bonds.</li>
-		</ol>
-		<p>
-			Atom model kits can be used to determine the effects of having single bonds, 
-			double bonds, and lone pairs on 3D structure. Students are not expected 
-			to know all 3D shapes of molecules, but they are expected to know how 
-			the presence of lone pairs determine the shapes.
-		</p>
-
-		<Image
-		strand="B"
-		imageName="img3.jfif"
-		width="60%"
-		caption="Figure B3.3 - The effect of a lone pair on 3D molecular structure."></Image>
-
-		<p>
-			The following video can be played to explain the octet rule to students.
+			The following video can be played to give a brief history of 
+			atomic theory and the scientists behind the discoveries.
 		</p>
 		<YTE
-		id="6Ecr7m-0E0E"
-		title="The Octet Rule"></YTE>
+		id="9B3DDY27ZtE"
+		title="History of Atomic Theory"></YTE>
 
 		<p>
-			Sample exit ticket questions for students are as follows:
+			The location, charge, and mass of each atomic particle can be easily reviewed in a table, as seen below.
 		</p>
 
-		<ol>
-			<li><p>How many total valence electrons are present in $NH_3$?</p></li>
-			<li><p>Draw the Lewis structure for $CH_4$. Include all bonding pairs and lone pairs.</p></li>
-			<li>What is the difference between a bonding pair and a lone pair of electrons?</li>
-			<li>Why does oxygen form two covalent bonds in a typical water molecule?</li>
-		</ol>
-		<h2>Downloads</h2>
-		<p>The lesson plan and associated slidedeck can be downloaded below.</p>
-		<PDF
-			file="downloads/B/Strand B Lesson 2 Plan.pdf"
-			label="Lesson Plan Viewer"
-			/>
-		<PDF
-			file="downloads/B/Strand B Lesson 2 Slidedeck.pdf"
-			label="Slidedeck Viewer"
-			/>
+		<table>
+			<thead>
+				<tr>
+					<th>Atomic Particle</th>
+					<th>Mass (amu)</th>
+					<th>Relative Charge</th>
+					<th>Location</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>Proton</td>
+					<td>1</td>
+					<td>+1</td>
+					<td>Nucleus</td>
+				</tr>
+				<tr>
+					<td>Neutron</td>
+					<td>1</td>
+					<td>0</td>
+					<td>Nucleus</td>
+				</tr>
+				<tr>
+					<td>Electron</td>
+					<td>~0 (1/1836)</td>
+					<td>-1</td>
+					<td>Electron cloud surrounding the nucleus</td>
+				</tr>
+			</tbody>
+		</table>
 	</MainLayoutSub>
 </html>

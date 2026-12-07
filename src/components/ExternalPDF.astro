@@ -1,0 +1,80 @@
+---
+interface Props {
+  file: string;
+  label?: string;
+  description?: string;
+  height?: string;
+}
+
+const {
+  file,
+  label = "PDF Viewer",
+  description,
+  height = "600px",
+} = Astro.props;
+
+const base = import.meta.env.BASE_URL;
+
+const filePath = file;
+---
+
+<div class="pdf-container">
+  {label && <h3 class="pdf-label">{label}</h3>}
+
+  <iframe
+    class="pdf-viewer"
+    src={filePath}
+    title={label}
+    style={`height: ${height};`}
+  />
+
+  {description && (
+    <span class="pdf-description">
+      {description}
+    </span>
+  )}
+</div>
+
+<style>
+.pdf-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  max-width: 100%;
+  margin: 16px 0;
+  padding: 16px;
+  box-sizing: border-box;
+
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+
+  transition: box-shadow 0.2s ease;
+}
+
+.pdf-container:hover {
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.16);
+}
+
+.pdf-label {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.pdf-viewer {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #000;
+  border-radius: 4px;
+}
+
+.pdf-description {
+  font-size: 0.85rem;
+  color: #666;
+}
+</style>

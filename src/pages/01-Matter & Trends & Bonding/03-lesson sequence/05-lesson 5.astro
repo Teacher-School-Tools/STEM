@@ -1,0 +1,37 @@
+---
+import ITR from "../../../components/InTextReference.astro"
+import YTE from "../../../components/YoutubeEmbed.astro"
+import DF from "../../../components/DownloadFile.astro"
+import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
+import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import Image from "../../../components/Image.astro"
+import PDF from "../../../components/PDFViewer.astro"
+import ExternalPdf from "../../../components/ExternalPDF.astro";
+export const description = "A lesson on the various trends in the periodic table of elements."
+---
+
+<!doctype html>
+<html lang="en">
+	<MainLayoutSub>
+		<h1>Lesson 5: Trends in the Periodic Table</h1>
+		<h2>Lesson Overview</h2>
+		<p>
+			In this lesson, students will be exposed to the various trends 
+			in the periodic table.
+		</p>
+		<p>
+			Atomic radius, electronegativity, ionization energy, and metallic / 
+			non-metallic character will be explored, and students could 
+			complete an activity involving graphing these numbers to 
+			discern the trend. 
+		</p>
+		<p>
+			The video below explores how Mendeleev built his periodic 
+			table based on trends, and intentionally left blank spaces 
+			for elements that had yet to be discovered.
+		</p>
+		<YTE
+		id="fPnwBITSmgU"
+		title="Mendeleev's Periodic Table"></YTE>
+	</MainLayoutSub>
+</html>
