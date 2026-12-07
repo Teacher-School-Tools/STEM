@@ -5,6 +5,7 @@ import DF from "../../../components/DownloadFile.astro"
 import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
 import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
 import Image from "../../../components/Image.astro"
+import PDF from "../../../components/PDFViewer.astro"
 export const description = "A lesson on intermolecular forces and the causes behind them."
 ---
 
@@ -85,21 +86,13 @@ export const description = "A lesson on intermolecular forces and the causes beh
 		</div>
 		<h2>Downloads</h2>
 		<p>The lesson plan and associated slidedeck can be downloaded below.</p>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/B/icon.png"
-			label="Download Test Lesson Plan"
-			filename="Strand B Lesson Plan 1.png"
-			description="Lesson plan on Ionic and Molecular Compounds Review and Nomenclature"/>
-			</div>
+		<PDF
+			file="public/downloads/B/Strand B Lesson 4 Plan.pdf"
+			label="Lesson Plan Viewer"></PDF>
+		
+		<PDF
+			file="public/downloads/B/Strand B Lesson 4 Slidedeck.pdf"
+			label="Slidedeck Viewer"></PDF>
 
-			<div class="right">
-				<DF
-			file="public/downloads/B/icon.png"
-			label="Download Test Slidedeck"
-			filename="testfile.png"/>
-			</div>
-		</div>
 	</MainLayoutSub>
 </html>

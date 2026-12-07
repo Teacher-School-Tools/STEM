@@ -1,0 +1,68 @@
+---
+interface Props {
+  file: string;
+  label?: string;
+  description?: string;
+  height?: string;
+}
+
+const {
+  file,
+  label = "PDF Viewer",
+  description,
+  height = "600px",
+} = Astro.props;
+
+const base = import.meta.env.BASE_URL;
+
+const filePath = `${base.replace(/\/$/, "")}/${file.replace(/^\//, "")}`;
+---
+
+<div class="pdf-container">
+  {label && <h3 class="pdf-label">{label}</h3>}
+
+  <iframe
+    class="pdf-viewer"
+    src={filePath}
+    title={label}
+    style={`height: ${height};`}
+  />
+
+  {description && (
+    <span class="pdf-description">
+      {description}
+    </span>
+  )}
+</div>
+
+<style>
+  .pdf-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  max-width: 100%;
+  margin: 10px 0;
+  box-sizing: border-box;
+}
+
+  .pdf-label {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  .pdf-viewer {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #000;
+  border-radius: 2px;
+}
+
+  .pdf-description {
+    font-size: 0.85rem;
+    color: #666;
+  }
+</style>
