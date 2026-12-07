@@ -3,7 +3,7 @@ isotopes|any of two or more species of atoms of the same chemical element that s
 radioisotopes|an atom with an unstable nucleus that spontaneously emits energy in the form of radiation
 electron affinity|the amount of energy released when an electron is added to a neutral atom or molecule in the gaseous state to form a negative ion
 crystalline structures|a highly ordered, repeating three-dimensional arrangement of atoms, ions, or molecules in a solid material
-Lewis structures|a simplified visual representation of valence electrons in a molecule
+Lewis structures|a simplified visual representation of valence electrons, specifically bonding and lone pairs in a molecule
 ionization energy|the minimum energy required to remove the most loosely bound electron from an isolated gaseous atom, ion, or molecule
 atomic radius|a measure of the size of an atom
 effective nuclear charge|the net positive charge experienced by an electron in a multi-electron atom
@@ -20,3 +20,4 @@ polyatomic compounds|a group of two or more atoms that are covalently bonded tog
 atomic number|the total number of protons found in the nucleus of an atom
 activity series|a list of elements ranked in order of decreasing chemical reactivity
 covalent bonds|chemical bond formed when nonmetal atoms share valence electron pairs to achieve a stable, full outer electron shell
+octet rule|a chemical rule of thumb stating that main-group atoms tend to bond so each has eight valence electrons
