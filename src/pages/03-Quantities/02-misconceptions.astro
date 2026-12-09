@@ -1,15 +1,150 @@
 ---
-import MainLayout from '../../layouts/MainLayout.astro';
-export const description = "Common misconceptions when it comes to learning about chemical quantities."
+import MainLayoutSub from '../../layouts/MainLayoutSub.astro';
+export const description = "Common misconceptions when it comes to learning about matter, chemical trends, and chemical bonding.";
+import Image from "../../components/Image.astro";
+import YoutubeEmbed from '../../components/YoutubeEmbed.astro';
 
 ---
 
 <!doctype html>
 <html lang="en">
-	<MainLayout>
+	<MainLayoutSub>
 			<h1>Misconceptions</h1>
 			<p>
-				
+				While Strand D builds upon previous strands, there 
+				are still some common hurdles to understanding. Here 
+				are five ideas that are often misconceived by students 
+				in this unit, alongside strategies and useful tools that have 
+				been curated to help enhance student understanding. 
 			</p>
-	</MainLayout>
+			<table>
+				<tr>
+					<th>
+						Misconception
+					</th>
+					<th>
+						Strategies and Resources
+					</th>
+				</tr>
+				<tr>
+					<td>
+						<p>
+						A mole is a unit of mass.
+						</p>
+					</td>
+					<td>
+						<p>
+							Introduce the mole by scaling up through different counting analogies: A pair, a dozen, a gross, a ream, a mole. This helps students to understand the mole as an amount, rather than a unit of mass. Wait to introduce molar mass until you are sure students conceptually grasp the idea of a mole. This prevents students from mixing the concepts up and understanding the mole as a unit of mass. 
+						</p>
+						<Image
+						strand='D'
+						imageName='eggs.png'
+						width="60%"
+						caption="Figure D2.1 - A dozen eggs."></Image>
+						<p>
+							The following is a short animated video that uses everyday language and comparisons to introduce the mole.
+						</p>
+						<YoutubeEmbed
+						id="TEl4jeETVmg"
+						></YoutubeEmbed>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						A mole of any substance has the same mass/volume.
+					</td>
+					<td>
+						<p>
+							Use a hands-on activity to show students that moles of a substance will have different masses and volumes. By setting out different 1 mole samples and providing students the opportunity to weigh them, students can visually see the differences in size and mass (similar to box of moles activity above).  
+						</p>
+						<Image
+						strand='D'
+						imageName='moles mass molar mass.png'
+						width="30%"
+						caption="Figure D2.2 - A diagram distinguishing between moles, mass, volume, and molar mass."></Image>
+						<p>
+							<a href="http://edu.rsc.org/cpd/how-to-teach-moles-at-post-16/4017128.article">Box of moles activity similar to the one described above</a>
+						</p>
+						<p>
+							The following is a video that provides a clear demonstration of how moles of a substance may have different masses.
+						</p>
+						<YoutubeEmbed
+						id="PbtakOZU8gE"></YoutubeEmbed>
+						<div>
+						</div>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<p>
+							A mole of a compound contains <p is:raw>$6.02 \times 10^{23}$</p> atoms.
+						</p>
+					</td>
+					<td>
+						<p is:raw>
+							Challenge students to draw/model the molecules so they can visually see component parts. Have students name the entity (i.e. atoms or molecules) every time they use a mole. E.g., 1 mole of H2O contains 1 mole of Oxygen atoms and 2 moles of Hydrogen atoms. By combining visual clarity with clear clarification of units, students can better understand the mole as a unit for counting any kind of particle, rather than just atoms. 
+						</p>
+						<Image
+						strand='D'
+						imageName='water molecule.png'
+						width="60%"
+						caption="Figure D2.3 - A model of a water molecule."></Image>
+						<p>
+							<a href="https://phet.colorado.edu/en/simulations/build-a-molecule ">A simulation that allows students to build molecules.</a>
+						</p>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<p>
+							Coefficients in an equation tell you the grams that react with one another.
+						</p>
+					</td>
+					<td>
+						<p is:raw>
+							Use everyday items to help students build comfort with coefficients. Once students understand that coefficients mark the number of an item required, link the concept back to chemistry, having them recall that when counting a number of atoms/molecules we generally use moles. Then walk students through the process of solving a problem by converting grams to moles. This process helps scaffold learning for students to avoid the misconception from ever forming. 
+						</p>
+						<Image
+						strand='D'
+						imageName='sulfur iron.png'
+						width="60%"
+						caption="Figure D2.4 - Reaction of sulfur and iron."></Image>
+						<p>
+							<a href="https://phet.colorado.edu/en/simulations/balancing-chemical-equations">A simulation that helps students to practice balancing chemical equations.</a>
+						</p>
+						<p>
+							The following is a video that explains mole ratios clearly and concisely.
+						</p>
+						<YoutubeEmbed
+						id="pABeHtosDNs"></YoutubeEmbed>
+
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<p>
+							The reactant with the smaller mass is the limiting reagent.
+						</p>
+					</td>
+					<td>
+						<p is:raw>
+							Use everyday items to help students understand the difference between mass and quantity. Examples can help students understand that limiting reagents are a result of insufficient quantity, not smaller mass. Once students grasp this idea, then swap to chemistry examples where students use mole ratios to determine limiting reactants. 
+						</p>
+
+						<p>
+							<a href="https://phet.colorado.edu/sims/html/reactants-products-and-leftovers/latest/reactants-products-and-leftovers_all.html">A simulation where students can build sandwiches and reactions and see the leftover reactants and which one limits the amount of product.</a>
+						</p>
+						<p>
+							<a href="https://scratch.mit.edu/projects/1441822655/">A game that explores limiting reagents and the conversions of chemical quantities into moles. </a>
+						</p>
+
+					</td>
+				</tr>
+			</table>
+
+			
+	</MainLayoutSub>
 </html>
+
+							<li></li>
+							<li> </li>
