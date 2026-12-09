@@ -3,6 +3,7 @@ import MainLayout from "../../layouts/MainLayout.astro";
 export const description = "A sample STEM Project for students and teachers to take inspiration from."
 import DF from "../../components/DownloadFile.astro"
 import CurriculumExpectations from "../../components/CurriculumExpectations.astro";
+import PDF from "../../components/PDFViewer.astro"
 ---
 <MainLayout>
     
@@ -74,7 +75,7 @@ expectationsIn="A1.2, C2.6, D1.1, E1.1, F1.1"></CurriculumExpectations>
         reaction between barium ions and sulfate ions.
     </p>
     <p>
-    The following link discusses sulfate pollution of water: <a href="http://www.minsocam.org/msa/rim/rim40.html">http://www.minsocam.org/msa/rim/rim40.html</a>
+    <a href="http://www.minsocam.org/msa/rim/rim40.html">Link to an article discussing sulfate pollution of water</a>
     </p>
 <h2>Lesson Content</h2>
 <p>
@@ -154,9 +155,8 @@ expectationsIn="A1.2, C2.6, D1.1, E1.1, F1.1"></CurriculumExpectations>
 <p>
     Students will be given the following handout for explanation of the assignment. The rubric is attached on the backside.
 </p>
-<DF
-file="temp"
-label="Download Handout"
-filename="temp.tmp"
-></DF>
+<PDF
+file="downloads/B/STEM Project Handout.pdf"
+label="Handout Viewer"
+></PDF>
 </MainLayout>
