@@ -1,6 +1,8 @@
 ---
 import MainLayout from '../../layouts/MainLayout.astro';
 export const description = "Discussion on the real world impacts of this strand."
+import Image from "../../components/Image.astro";
+import YoutubeEmbed from '../../components/YoutubeEmbed.astro';
 ---
 
 <!doctype html>
@@ -8,7 +10,48 @@ export const description = "Discussion on the real world impacts of this strand.
 	<MainLayout>
 			<h1>Societal Implications & Applications</h1>
 			<p>
-				
+				There are many societal implications of this strand. The content covered is very broad, and the following are a few examples of how matter, chemical trends, and chemical bonding can be applied in society.
 			</p>
+			<h2>Silicon Semiconductors</h2>
+			<p>
+				The structure of silicon with four valence electrons allows it to be an excellent semiconductor. Considering how abundant silicon is, being present in sand and quartz makes it a cheap option as a semiconductor. Carbon has a similar structure, but is only conductive in specific forms, and its conductivity is far weaker and less efficient. The following is a video on silicon-based semiconductors.
+			</p>
+			<Image
+			strand='B'
+			imageName='semiconductor.webp'
+			width="30%"
+			caption="Figure B4.1 - Central processing unit which contains silicon semiconductors."></Image>
+			<YoutubeEmbed
+			id="ivWXuOd5SrI"></YoutubeEmbed>
+
+			<h2>Technetium</h2>
+			<p>
+				Technetium is a synthetic element, meaning it was manufactured by humans and not found naturally in the world. It was manufactured by bombarding molybdenum atoms with deuterons. Technetium itself is unstable and used in medical imaging, as it releases gamma rays and has a half-life of approximately 6 hours.
+			</p>
+			<a href="https://www.bbc.co.uk/programmes/p02rqfjn">Link to a documentary about technetium.</a>
+			<Image
+			strand='B'
+			imageName='technetium.jpg'
+			width="50%"
+			caption="Figure B4.2 - Medical imaging from injected technetium."></Image>
+			
+			<h2>Petroleum Industry</h2>
+			<p>
+				The basis of the petroleum industry is separation and refinement. This is done through the differences of boiling points and boiling ranges. The different products which are separated include gasoline, naphtha, kerosene, diesel, and plastic generating oils. The following video discusses the organic chemistry perspective of these products, and how they are separated.
+			</p>
+			<YoutubeEmbed
+			id="JZdvsQzOKuk"></YoutubeEmbed>
+			<p>
+				Many other industries are reliant on the products from the petroleum industry. Gasoline is needed to fuel many forms of transportation in our everyday lives. Many of the single use plastics that keep food safe are produced from the petrol industry as well. This industry can be considered a necessary evil that has become rooted in society.
+			</p>
+			<h2>Nuclear Energy</h2>
+			<p>
+				Nuclear energy generation essentially replaces the dirtiness of traditional fossil fuels with uranium. CANDU is a Canadian nuclear reactor design which uses uranium to heat water, generating steam to rotate turbines. Approximately 15% of all energy in Canada is nuclear power, with most reactors located in Ontario. Canada is a leader in nuclear research technologies and is slated to continue expanding into the nuclear energy sector.
+			</p>
+			<Image
+			strand='B'
+			imageName='darlington.jpg'
+			width="60%"
+			caption="Figure B4.3 - Darlington Nuclear Generating Station."></Image>
 	</MainLayout>
 </html>
