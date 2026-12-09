@@ -431,3 +431,15 @@ iframe {
     border: 1px solid #000;
     border-radius: 4px;
 }
+
+.container {
+  display: grid;
+  grid-template-columns: 3fr 1fr; /* 3 parts text (75%), 1 part image (25%) */
+  align-items: center;
+  gap: 20px;
+}
+
+.side-image {
+  width: 100%; /* Makes the image fill its 25% grid column */
+  height: auto;
+}
