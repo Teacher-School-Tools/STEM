@@ -1,8 +1,162 @@
 ---
 import MainLayout from "../../layouts/MainLayout.astro";
 export const description = "A sample STEM Project for students and teachers to take inspiration from."
+import DF from "../../components/DownloadFile.astro"
+import CurriculumExpectations from "../../components/CurriculumExpectations.astro";
 ---
 <MainLayout>
     
 <h1>STEM Project</h1>
+<p>
+    This STEM project has students designing and creating water filtration systems.
+</p>
+<h2>Curriculum Expectations</h2>
+<CurriculumExpectations
+expectationsIn="A1.2, C2.6, D1.1, E1.1, F1.1"></CurriculumExpectations>
+<h2>Learning Objectives</h2>
+<p>Students should be able to:</p>
+<ol>
+    <li>
+        Research and evaluate scientific information about water 
+        contamination and water-treatment technologies.
+    </li>
+    <li>
+        Compare different filtration and treatment methods while 
+        considering scientific, environmental, and economic factors. 
+    </li>
+    <li>
+        Apply principles of chemical reactions and stoichiometry to 
+        determine the effectiveness of their water filtration process.
+    </li>
+    <li>
+        Employ an iterative engineering design process to develop 
+        a plan and construct a functional water filter.
+    </li>
+</ol>
+<h2>Prior Knowledge</h2>
+<h2>Project Description</h2>
+    <p>
+        This project has students researching methods of water 
+        filtration for a chemical pollutant, specifically sulfates. 
+        Sulfates enter the water table as a result of dissolving 
+        sulfur-bearing minerals underground, or through volcanic 
+        emissions from the atmosphere. Additionally, runoff from 
+        agricultural practices, the mining industry, and wastewater 
+        from septic systems can introduce sulfates into the water table.
+    </p>
+    <p>
+        Students will perform research on filtration methods 
+        and propose a solution to filter sulfate ions from a 
+        prepared stock solution with a known concentration. 
+        The goal is to reduce the concentration of sulfate ions 
+        from the initial amount. Students will create a project 
+        proposal which details the following:
+    </p>
+    <ol>
+    <li>
+        Potential solutions researched and considered with completed Cornell Notes.
+    </li>
+    <li>
+        Go/no-go screening regarding the criteria required and justification as to why each considered solution was or was not selected.
+    </li>
+    <li>
+        Acknowledgement of limitations and advantages for selected method of filtration, including budget considerations.
+    </li>
+    <li>
+        Justification of solution in applicability.
+    </li>
+    </ol>
+    <p>
+        Once the proposal has been approved by the teacher, 
+        students will begin constructing their filter over the 
+        course of two to three periods. The efficacy of the 
+        finished filters will be tested using a precipitation 
+        reaction between barium ions and sulfate ions.
+    </p>
+    <p>
+    The following link discusses sulfate pollution of water: <a href="http://www.minsocam.org/msa/rim/rim40.html">http://www.minsocam.org/msa/rim/rim40.html</a>
+    </p>
+<h2>Lesson Content</h2>
+<p>
+    The content covered is available in the following links:
+</p>
+<p>LINK TO STRAND C LESSON 2</p>
+<p>LINK TO STRAND D LESSON 2</p>
+<p>LINK TO STRAND D LESSON 5</p>
+<p>LINK TO STRAND E LESSON 3</p>
+
+<h2>Pedagogical Frameworks</h2>
+<h2>Assessment</h2>
+<p>
+    Students will complete a “pre-research” activity which 
+    engages knowledge from the strands which has already been taught. 
+    The following are questions which the students will answer.
+</p>
+
+<ol>
+    <li>
+        Write the net ionic equation between barium chloride and sodium sulfate.
+    </li>
+    <li><p>
+        If you have a 5.5 L sample, and dissolved 0.194 moles 
+        of sodium sulfate, what is the concentration of 
+        sulfate ions in the resulting solution?
+    </p></li>
+    <li><p is:raw>
+        If the initial concentration of sulfate ions is $5 \frac{g}{L}$, 
+        you can use calcium or sodium to precipitate the 
+        sulfate ions from solution. Given a 500 mL sample, determine:</p>
+        <li><p is:raw>
+            The mass of calcium you need to reduce the 
+            concentration to $2 \frac{g}{L}$, assuming 100% reaction rate.
+        </p></li>
+        <li><p is:raw>
+            The mass of barium you need to reduce the 
+            concentration to $2 \frac{g}{L}$, assuming 100% reaction rate.
+        </p></li>
+    </li>
+</ol>
+<p>
+   Students will also complete a post-project reflection, 
+   which contains meta-cognitive questions, as well as 
+   content related questions. The following are questions which 
+   students will answer.
+</p>
+
+<ol>
+    <li>
+        What were some of the successes your group experienced? 
+        Do you believe your filtered water is potable? Why or why not?
+    </li>
+    <li>
+        What were some challenges your group experienced? 
+        How would you change your approach if you 
+        were to do this project again?
+    </li>
+    <li>
+        Measuring the concentration of sulfate remaining in 
+        solution involved a precipitation reaction, removing 
+        most sulfate ions from solution. Could this 
+        be applicable to your filtration system?
+    </li>
+    <li>If the pollutant was changed from industrial 
+        sulfates from the mining industry to a biological 
+        pollutant such as protozoa, would your filter 
+        still be effective? How would this change 
+        the design of your filter?
+    </li>
+</ol>
+
+<h2>Exemplars</h2>
+<!-- embed exemplars into the page -->
+
+<h2>Handout</h2>
+<p>
+    Students will be given the following handout for explanation of the assignment. The rubric is attached on the backside.
+</p>
+<DF
+file="temp"
+label="Download Handout"
+filename="temp.tmp"
+></DF>
 </MainLayout>
