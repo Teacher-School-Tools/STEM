@@ -1,9 +1,49 @@
 ---
 import ContentGrabber from "../../components/ContentGrabber.astro";
 import MainLayout from "../../layouts/MainLayout.astro";
+import Image from "../../components/Image.astro";
 export const description = "The content within Chemical Quantities."
 ---
 <MainLayout>
+    <h1>Welcome to Strand D of SCH3U: Quantities in Chemical Reactions!</h1>
+    <div class="container">
+        <p>This unit teaches students how to describe chemical reactions quantitatively and evaluate their efficiency, beginning by introducing the mole and molar mass. Throughout the unit, students will solve problems involving moles, number of particles, and mass, and progress to using these results to determine limiting reagents and percentage yield. Along the way, they will also develop an understanding of where quantities in chemical reactions are used, and why they matter, in a variety of contexts.</p>
+        <div class="side-image">
+            <Image
+            strand="D"
+            imageName="samples.png"
+            width="100%"
+            caption="Figure D0.1 - Samples containing 6.022 x 10^23 atoms."></Image>
+        </div>
+    </div>
+    <div class="container">
+        <p>As with the other units in this course, students will build on knowledge from SNC1W and SNC2D, where they were introduced to atoms, elements and compounds, the periodic table, the balancing of simple equations, and the main types of reactions. This unit will also build on knowledge from Strands B and C of this course. Strand B (Matter, Chemical Trends and Chemical Bonding) supplies ionic and molecular formulas and nomenclature, and Strand C (Chemical Reactions) supplies the balancing and classification of equations that students use in their stoichiometry calculations.</p>
+        <div class="side-image">
+            <Image
+            strand="D"
+            imageName="powerplant.png"
+            width="100%"
+            caption="Figure D0.2 - A power plant."></Image>
+        </div>
+    </div>
+    <div class="container">
+        <p>Looking ahead, the mole and molar volume will remain important in Strand E (Solutions and Solubility) and Strand F (Gases and Atmospheric Chemistry), where students solve solution and gas stoichiometry problems. These calculations are also essential in SCH4U and in a variety of careers, such as health care, environmental monitoring, and industrial chemical manufacturing, here accurate measurement and calculation are essential for success.</p>
+        <div class="side-image">
+            <Image
+            strand="D"
+            imageName="lab analysis.png"
+            width="100%"
+            caption="Figure D0.3 - Laboratory analysis."></Image>
+        </div>
+    </div>
+    <h2>Key Topics:</h2>
+        
+    <li>Conversions between number of molecules, moles, and mass</li>
+    <li>Empirical & Molecular Formulas</li>
+    <li>Examining industrial reactions and impacts on local communities</li>
+    <li>Determining excess and limiting reagents</li>
+    <li>Determining theoretical and actual yields</li>
+    
     <h1>Contents</h1>
 <ContentGrabber 
 dirIn="/03-Quantities"></ContentGrabber>
