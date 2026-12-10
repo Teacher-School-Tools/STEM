@@ -1,9 +1,40 @@
 ---
 import CurriculumExpectations from "../../components/CurriculumExpectations.astro"
-import MainLayout from "../../layouts/MainLayout.astro";
+import MainLayoutSub from "../../layouts/MainLayoutSub.astro";
+import Image from "../../components/Image.astro";
 export const description = "An overview of the curriculum expectations from the Government of Ontario website."
 ---
-<MainLayout>
+<MainLayoutSub>
     <h1>Curriculum Expectations</h1>
-<CurriculumExpectations strandIn="D"/>
-</MainLayout>
+    <p>The Quantities in Chemical Reactions strand revolves around two main concepts:  </p>
+    <ol>
+        <li>The amounts of substances involved in a chemical reaction can be measured and expressed mathematically</li>
+        <li>The relationships between these substances makes it possible to measure how efficiently a reaction works. </li>
+    </ol>
+    <p>These concepts are developed through three overall expectations: </p>
+    <h2>D1. Relating Science to Technology, Society, and the Environment </h2>
+    <p>During this unit, students will examine the use of chemical quantities and calculations in different sectors and develop an understanding of the significance of precise measurement in large-scale chemical processes.  </p>
+    <h2>D2. Developing Skills of Investigation and Communication </h2>
+    <p>During this unit, students will examine the relationships between different reactants and their products in a variety of chemical reactions and apply mathematical principles to solve problems involving said reactions. </p>
+    <h2>D3. Understanding Basic Concepts </h2>
+    <p>During this unit, students will gain an understanding of the mole and learn the importance of this unit in the process of analyzing the amounts of substances in a reaction. </p>
+    <p>Additionally, students will continue to add to their knowledge and hone their skills regarding the Strand A expectations that overarch the course. </p>
+    <p><strong>A1. Scientific Investigation Skills:</strong> Through the laboratory investigations in this section, students will develop and demonstrate scientific investigation skills across the areas of initiating and planning, performing and recording, analysing and interpreting, and communicating. </p>
+    <p><strong>A2. Career Exploration:</strong> Interspersed into the unit, students will be introduced to careers related to chemistry as well as the contributions of different scientists and will be able to identify and describe these individuals and career options. </p>
+
+    <p>The expectations addressed in this section come from the Ontario Ministry of Education's <i>The Ontario Curriculum, Grades 11 and 12: Science (2008)</i> (Ontario Ministry of Education, 2008b). </p>
+
+    
+    <div class="image-row">
+		<Image
+        strand='D'
+        imageName='moe.png'
+        width="50%"
+        caption="Figure D1.1 - Ontario senior science curriculum [Ontario Ministry of Education, 2008]."></Image>
+        <Image
+        strand='D'
+        imageName='flask.png'
+        width="50%"
+        caption="Figure D1.2 - Scientist holding a flask."></Image>
+    </div>
+</MainLayoutSub>
