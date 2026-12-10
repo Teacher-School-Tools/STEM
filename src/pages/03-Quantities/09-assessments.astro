@@ -1,14 +1,75 @@
 ---
 import MainLayout from '../../layouts/MainLayout.astro';
 export const description = "Assessments for this strand."
+import Image from "../../components/Image.astro"
 ---
 
 <!doctype html>
 <html lang="en">
 	<MainLayout>
-			<h1>Assessments</h1>
-			<p>
-				
-			</p>
+		<h1>Assessments</h1>
+		<p>
+			Assessment in this unit is built into the lessons, with lessons including three types of assessment. 
+		</p>
+		<ol>
+			<li>Assessment for learning: informal checks that occur during the lesson that you may use to decide on which topics to emphasize or spend more time on. 
+			</li>
+			<li>Assessment as learning: times during the lessons where you may have students check and correct their own work, reflecting on where errors are occurring. 
+			</li>
+			<li>Assessment of learning: exit tickets and the lab report, which you can mark against the learning goals and the Ontario achievement chart.
+			</li>
+		</ol>
+		<h2>Lesson Assessments</h2>
+		<ol>
+			<li><a href="/STEM/03-Quantities/03-lesson%20sequence/01-lesson%201/">The Mole</a></li>
+			<ol type="a">
+				<li>For learning: Record which students share estimates and answers during the jellybean exploration and guided practice and use those notes to guide support for students. 
+				</li>
+				<li>As learning:  Students check the Avogadro's Number worksheet against an answer sheet and rework questions to find where their errors occurred.
+				</li>
+				<li>Of learning: Lesson 1 is not formally assessed. The skills developed in this lesson are first assessed in the Lesson 2 consolidation and exit ticket.
+				</li>
+			</ol>
+			<li><a href="/STEM/03-Quantities/03-lesson%20sequence/02-lesson%202/">Molar Mass and Conversions</a></li>
+			<ol type="a">
+				<li>For learning: Observe the Day 1 stations and Day 2 whiteboards and record who contributes and who can work through each step.
+				</li>
+				<li>As learning: Students correct their own recall and Think/Pair/Share answers after the class reviews them and note where errors occurred. 
+				</li>
+				<li>Of learning: The Day 1 consolidation (optional) and Day 2 exit ticket can be marked as meeting, partly meeting or not yet meeting the learning goals of calculating molar mass and converting between mass, moles and particles. 
+				</li>
+			</ol>
+			<li><a href="/STEM/03-Quantities/03-lesson%20sequence/03-lesson%203/">Composition (Bubble Gum Lab)</a></li>
+			<ol type="a">
+				<li>For learning: Observe the Day 1 exploration and Day 2 lab, recording contributions, Think/Pair/Share answers and lab behaviour. 
+				</li>
+				<li>As learning: Students correct their own practice problems after the class goes over them and note where errors occurred. 
+				</li>
+				<li>Of learning: The exit ticket is marked against the learning goals of calculating percentage composition and explaining the law of definite proportions, and the lab report is marked with a rubric across the achievement categories of knowledge and understanding, thinking, communication, and application.  
+				</li>
+			</ol>
+			<li><a href="/STEM/03-Quantities/03-lesson%20sequence/04-lesson%204/">Empirical and Molecular Formulas</a></li>
+			<ol type="a">
+				<li>For learning: Observe the Day 1 exploration and Day 2 whiteboard activity, noting who contributes and how well students move from mass to moles. 
+				</li>
+				<li>As learning: Students correct their own recall and Think/Pair/Share work after the class reviews it and mark where each error occurred. 
+				</li>
+				<li>Of learning: The Day 2 exit ticket is marked as meeting, partly meeting or not yet meeting the learning goals of being able to determine molecular formulas and the formulas of hydrates. 
+				</li>
+			</ol>
+		</ol>
+
+		<div class="image-row">
+		<Image
+		strand="D"
+		imageName="whiteboard.png"
+		width="50%"
+		caption="Figure D6.1 - Whiteboard writing."></Image>
+		<Image
+		strand="D"
+		imageName="bubblegum.png"
+		width="50%"
+		caption="Figure D6.1 - A woman blowing bubble gum."></Image>
+		</div>
 	</MainLayout>
 </html>
