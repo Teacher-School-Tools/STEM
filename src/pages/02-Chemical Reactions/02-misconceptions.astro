@@ -1,15 +1,189 @@
 ---
-import MainLayout from '../../layouts/MainLayout.astro';
+import MainLayoutSub from '../../layouts/MainLayoutSub.astro';
 export const description = "Common misconceptions when it comes to learning about chemical reactions."
+import Image from "../../components/Image.astro";
+import YoutubeEmbed from '../../components/YoutubeEmbed.astro';
 
 ---
 
 <!doctype html>
 <html lang="en">
-	<MainLayout>
+	<MainLayoutSub>
 		<h1>Misconceptions</h1>
-		<p>
-			
-		</p>
-	</MainLayout>
+		<table>
+				<tr>
+					<th>
+						Misconception
+					</th>
+					<th>
+						Explanation
+					</th>
+				</tr>
+				<tr>
+					<td>
+						<p>
+						Matter is lost during chemical reactions.
+						</p>
+					</td>
+					<td>
+						<p>
+							Through chemical reactions, the matter of the reactants are
+							fully conserved in the products. Rather than being created or
+							destroyed, atoms are rearranged to form new molecules.
+							Students may hold the misconception that matter disappears
+							when weighting products of chemical reactions. This is often
+							due to not considering how gas is produced and can escape
+							when reactions are not done in a sealed container. This can be
+							dispelled through a class demo using baking soda and vinegar
+							in both an open and a closed container. After performing the
+							reaction in each container, students can measure the product
+							and contrast the result with the prereaction weight. This will
+							show the class how gas escaping can sometimes be mistaken
+							for actual product mass changing. This activity should
+							reinforce the law of conservation of mass. Listed below are
+							helpful videos and interactive simulations that aid in
+							dispelling this misconception in students.
+						</p>
+						<div>
+							<YoutubeEmbed
+							id="eBTNzScLUg4"></YoutubeEmbed>
+							<YoutubeEmbed
+							id="lozdsRiiNj8"></YoutubeEmbed>
+						</div>
+						<p>
+							<a href="https://phet.colorado.edu/sims/html/reactants-products-and-leftovers/latest/reactants-products-and-leftovers_all.html?locale=as">PhET simulation on conservation of mass.</a>
+						</p>
+						<Image
+						strand='C'
+						imageName='conservation of mass.jpg'
+						width="60%"
+						caption="Figure B2.1 - Conservation of mass example."></Image>
+					</td>
+				</tr>
+				<tr>
+					<td><p>
+							Chemical reactions occur because substances simply mix together.
+					</p></td>
+					<td><p>
+							The mixing of substances together in a solution does not
+							necessarily result in a chemical reaction occurring. A
+							chemical reaction is the process of chemical bonds breaking
+							and forming creating new products. Students could have a
+							misconception about the difference between physical mixing
+							and chemical reactions. Both of these processes have
+							substances that can come into close contact, however only
+							chemical reactions result in a product being formed. This can
+							be easily demonstrated in class using sodium chloride and
+							water in a solution. This gives a clear example of two
+							substances mixing together without resulting and a reaction
+							taking place. This reaction can be aided through particle
+							theory diagrams showing how the water and sodium chloride
+							molecules look when they are mixed together. This can be
+							contrasted using two molecules that will react such as
+							calcium chloride and sodium carbonate. When combined
+							they will produce a solid precipitate. This can be related to
+							the concepts of solubility tables and the reactivity series to
+							ensure students understand what determines whether a
+							reaction will occur. Listed below is a helpful video to aid in
+							addressing this misconception.
+
+					</p><div>
+							<YoutubeEmbed
+							id="7UUnRtwQPlc"></YoutubeEmbed>
+
+						</div>
+						<Image
+						strand='C'
+						imageName='dissociation.jpg'
+						width="60%"
+						caption="Figure B2.2 - Dissociation of sodium chloride."></Image>
+					</td>
+				</tr>
+				<tr>
+					<td><p>
+						 Chemical reactions
+always produce the
+same products,
+regardless of the
+conditions under which
+the reaction occurs.
+
+					</p></td>
+					
+					<td><p>
+The products produced through chemical reactions are not
+only dependent on reactants. The products are also
+determined by the conditions that the reaction takes place in.
+A core example of this variation in products is in combustion
+reactions. The condition that will determine what products
+are produced is oxygen. When sufficient oxygen is present,
+combustion will produce carbon dioxide and water as a
+product. In the case of insufficient oxygen, carbon monoxide
+and carbon are produced alongside water. When teaching
+combustion reaction types particular care should be directed
+towards this concept to prevent this misconception. An
+effective in class option to aid in this misconception is having
+a lab activity where students see both complete and
+incomplete combustion reactions. The visual difference using
+bunsen burner will help students understand this concept.
+Below is a helpful video link that outlines this misconception
+in greater detail.
+
+					</p><div>
+							<YoutubeEmbed
+							id="WI54p_xSs8Q"></YoutubeEmbed>
+
+						</div>
+						<Image
+						strand='C'
+						imageName='combustion.jpg'
+						width="60%"
+						caption="Figure B2.3 - Combustion comparison of complete and incomplete."></Image>
+					</td>
+				</tr>
+				<tr>
+					<td><p>
+ A chemical reaction
+has only occurred
+when there is an
+obvious visible change.
+
+					</p></td>
+					
+					<td><p>
+Students are typically taught several of the chemical and
+physical indicators of change through grade 9 and 10 science.
+However, a misconception that can remain is that chemical
+changes will be accompanied by a clear visible change in the
+solution. Chemical changes after involve colour, gas,
+precipitate, and temperature changes that can be recorded in
+observation notes. This does not apply in all cases with some
+reactions such as hydrochloric acid and sodium hydroxide
+producing no obvious change. This neutralization reaction
+must be identified through a litmus test or other pH change
+indicator to prove that the acid and base have been changed
+to form a salt and water. Providing clear instruction on
+neutralization reactions will aid in this misconception.
+Having students contrast chemical change indicators through
+the lesson 3 lab activity provides an effective way to
+reinforce this message. Listed below is a link that
+summarizes chemical and physical changes.
+
+					</p><div>
+							<YoutubeEmbed
+							id="GdXS-nmOIME"></YoutubeEmbed>
+
+						</div>
+						<p>
+							<a href="https://www.khanacademy.org/science/hs-chemistry/x2613d8165d88df5e:solutions-acids-and-bases/x2613d8165d88df5e:intro-to-acids-and-bases/v/intro-to-acids-and-bases">Khan Academy Link explaining acids and bases.</a>
+						</p>
+						<Image
+						strand='C'
+						imageName='acidbase.png'
+						width="60%"
+						caption="Figure B2.4 - Using red and blue litmus paper in an acid and base."></Image>
+					</td>
+				</tr>
+			</table>
+	</MainLayoutSub>
 </html>

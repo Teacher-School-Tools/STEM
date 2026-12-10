@@ -7,7 +7,7 @@
 */
 
 /* =========================================
-   Global Variables
+   1. Global Variables
 ========================================= */
 
 :root {
@@ -30,7 +30,7 @@
 }
 
 /* =========================================
-   Global Reset
+   2. Global Reset
 ========================================= */
 
 *,
@@ -40,23 +40,20 @@
 }
 
 /* =========================================
-   Document and Forced Scrolling
+   3. Document and Scrolling
 ========================================= */
 
 html {
     height: auto !important;
     min-height: 100%;
-
     overflow-x: hidden !important;
     overflow-y: scroll !important;
-
     scroll-behavior: auto;
 }
 
 body {
-    height: auto !important;
     min-height: 100vh;
-
+    height: auto !important;
     margin: 0;
     padding: 0;
 
@@ -70,45 +67,33 @@ body {
     background: linear-gradient(var(--gray-gradient)) no-repeat;
     background-size: 100% 600px;
 
-    word-wrap: break-word;
-    overflow-wrap: break-word;
-
     overflow-x: hidden !important;
     overflow-y: visible !important;
+
+    overflow-wrap: break-word;
+    word-wrap: break-word;
 }
 
 /* =========================================
-   Site Layout
+   4. Site Layout
 ========================================= */
 
-.site-layout {
-    width: 100%;
-    height: auto !important;
-    min-height: 100vh;
-
-    overflow: visible !important;
-}
-
-.main-container {
-    width: 100%;
-    height: auto !important;
-
-    overflow: visible !important;
-}
-
-.page-content {
-    height: auto !important;
-    overflow: visible !important;
-}
-
+.site-layout,
+.main-container,
+.page-content,
 .content-wrapper {
     height: auto !important;
     overflow: visible !important;
 }
 
-/* =========================================
-   Main Content
-========================================= */
+.site-layout {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.main-container {
+    width: 100%;
+}
 
 main {
     width: 100%;
@@ -118,7 +103,7 @@ main {
 }
 
 /* =========================================
-   Headings
+   5. Typography
 ========================================= */
 
 h1,
@@ -132,41 +117,15 @@ h6 {
     line-height: 1.2;
 }
 
-h1 {
-    font-size: 2.115em;
-}
-
-h2 {
-    font-size: 1.722em;
-}
-
-h3 {
-    font-size: 1.444em;
-}
-
-h4 {
-    font-size: 1.333em;
-}
-
-h5 {
-    font-size: 1.25em;
-}
-
-/* =========================================
-   Text and Links
-========================================= */
+h1 { font-size: 2.115em; }
+h2 { font-size: 1.722em; }
+h3 { font-size: 1.444em; }
+h4 { font-size: 1.333em; }
+h5 { font-size: 1.25em; }
 
 strong,
 b {
     font-weight: 700;
-}
-
-a {
-    color: var(--accent);
-}
-
-a:hover {
-    color: var(--accent);
 }
 
 p {
@@ -177,17 +136,25 @@ p {
     margin-bottom: 2em;
 }
 
+a {
+    color: var(--accent);
+}
+
+a:hover {
+    color: var(--accent);
+}
+
 /* =========================================
-   Form Inputs
+   6. Form Inputs
 ========================================= */
 
-textarea {
-    width: 100%;
+textarea,
+input {
     font-size: 16px;
 }
 
-input {
-    font-size: 16px;
+textarea {
+    width: 100%;
 }
 
 button {
@@ -220,17 +187,15 @@ select {
     cursor: pointer;
     outline: none;
 
-    transition:
-        border-color 0.2s ease,
-        box-shadow 0.2s ease;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-select:hover {
+select:hover,
+select:focus {
     border-color: var(--accent);
 }
 
 select:focus {
-    border-color: var(--accent);
     box-shadow: 0 0 0 3px rgba(35, 55, 255, 0.12);
 }
 
@@ -249,7 +214,7 @@ select:disabled {
 }
 
 /* =========================================
-   Tables and Images
+   7. Tables
 ========================================= */
 
 table {
@@ -260,41 +225,69 @@ table {
 }
 
 /* Table headers */
+
 th {
     padding: 0.65rem 1rem;
     font-weight: 700;
     text-align: left;
+    vertical-align: top;
     border-bottom: 2px solid #ccc;
 }
 
 /* Table cells */
+
 td {
     padding: 0.6rem 1rem;
+    text-align: left;
+    vertical-align: top;
     border-bottom: 1px solid #e5e5e5;
 }
 
+/* Ensure all table content starts at the top */
+
+th,
+td {
+    vertical-align: top !important;
+}
+
 /* Remove border from the last row */
+
 tr:last-child td {
     border-bottom: none;
 }
 
-/* Subtle hover effect */
+/* Subtle row hover effect */
+
 tbody tr:hover {
     background-color: #f8f8f8;
 }
 
+/* =========================================
+   8. Images and Media
+========================================= */
+
 img {
+    display: block;
     max-width: 100%;
     height: auto;
-    border-radius: 8px;
-    display: block;
     margin-left: auto;
     margin-right: auto;
     border: 1px solid black;
+    border-radius: 8px;
+}
+
+iframe {
+    border: 1px solid #000;
+    border-radius: 4px;
+}
+
+.side-image {
+    width: 100%;
+    height: auto;
 }
 
 /* =========================================
-   Code
+   9. Code
 ========================================= */
 
 code {
@@ -313,15 +306,13 @@ pre > code {
 }
 
 /* =========================================
-   Blockquotes and Dividers
+   10. Blockquotes and Dividers
 ========================================= */
 
 blockquote {
     margin: 0;
     padding: 0 0 0 20px;
-
     font-size: 1.333em;
-
     border-left: 4px solid var(--accent);
 }
 
@@ -331,7 +322,98 @@ hr {
 }
 
 /* =========================================
-   Screen Reader
+   11. Two Columns
+========================================= */
+
+.two-columns {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 2rem;
+}
+
+.left {
+    text-align: left;
+}
+
+.right {
+    text-align: right;
+}
+
+/* =========================================
+   12. Grid Layouts
+========================================= */
+
+.container {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    align-items: center;
+    gap: 20px;
+}
+
+.image-row {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.image-row Image {
+    width: 30%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* =========================================
+   13. Glossary
+========================================= */
+
+.glossary-term {
+    position: relative;
+    display: inline-block;
+    color: #2563eb;
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    text-underline-offset: 3px;
+    cursor: pointer;
+}
+
+.glossary-tooltip {
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: max-content;
+    max-width: 280px;
+    padding: 10px 12px;
+
+    background: #1f2937;
+    color: white;
+
+    border-radius: 6px;
+
+    font-size: 0.875rem;
+    line-height: 1.5;
+    font-weight: normal;
+    text-decoration: none;
+
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 100;
+
+    transition: opacity 0.15s ease;
+}
+
+.glossary-term:hover .glossary-tooltip,
+.glossary-term:focus-visible .glossary-tooltip {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* =========================================
+   14. Screen Reader Utilities
 ========================================= */
 
 .sr-only {
@@ -352,7 +434,7 @@ hr {
 }
 
 /* =========================================
-   Responsive
+   15. Responsive Layout
 ========================================= */
 
 @media (max-width: 720px) {
@@ -363,95 +445,25 @@ hr {
     main {
         padding: 1em;
     }
-}
 
-/* =========================================
-   Two Columns
-========================================= */
+    .two-columns {
+        flex-direction: column;
+        align-items: stretch;
+    }
 
-.two-columns {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    width: 100%;
-    gap: 2rem;
-}
+    .container {
+        grid-template-columns: 1fr;
+    }
 
-.left {
-    text-align: left;
-}
+    .image-row {
+        flex-wrap: wrap;
+    }
 
-.right {
-    text-align: right;
-}
+    .image-row Image {
+        width: 100%;
+    }
 
-/* =========================================
-   Glossary
-========================================= */
-
-.glossary-term {
-    position: relative;
-    display: inline-block;
-    color: #2563eb;
-    text-decoration: underline;
-    text-decoration-style: dotted;
-    text-underline-offset: 3px;
-    cursor: pointer;
-}
-
-.glossary-tooltip {
-    visibility: hidden;
-    opacity: 0;
-    position: absolute;
-    bottom: 125%;
-    left: 50%;
-    transform: translateX(-50%);
-    width: max-content;
-    max-width: 280px;
-    padding: 10px 12px;
-    background: #1f2937;
-    color: white;
-    border-radius: 6px;
-    font-size: 0.875rem;
-    line-height: 1.5;
-    text-decoration: none;
-    z-index: 100;
-    pointer-events: none;
-    transition: opacity 0.15s ease;
-    font-weight: normal;
-}
-
-.glossary-term:hover .glossary-tooltip,
-.glossary-term:focus-visible .glossary-tooltip {
-    visibility: visible;
-    opacity: 1;
-}
-
-iframe {
-    border: 1px solid #000;
-    border-radius: 4px;
-}
-
-.container {
-  display: grid;
-  grid-template-columns: 3fr 1fr; /* 3 parts text (75%), 1 part image (25%) */
-  align-items: center;
-  gap: 20px;
-}
-
-.side-image {
-  width: 100%; /* Makes the image fill its 25% grid column */
-  height: auto;
-}
-
-.image-row {
-  display: flex;        /* Places images side-by-side */
-  gap: 15px;            /* Adds space between the images */
-  justify-content: center; /* Optional: centers the row on the page */
-}
-
-.image-row Image {
-  width: 30%;           /* Adjusts size so they fit nicely on one line */
-  height: auto;         /* Keeps image proportions from stretching */
-  object-fit: cover;    /* Ensures clean cropping if you set a fixed height */
+    table {
+        max-width: 100%;
+    }
 }
