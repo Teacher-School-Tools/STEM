@@ -1140,6 +1140,2474 @@
       "doi": "",
       "url": "https://lah.elearningontario.ca/CMS/public/exported_courses/SNC1P/exported/SNC1PU02/SNC1PU02/SNC1PU02A04/_content.html",
       "retrievalDate": null
+    },
+      {
+    "id": "ref001",
+    "strand": "D",
+    "type": "book",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Flowers",
+        "given": "Paul"
+      },
+      {
+        "family": "Theopold",
+        "given": "Klaus"
+      },
+      {
+        "family": "Langley",
+        "given": "Richard"
+      },
+      {
+        "family": "Robinson",
+        "given": "William R."
+      }
+    ],
+    "date": {
+      "year": 2019,
+      "month": null,
+      "day": null
+    },
+    "title": "Chemistry: Atoms first",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "OpenStax",
+    "edition": "2",
+    "doi": null,
+    "url": "https://openstax.org/details/books/chemistry-atoms-first-2e",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
     }
+  },
+  {
+    "id": "ref002",
+    "strand": "D",
+    "type": "book",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Haberer",
+        "given": "Stephen"
+      },
+      {
+        "family": "Salciccioli",
+        "given": "Kristina"
+      },
+      {
+        "family": "Sanader",
+        "given": "Milan"
+      },
+      {
+        "family": "DiGiuseppe",
+        "given": "M."
+      }
+    ],
+    "date": {
+      "year": 2011,
+      "month": null,
+      "day": null
+    },
+    "title": "Nelson chemistry 11: University preparation",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Nelson Education",
+    "edition": null,
+    "doi": null,
+    "url": null,
+    "retrievalDate": null
+  },
+  {
+    "id": "ref003",
+    "strand": "D",
+    "type": "report",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Ontario Ministry of Education",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2022,
+      "month": null,
+      "day": null
+    },
+    "title": "The Ontario curriculum, grade 9: Science (SNC1W)",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Government of Ontario",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/snc1w",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref004",
+    "strand": "D",
+    "type": "report",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Ontario Ministry of Education",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2008,
+      "month": null,
+      "day": null
+    },
+    "title": "The Ontario curriculum, grades 9 and 10: Science",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Government of Ontario",
+    "edition": "Revised",
+    "doi": null,
+    "url": "https://www.edu.gov.on.ca/eng/curriculum/secondary/science910_2008.pdf",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref005",
+    "strand": "D",
+    "type": "report",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Ontario Ministry of Education",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2008,
+      "month": null,
+      "day": null
+    },
+    "title": "The Ontario curriculum, grades 11 and 12: Science",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Government of Ontario",
+    "edition": "Revised",
+    "doi": null,
+    "url": "https://www.edu.gov.on.ca/eng/curriculum/secondary/2009science11_12.pdf",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref006",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "Spekking ",
+        "given": "Raimond"
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Power plant Burshtyn TES, Ukraine-6057a",
+    "containerTitle": "Wikimedia Commons",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Wikimedia Foundation",
+    "edition": null,
+    "doi": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Power_plant_Burshtyn_TES,_Ukraine-6057a.jpg",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 1
+    }
+  },
+  {
+    "id": "ref007",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "PxHere",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2017,
+      "month": null,
+      "day": null
+    },
+    "title": "Photo 844565",
+    "containerTitle": "PxHere",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "PxHere",
+    "edition": null,
+    "doi": null,
+    "url": "https://pxhere.com/en/photo/844565",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref008",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "PxHere",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2017,
+      "month": null,
+      "day": null
+    },
+    "title": "Photo 1005108",
+    "containerTitle": "PxHere",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "PxHere",
+    "edition": null,
+    "doi": null,
+    "url": "https://pxhere.com/en/photo/1005108",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref009",
+    "strand": "D",
+    "type": "video",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Dulek",
+        "given": "Daniel"
+      }
+    ],
+    "date": {
+      "year": 2012,
+      "month": null,
+      "day": null
+    },
+    "title": "How big is a mole? (Not the animal, the other one.)",
+    "containerTitle": "TED-Ed",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "YouTube",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=TEl4jeETVmg",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 1
+    }
+  },
+  {
+    "id": "ref010",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Barron de Burgh",
+        "given": "William"
+      }
+    ],
+    "date": {
+      "year": 2023,
+      "month": 3,
+      "day": 16
+    },
+    "title": "How to teach moles at post-16",
+    "containerTitle": "RSC Education",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Royal Society of Chemistry",
+    "edition": null,
+    "doi": null,
+    "url": "http://edu.rsc.org/cpd/how-to-teach-moles-at-post-16/4017128.article",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 1
+    }
+  },
+  {
+    "id": "ref011",
+    "strand": "D",
+    "type": "video",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "The Science Classroom",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2020,
+      "month": null,
+      "day": null
+    },
+    "title": "Virtual chemistry experiment: The mole -- What does it look like? (Part 1)",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "YouTube",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=PbtakOZU8gE",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 1
+    }
+  },
+  {
+    "id": "ref012",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "PhET Interactive Simulations",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Build a molecule",
+    "containerTitle": "PhET Interactive Simulations",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "University of Colorado Boulder",
+    "edition": null,
+    "doi": null,
+    "url": "https://phet.colorado.edu/en/simulations/build-a-molecule",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 1
+    }
+  },
+  {
+    "id": "ref013",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "PhET Interactive Simulations",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Balancing chemical equations",
+    "containerTitle": "PhET Interactive Simulations",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "University of Colorado Boulder",
+    "edition": null,
+    "doi": null,
+    "url": "https://phet.colorado.edu/en/simulations/balancing-chemical-equations",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 1
+    }
+  },
+  {
+    "id": "ref014",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Baron",
+        "given": "Caelan P. D."
+      }
+    ],
+    "date": {
+      "year": 2026,
+      "month": 11,
+      "day": 18
+    },
+    "title": "Reagent launch sequence",
+    "containerTitle": "Scratch",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "MIT Media Lab",
+    "edition": null,
+    "doi": null,
+    "url": "https://scratch.mit.edu/projects/1441822655/",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 1
+    }
+  },
+  {
+    "id": "ref015",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "PhET Interactive Simulations",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Reactants, products and leftovers",
+    "containerTitle": "PhET Interactive Simulations",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "University of Colorado Boulder",
+    "edition": null,
+    "doi": null,
+    "url": "https://phet.colorado.edu/sims/html/reactants-products-and-leftovers/latest/reactants-products-and-leftovers_all.html",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 1
+    }
+  },
+  {
+    "id": "ref016",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Breslyn",
+        "given": "Wayne"
+      }
+    ],
+    "date": {
+      "year": 2022,
+      "month": null,
+      "day": null
+    },
+    "title": "Mole ratio for H2 + O2 = H2O",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "YouTube",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=pABeHtosDNs",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 1
+    }
+  },
+  {
+    "id": "ref017",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "Famartin ",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2020,
+      "month": 5,
+      "day": 5
+    },
+    "title": "2020-05-05 18 21 50 An open carton of a dozen large grade A chicken eggs from Eggland's Best in the Franklin Farm section of Oak Hill, Fairfax County, Virginia",
+    "containerTitle": "Wikimedia Commons",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Wikimedia Foundation",
+    "edition": null,
+    "doi": null,
+    "url": "https://commons.wikimedia.org/wiki/File:2020-05-05_18_21_50_An_open_carton_of_a_dozen_Large_Grade_A_Chicken_Eggs_from_Egg-land%27s_Best_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 1
+    }
+  },
+  {
+    "id": "ref018",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "Vector Voyager",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2024,
+      "month": 3,
+      "day": 6
+    },
+    "title": "Mass versus moles of iron vs gold",
+    "containerTitle": "Wikimedia Commons",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Wikimedia Foundation",
+    "edition": null,
+    "doi": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Mass_versus_moles_of_iron_vs_gold.svg",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 1
+    }
+  },
+  {
+    "id": "ref019",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "Ljeto",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2024,
+      "month": 2,
+      "day": 13
+    },
+    "title": "Molecule of water",
+    "containerTitle": "Wikimedia Commons",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Wikimedia Foundation",
+    "edition": null,
+    "doi": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Molecule_of_water.jpg",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 1
+    }
+  },
+  {
+    "id": "ref020",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "AGeremia",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2021,
+      "month": 2,
+      "day": 6
+    },
+    "title": "Reagente limitante",
+    "containerTitle": "Wikimedia Commons",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Wikimedia Foundation",
+    "edition": null,
+    "doi": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Reagente_limitante.svg",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 1
+    }
+  },
+  {
+    "id": "ref021",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "Raju",
+        "given": "C. M."
+      }
+    ],
+    "date": {
+      "year": 2022,
+      "month": 3,
+      "day": 8
+    },
+    "title": "Light bulb 3",
+    "containerTitle": "Wikimedia Commons",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Wikimedia Foundation",
+    "edition": null,
+    "doi": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Light_Bulb_3.jpg",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 1
+    }
+  },
+  {
+    "id": "ref022",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "Youngson",
+        "given": "Nick"
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Plan",
+    "containerTitle": "Alpha Stock Images",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Alpha Stock Images",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.picpedia.org/highway-signs/p/plan.html",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 2
+    }
+  },
+  {
+    "id": "ref023",
+    "strand": "D",
+    "type": "journalArticle",
+    "category": "lesson",
+    "authors": [
+      {
+        "family": "Dominic",
+        "given": "Sheryl"
+      }
+    ],
+    "date": {
+      "year": 1996,
+      "month": null,
+      "day": null
+    },
+    "title": "What's a mole for?",
+    "containerTitle": "Journal of Chemical Education",
+    "volume": "73",
+    "issue": "4",
+    "pages": "309",
+    "publisher": "American Chemical Society",
+    "edition": null,
+    "doi": "https://doi.org/10.1021/ed073p309",
+    "url": null,
+    "retrievalDate": null
+  },
+  {
+    "id": "ref024",
+    "strand": "D",
+    "type": "video",
+    "category": "lesson",
+    "authors": [
+      {
+        "family": "Dulek",
+        "given": "Daniel"
+      }
+    ],
+    "date": {
+      "year": 2012,
+      "month": null,
+      "day": null
+    },
+    "title": "How big is a mole? (Not the animal, the other one.)",
+    "containerTitle": "TED-Ed",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "YouTube",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=TEl4jeETVmg",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 1
+    }
+  },
+  {
+    "id": "ref025",
+    "strand": "D",
+    "type": "webpage",
+    "category": "lesson",
+    "authors": [
+      {
+        "family": "PhET Interactive Simulations",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Build a molecule",
+    "containerTitle": "PhET Interactive Simulations",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "University of Colorado Boulder",
+    "edition": null,
+    "doi": null,
+    "url": "https://phet.colorado.edu/en/simulations/build-a-molecule",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 1
+    }
+  },
+  {
+    "id": "ref026",
+    "strand": "D",
+    "type": "webpage",
+    "category": "lesson",
+    "authors": [
+      {
+        "family": "Karaiskakis",
+        "given": "Chris"
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Avogadro's number and the mole",
+    "containerTitle": "Google Drive",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://drive.google.com/file/d/1G8fEUkHFunjxMGPqTRhfmDN_OQ5by92X/view",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 2
+    }
+  },
+  {
+    "id": "ref027",
+    "strand": "D",
+    "type": "webpage",
+    "category": "lesson",
+    "authors": [
+      {
+        "family": "Barron de Burgh",
+        "given": "William"
+      }
+    ],
+    "date": {
+      "year": 2023,
+      "month": 3,
+      "day": 16
+    },
+    "title": "How to teach moles at post-16",
+    "containerTitle": "RSC Education",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Royal Society of Chemistry",
+    "edition": null,
+    "doi": null,
+    "url": "http://edu.rsc.org/cpd/how-to-teach-moles-at-post-16/4017128.article",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 1
+    }
+  },
+  {
+    "id": "ref028",
+    "strand": "D",
+    "type": "report",
+    "category": "lesson",
+    "authors": [
+      {
+        "family": "American Chemical Society",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "ACS periodic table poster",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "American Chemical Society",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.acs.org/content/dam/acsorg/education/whatischemistry/periodic-table-of-elements/acs-periodic-table-poster_download.pdf",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref029",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "Hill",
+        "given": "Michael D."
+      }
+    ],
+    "date": {
+      "year": 2005,
+      "month": null,
+      "day": null
+    },
+    "title": "Close-up of mole",
+    "containerTitle": "Wikimedia Commons",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Wikimedia Foundation",
+    "edition": null,
+    "doi": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Close-up_of_mole.jpg",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 3
+    }
+  },
+  {
+    "id": "ref030",
+    "strand": "D",
+    "type": "webpage",
+    "category": "lesson",
+    "authors": [
+      {
+        "family": "Karaiskakis",
+        "given": "Chris"
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "6.4 Molar mass",
+    "containerTitle": "Google Drive",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://drive.google.com/file/d/1jAkBa97mbD48kdld9tDSMoCowScVcpgt/view",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 2
+    }
+  },
+  {
+    "id": "ref031",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "Ruggerio",
+        "given": "Ivan"
+      }
+    ],
+    "date": {
+      "year": 2022,
+      "month": 7,
+      "day": 21
+    },
+    "title": "Busto di Amedeo Avogadro di Quaregna",
+    "containerTitle": "Wikimedia Commons",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Wikimedia Foundation",
+    "edition": null,
+    "doi": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Busto_di_Amedeo_Avogadro_di_Quaregna.jpg",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 3
+    }
+  },
+  {
+    "id": "ref032",
+    "strand": "D",
+    "type": "webpage",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Karaiskakis",
+        "given": "Chris"
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Unit 4: Stoichiometry",
+    "containerTitle": "Google Sites",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://sites.google.com/pdsb.net/mrkaraiskakis/home/sch3u0/unit-4-quantities-in-chemical-reactions?authuser=0",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 3
+    }
+  },
+  {
+    "id": "ref033",
+    "strand": "D",
+    "type": "webpage",
+    "category": "lesson",
+    "authors": [
+      {
+        "family": "Karaiskakis",
+        "given": "Chris"
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "6.5 Mass & number of entities",
+    "containerTitle": "Google Drive",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://drive.google.com/file/d/1FcRLh5sAnfqQAvkiOGETdytf0en95gCH/view",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 2
+    }
+  },
+  {
+    "id": "ref034",
+    "strand": "D",
+    "type": "video",
+    "category": "lesson",
+    "authors": [
+      {
+        "family": "Tadashi Science",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2023,
+      "month": null,
+      "day": null
+    },
+    "title": "Calculating percent composition of a compound - Simple chemistry tutorial",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "YouTube",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=xMoJkNOXdWI",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 2
+    }
+  },
+  {
+    "id": "ref035",
+    "strand": "D",
+    "type": "report",
+    "category": "lesson",
+    "authors": [
+      {
+        "family": "My Chemistry Class",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Chewing gum lab",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "My Chemistry Class",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.mychemistryclass.net/Files/1%20Interactive%20Notebook%202011%202012/Unit%207%20Stoichiometry/Chewing%20Gum%20Lab%20NEW.pdf",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref036",
+    "strand": "D",
+    "type": "video",
+    "category": "lesson",
+    "authors": [
+      {
+        "family": "Yeo",
+        "given": "Yong Kiat"
+      }
+    ],
+    "date": {
+      "year": 2015,
+      "month": null,
+      "day": null
+    },
+    "title": "Thermal decomposition of copper (II) sulfate pentahydrate",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "YouTube",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=eX3JiKmenuU",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref037",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "Rexharr",
+        "given": "Ben"
+      }
+    ],
+    "date": {
+      "year": 2015,
+      "month": null,
+      "day": null
+    },
+    "title": "Glucose and fructose",
+    "containerTitle": "Wikimedia Commons",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Wikimedia Foundation",
+    "edition": null,
+    "doi": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Glucose_and_fructose.png",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 5
+    }
+  },
+  {
+    "id": "ref038",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "CBC Archives",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2018,
+      "month": 7,
+      "day": 23
+    },
+    "title": "When a metric mix-up led to the Gimli Glider emergency",
+    "containerTitle": "CBC Archives",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Canadian Broadcasting Corporation",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.cbc.ca/archives/when-a-metric-mix-up-led-to-the-gimli-glider-emergency-1.4754039",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref039",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "CBC Archives",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2018,
+      "month": 7,
+      "day": 23
+    },
+    "title": "When a metric mix-up led to the Gimli Glider emergency",
+    "containerTitle": "CBC Archives",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Canadian Broadcasting Corporation",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.cbc.ca/archives/when-a-metric-mix-up-led-to-the-gimli-glider-emergency-1.4754039",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref040",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "Photographisches Institut der ETH Zürich",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 1929,
+      "month": null,
+      "day": null
+    },
+    "title": "Fritz Haber 1929 PI 29-C-0097",
+    "containerTitle": "Wikimedia Commons",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Wikimedia Foundation",
+    "edition": null,
+    "doi": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Fritz_haber_1929_PI_29-C-0097.jpg",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref041",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "Transport for NSW",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2019,
+      "month": null,
+      "day": null
+    },
+    "title": "Crash test with airbag and safety belt",
+    "containerTitle": "Wikimedia Commons",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Wikimedia Foundation",
+    "edition": null,
+    "doi": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Crash-test-with-airbag-and-safty-belt.jpg",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref042",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Institute for Safe Medication Practices Canada",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2018,
+      "month": null,
+      "day": null
+    },
+    "title": "Selenium: A high-alert medication incident analysis",
+    "containerTitle": "ISMP Canada Safety Bulletin",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "ISMP Canada",
+    "edition": null,
+    "doi": null,
+    "url": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2018-01-Selenium.pdf",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref043",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Institute for Safe Medication Practices Canada",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2018,
+      "month": null,
+      "day": null
+    },
+    "title": "Selenium: A high-alert medication incident analysis",
+    "containerTitle": "ISMP Canada Safety Bulletin",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "ISMP Canada",
+    "edition": null,
+    "doi": null,
+    "url": "https://ismpcanada.ca/wp-content/uploads/ISMPCSB2018-01-Selenium.pdf",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref044",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Lumen Learning",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2018,
+      "month": null,
+      "day": null
+    },
+    "title": "Formula mass",
+    "containerTitle": "Biochemistry",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Lumen Learning",
+    "edition": null,
+    "doi": null,
+    "url": "https://courses.lumenlearning.com/suny-orgbiochemistry/chapter/formula-mass/",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref045",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Lumen Learning",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Formula mass",
+    "containerTitle": "Biochemistry",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Lumen Learning",
+    "edition": null,
+    "doi": null,
+    "url": "https://courses.lumenlearning.com/suny-orgbiochemistry/chapter/formula-mass/",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref046",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Royal Society of Chemistry",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Apollo 13: Lithium hydroxide saves the day!",
+    "containerTitle": "RSC Education",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Royal Society of Chemistry",
+    "edition": null,
+    "doi": null,
+    "url": "https://edu.rsc.org/feature/apollo-13-lithium-hydroxide-saves-the-day-/3007380.article",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref047",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "United States Environmental Protection Agency",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 1997,
+      "month": null,
+      "day": null
+    },
+    "title": "Presidential Green Chemistry Challenge: 1997 Greener Synthetic Pathways Award",
+    "containerTitle": "Green Chemistry",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "U.S. Environmental Protection Agency",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.epa.gov/greenchemistry/presidential-green-chemistry-challenge-1997-greener-synthetic-pathways-award",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref048",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "United States Environmental Protection Agency",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2002,
+      "month": null,
+      "day": null
+    },
+    "title": "Presidential Green Chemistry Challenge: 1997 Greener Synthetic Pathways Award",
+    "containerTitle": "Green Chemistry",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "U.S. Environmental Protection Agency",
+    "edition": null,
+    "doi": null,
+    "url": "https://19january2025snapshot.epa.gov/greenchemistry/presidential-green-chemistry-challenge-2002-greener-synthetic-pathways-award/index.html",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref049",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "American Chemical Society",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 1998,
+      "month": null,
+      "day": null
+    },
+    "title": "12 principles of green chemistry",
+    "containerTitle": "Green Chemistry & Sustainability",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "American Chemical Society",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.acs.org/green-chemistry-sustainability/principles/12-principles-of-green-chemistry.html",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref050",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Cohn",
+        "given": "Roger"
+      }
+    ],
+    "date": {
+      "year": 2012,
+      "month": 5,
+      "day": 16
+    },
+    "title": "Taking green chemistry out of the lab and into products",
+    "containerTitle": "Yale Environment 360",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Yale School of the Environment",
+    "edition": null,
+    "doi": null,
+    "url": "https://e360.yale.edu/features/taking_green_chemistry_out_of_the_lab_and_into_products",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref051",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Minnesota Pollution Control Agency",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Lake protection and management",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Minnesota Pollution Control Agency",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.pca.state.mn.us/business-with-us/lake-protection-and-management",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref052",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Canada Water Agency",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2024,
+      "month": null,
+      "day": null
+    },
+    "title": "Erie evaluation update 2024",
+    "containerTitle": "Great Lakes Protection",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Government of Canada",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.canada.ca/en/canada-water-agency/freshwater-ecosystem-initiatives/great-lakes/great-lakes-protection/taking-action-protect/preventing-toxic-nuisance-algae/erie-evaluation-update-2024.html",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref053",
+    "strand": "D",
+    "type": "report",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Manitoba Conservation",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Nitrogen study",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Government of Manitoba",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.gov.mb.ca/sd/eal/registries/4864wpgww/cow_nitstudy/sect-13.pdf",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref054",
+    "strand": "D",
+    "type": "video",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Muller",
+        "given": "Derek"
+      }
+    ],
+    "date": {
+      "year": 2023,
+      "month": null,
+      "day": null
+    },
+    "title": "The man who killed millions and saved billions (clean version)",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "YouTube",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=QQkmJI63ykI&t=11s",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref055",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Chemical Education Xchange",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Golden drain: A stoichiometry case study",
+    "containerTitle": "ChemEd X",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "American Chemical Society",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.chemedx.org/activity/golden-drain-stoichiometry-case-study",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref056",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Viinamäki ",
+        "given": "Santeri"
+      }
+    ],
+    "date": {
+      "year": 2026,
+      "month": 8,
+      "day": 23
+    },
+    "title": "Writing on the Whiteboard",
+    "containerTitle": "Wikimedia Commons",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Wikimedia Foundation",
+    "edition": null,
+    "doi": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Writing_on_the_whiteboard.jpg",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref057",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "McCluskey",
+        "given": "Jim"
+      }
+    ],
+    "date": {
+      "year": 2010,
+      "month": 4,
+      "day": 1
+    },
+    "title": "Blowing Bubble Gum",
+    "containerTitle": "Wikimedia Commons",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Wikimedia Foundation",
+    "edition": null,
+    "doi": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Blowing_bubble_gum.jpg",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
+    "id": "ref058",
+    "strand": "D",
+    "type": "webpage",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Ontario Ministry of Education",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2010,
+      "month": null,
+      "day": null
+    },
+    "title": "Growing Success: Assessment, Evaluation, and Reporting in Ontario Schools, First Edition, Covering Grades 1 to 12",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Ontario Ministry of Education",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.edu.gov.on.ca/eng/policyfunding/growsuccess.pdf",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 9
+    }
+  },
+  {
+    "id": "ref059",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "Keeley",
+        "given": "Harrison"
+      }
+    ],
+    "date": {
+      "year": 2004,
+      "month": 3,
+      "day": 25
+    },
+    "title": "A Public High School Teacher in a Classroom in the United States 08",
+    "containerTitle": "Wikimedia Commons",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Wikimedia Foundation",
+    "edition": null,
+    "doi": null,
+    "url": "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 9
+    }
+  },
+  {
+    "id": "ref060",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "Shelley",
+        "given": "Allison"
+      }
+    ],
+    "date": {
+      "year": 2017,
+      "month": 8,
+      "day": 1
+    },
+    "title": "Group of high school students at computer",
+    "containerTitle": "Flickr",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.flickr.com/photos/all4ed/35668542774",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 9
+    }
+  },
+  {
+    "id": "ref061",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "Simon Fraser University",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2018,
+      "month": 11,
+      "day": 7
+    },
+    "title": "Terramera scientist conducting R&D at its High-Throughput laboratory located in Vancouver, BC",
+    "containerTitle": "Wikimedia Commons",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Wikimedia Foundation",
+    "edition": null,
+    "doi": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Terramera_scientist_conducting_R%26D_at_its_High-Throughput_laboratory_located_in_Vancouver,_BC_(50188965466).jpg",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 9
+    }
+  },
+  {
+    "id": "ref062",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "Oelen",
+        "given": "W"
+      }
+    ],
+    "date": {
+      "year": 2011,
+      "month": 6,
+      "day": 11
+    },
+    "title": "Beryllium sulfate tetrahydrate",
+    "containerTitle": "Wikimedia Commons",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Wikimedia Foundation",
+    "edition": null,
+    "doi": null,
+    "url": "https://commons.wikimedia.org/wiki/File:Beryllium_sulfate_4_hydrate.jpg",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 9
+    }
+  },
+  {
+    "id": "ref063",
+    "strand": "D",
+    "type": "video",
+    "category": "lesson",
+    "authors": [
+      {
+        "family": "Breslyn",
+        "given": "Wayne"
+      }
+    ],
+    "date": {
+      "year": 2019,
+      "month": null,
+      "day": null
+    },
+    "title": "How to Find the Mole Ratio to Solve Stoichiometry Problems",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "YouTube",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=i71BMVlrMiw",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 9
+    }
+  },
+  {
+    "id": "ref064",
+    "strand": "D",
+    "type": "video",
+    "category": "lesson",
+    "authors": [
+      {
+        "family": "Levin",
+        "given": "Jessica"
+      }
+    ],
+    "date": {
+      "year": 2020,
+      "month": null,
+      "day": null
+    },
+    "title": "9.1 Intro to Stoichiometry & Fun Side of Stoich",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "YouTube",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=XxTYDtSKCcY",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 9
+    }
+  },
+  {
+    "id": "ref65",
+    "strand": "D",
+    "type": "video",
+    "category": "lesson",
+    "authors": [
+      {
+        "family": "Krug",
+        "given": "Jeremy"
+      }
+    ],
+    "date": {
+      "year": 2025,
+      "month": null,
+      "day": null
+    },
+    "title": "Solving Percent Yield Problems | Stoichiometry Practice",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "YouTube",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=T6fnMkyGGdM",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 9
+    }
+  },
+  {
+    "id": "ref66",
+    "strand": "D",
+    "type": "video",
+    "category": "lesson",
+    "authors": [
+      {
+        "family": "Suburban Science",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2025,
+      "month": null,
+      "day": null
+    },
+    "title": "Chem Unit 8- Limiting Reactant Lab",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "YouTube",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=XuTiVm_X0z8",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 9
+    }
+  },
+  {
+    "id": "ref067",
+    "strand": "D",
+    "type": "webpage",
+    "category": "lesson",
+    "authors": [
+      {
+        "family": "Karaiskakis",
+        "given": "Chris"
+      }
+    ],
+    "date": {
+      "year": 2019,
+      "month": null,
+      "day": null
+    },
+    "title": "Lab 2: Stoichiometry and percentage yield",
+    "containerTitle": "Google Drive",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://sites.google.com/pdsb.net/mrkaraiskakis/home/sch3u0/unit-4-quantities-in-chemical-reactions?authuser=0",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 2
+    }
+  },
+  {
+    "id": "ref068",
+    "strand": "D",
+    "type": "report",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Organisation for the Prohibition of Chemical Weapons",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Chemistry for Peace or War",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Organisation for the Prohibition of Chemical Weapons",
+    "edition": "Revised",
+    "doi": null,
+    "url": "https://www.opcw.org/sites/default/files/documents/Education_Outreach/Chemistry_for_Peace_or_war_revision_FINAL.pdf",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 2
+    }
+  },
+  {
+    "id": "ref069",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Chem Collective",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Stoichiometry",
+    "containerTitle": "ChemCollective",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Carnegie Mellon University",
+    "edition": "Revised",
+    "doi": null,
+    "url": "https://www.opcw.org/sites/default/files/documents/Education_Outreach/Chemistry_for_Peace_or_war_revision_FINAL.pdf",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 2
+    }
+  },
+  {
+    "id": "ref070",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "PhET Interactive Simulations",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Stoichiometry Search Results",
+    "containerTitle": " PhET Interactive Simulations",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "University of Colorado Boulder ",
+    "edition": null,
+    "doi": null,
+    "url": "https://phet.colorado.edu/en/search?q=stoichiometry",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 2
+    }
+  },
+  {
+    "id": "ref071",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Guch",
+        "given": "Ian"
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Inquiry Labs",
+    "containerTitle": "Teacher Cavalcade",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://teachercavalcade.wordpress.com/2015/10/15/inquiry-labs/",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 2
+    }
+  },
+  {
+    "id": "ref072",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Guch",
+        "given": "Ian"
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Chem Fiesta",
+    "containerTitle": "Teacher Cavalcade",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://chemfiesta.org",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 2
+    }
+  },
+  {
+    "id": "ref073",
+    "strand": "D",
+    "type": "video",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Get Chemistry Help",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Stoichiometry",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/playlist?list=PL9YUgTAh-qNmfgVwt7d-ivBMjdm2Li587",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 2
+    }
+  },
+  {
+    "id": "ref074",
+    "strand": "D",
+    "type": "video",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Get Chemistry Help",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Empirical formula & percent composition",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/playlist?list=PL9YUgTAh-qNkHeMKx_cDlJuqUXnQWnE4W",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 2
+    }
+  },
+  {
+    "id": "ref075",
+    "strand": "D",
+    "type": "video",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Canadian Light Source",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2021,
+      "month": 8,
+      "day": 9
+    },
+    "title": "The Science of Bannock",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=m02hd32QJ8I&t=96s",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 2
+    }
+  },
+  {
+    "id": "ref076",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "JeopardyLabs",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Stoichiometry Jeopardy Game",
+    "containerTitle": "Jeopardy Labs",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://jeopardylabs.com/play/8cca377126",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 2
+    }
+  },
+  {
+    "id": "ref077",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "Royal Society of Chemistry",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Laboratory and Pilot Plant Tours",
+    "containerTitle": "RSC Education ",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Royal Society of Chemistry",
+    "edition": null,
+    "doi": null,
+    "url": "https://edu.rsc.org/resources/laboratory-and-pilot-plant-tours/1206.article",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 2
+    }
+  },
+  {
+    "id": "ref078",
+    "strand": "D",
+    "type": "webpage",
+    "category": "additional",
+    "authors": [
+      {
+        "family": "National Science Teaching Association",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Airbag design brief",
+    "containerTitle": "Appendix A",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "National Science Teaching Association",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.nsta.org/sites/default/files/journal-articles/TST88-4/whitworth/Appendix_A.pdf",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 2
+    }
+  },
+  {
+    "id": "ref079",
+    "strand": "D",
+    "type": "webpage",
+    "category": "images",
+    "authors": [
+      {
+        "family": "National Science Teaching Association",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "title": "Airbag design brief",
+    "containerTitle": "Appendix A",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "National Science Teaching Association",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.nsta.org/sites/default/files/journal-articles/TST88-4/whitworth/Appendix_A.pdf",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 2
+    }
+  }
+
+    
+    
   ]
 }
