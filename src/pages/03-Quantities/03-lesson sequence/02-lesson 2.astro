@@ -6,7 +6,7 @@ import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
 import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
 import Image from "../../../components/Image.astro"
 export const description = "A lesson on molar mass and converting between mass, moles, and particles."
-
+import PDF from "../../../components/PDFViewer.astro"
 ---
 
 <!doctype html>
@@ -27,47 +27,31 @@ export const description = "A lesson on molar mass and converting between mass, 
 			rsc.org/cpd/how-to-teach-moles-at-post-16/4017128.
 			article">here</a> has been adapted into the lesson plan.
 		</p>
+		<Image
+		strand="D"
+		imageName="conversion.png"
+		width="50%"
+		caption="Figure D3.2 - Moles, mass, and particles conversion graphic."></Image>
 
 		<h2>Downloads</h2>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/D/Strand D Lesson 2 Plan.docx"
-			label="Download Lesson Plan"
-			filename="Strand D Lesson 2 Plan.docx"
-			description="Lesson plan on Molar Mass and Conversions"/>
-			</div>
-
-			<div class="right">
-				<DF
-			file="public/downloads/D/Strand D Lesson 2 Slidedeck.pptx"
-			label="Download Slidedeck"
-			filename="Strand D Lesson 2 Slidedeck.ppt"	/>
-			</div>
-		</div>
+		<p>The lesson plan and associated slidedeck can be downloaded below.</p>
+		<PDF
+			file="downloads/D/Strand D Lesson 2 Plan.pdf"
+			label="Lesson Plan Viewer"
+			/>
+		<PDF
+			file="downloads/D/Strand D Lesson 2 Slidedeck.pdf"
+			label="Slidedeck Viewer"
+			/>
 		<p>The associated activities and assessments can be downloaded below.</p>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/D/Strand D Lesson 2 Consolidation.docx"
-			label="Download Consolidation Activity"
-			filename="Strand D Lesson 2 Consolidation Activity.docx"/>
-			</div>
-
-			<div class="right">
-				<DF
-			file="public/downloads/D/Strand D Lesson 2 Periodic Table.pdf"
-			label="Download Periodic Table"
-			filename="Strand D Lesson 2 Periodic Table"/>
-			</div>
-		</div>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/D/Strand D Lesson 2 Exit Ticket.docx"
-			label="Download Exit Ticket"
-			filename="Strand D Lesson 2 Exit Ticket.docx"/>
-			</div>
-		</div>
+		<PDF
+			file="downloads/D/Strand D Lesson 2 Activity 1 (Day 1 Consolidation).pdf"
+			label="Slidedeck Viewer"
+			/>
+		
+		<PDF
+			file="downloads/D/Strand D Lesson 2 Activity 2 (Day 2 Exit Ticket).pdf"
+			label="Slidedeck Viewer"
+			/>
 	</MainLayoutSub>
 </html>

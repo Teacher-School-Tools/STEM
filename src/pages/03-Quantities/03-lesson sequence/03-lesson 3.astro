@@ -6,6 +6,7 @@ import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
 import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
 import Image from "../../../components/Image.astro"
 export const description = "A lesson on determining the composition of unknown compounds."
+import PDF from "../../../components/PDFViewer.astro"
 
 ---
 
@@ -26,39 +27,26 @@ export const description = "A lesson on determining the composition of unknown c
 		<YTE
 		id="xMoJkNOXdWI"
 		title="Calculating Percent Composition Of A Compound"></YTE>
+		<Image
+		strand="D"
+		imageName="scientist.png"
+		width="50%"
+		caption="Figure D3.3 - A laboratory scientist working."></Image>
 
 		<h2>Downloads</h2>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/D/Strand D Lesson 3 Plan.docx"
-			label="Download Lesson Plan"
-			filename="Strand D Lesson 3 Plan.docx"
-			description="Lesson plan on Composition of Unknown Compounds"/>
-			</div>
-
-			<div class="right">
-				<DF
-			file="public/downloads/D/Strand D Lesson 3 Slidedeck.pptx"
-			label="Download Slidedeck"
-			filename="Strand D Lesson 3 Slidedeck.ppt"/>
-			</div>
-		</div>
+		<p>The lesson plan and associated slidedeck can be downloaded below.</p>
+		<PDF
+			file="downloads/D/Strand D Lesson 3 Plan.pdf"
+			label="Lesson Plan Viewer"
+			/>
+		<PDF
+			file="downloads/D/Strand D Lesson 3 Slidedeck.pdf"
+			label="Slidedeck Viewer"
+			/>
 		<p>The associated activities and assessments can be downloaded below.</p>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/D/Strand D Lesson 3 Exit Ticket"
-			label="Download Jellybean Activity"
-			filename="Strand D Lesson 3 Plan.docx"/>
-			</div>
-
-			<div class="right">
-				<DF
-			file="public/downloads/D/Strand D Lesson 3 Lab Activity Instructions"
-			label="Download Lab Activity Instructions"
-			filename="Strand D Lesson 3 Lab Activity Instructions"/>
-			</div>
-		</div>
+		<PDF
+			file="downloads/D/Strand D Lesson 3 Rubric (Lab).pdf"
+			label="Rubric Viewer"
+			/>
 	</MainLayoutSub>
 </html>

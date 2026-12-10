@@ -1,0 +1,47 @@
+---
+import ITR from "../../../components/InTextReference.astro"
+import YTE from "../../../components/YoutubeEmbed.astro"
+import DF from "../../../components/DownloadFile.astro"
+import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
+import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import Image from "../../../components/Image.astro"
+export const description = "A lesson on empirical and molecular formulas."
+import PDF from "../../../components/PDFViewer.astro"
+
+---
+
+<!doctype html>
+<html lang="en">
+	<MainLayoutSub>
+		<h1>Lesson 4: Composition of Unknown Compounds</h1>
+		<CurriculumExpectations
+		expectationsIn="D2.4, D3.3"></CurriculumExpectations>
+		<h2>Lesson Overview</h2>
+		<p>
+			In this lesson, students be introduced to the law of definite 
+			proportions to and apply it to calculate mass percent and 
+			percentage composition from formulas and from data. Then, 
+			they will carry out a lab to determine the percentage of sugar 
+			in bubble-gum, comparing their result against the labelled nutrition facts.  
+		</p>
+		<YTE
+		id="xMoJkNOXdWI"
+		title="Calculating Percent Composition Of A Compound"></YTE>
+
+		<h2>Downloads</h2>
+		<p>The lesson plan and associated slidedeck can be downloaded below.</p>
+		<PDF
+			file="downloads/D/Strand D Lesson 4 Plan.pdf"
+			label="Lesson Plan Viewer"
+			/>
+		<PDF
+			file="downloads/D/Strand D Lesson 4 Slidedeck.pdf"
+			label="Slidedeck Viewer"
+			/>
+		<p>The associated activities and assessments can be downloaded below.</p>
+		<PDF
+			file="downloads/D/Strand D Lesson 4 Activity 1 (Day 2 Exit Ticket).pdf"
+			label="Activity Viewer"
+			/>
+	</MainLayoutSub>
+</html>
