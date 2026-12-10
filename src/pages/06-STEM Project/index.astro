@@ -4,6 +4,8 @@ export const description = "A sample STEM Project for students and teachers to t
 import DF from "../../components/DownloadFile.astro"
 import CurriculumExpectations from "../../components/CurriculumExpectations.astro";
 import PDF from "../../components/PDFViewer.astro"
+import Image from "../../components/Image.astro";
+
 ---
 <MainLayout>
     
@@ -13,7 +15,8 @@ import PDF from "../../components/PDFViewer.astro"
 </p>
 <h2>Curriculum Expectations</h2>
 <CurriculumExpectations
-expectationsIn="A1.2, C2.6, D1.1, E1.1, F1.1"></CurriculumExpectations>
+expectationsIn="A1.2, B2.7, C2.6, D1.1, E1.1, F1.1"
+specificOnly={true}></CurriculumExpectations>
 <h2>Learning Objectives</h2>
 <p>Students should be able to:</p>
 <ol>
@@ -81,10 +84,11 @@ expectationsIn="A1.2, C2.6, D1.1, E1.1, F1.1"></CurriculumExpectations>
 <p>
     The content covered is available in the following links:
 </p>
-<p>LINK TO STRAND C LESSON 2</p>
-<p>LINK TO STRAND D LESSON 2</p>
-<p>LINK TO STRAND D LESSON 5</p>
-<p>LINK TO STRAND E LESSON 3</p>
+<p><a href="/STEM/01-Matter%20&%20Trends%20&%20Bonding/03-lesson%20sequence/06-lesson%206">Ionic and Molecular Compounds Review and Nomenclature Lesson</a></p>
+<p><a href="/STEM/02-Chemical%20Reactions/03-lesson%20sequence/02-lesson%202/">Displacement, Synthesis, Decomposition, and Neutralization Reactions Lesson</a></p>
+<p><a href="/STEM/03-Quantities/03-lesson%20sequence/02-lesson%202/">Molar Conversions Lesson</a></p>
+<p><a href="/STEM/03-Quantities/03-lesson%20sequence/05-lesson%205/">Mole Ratios in Chemical Equations Lesson</a></p>
+<p><a href="/STEM/04-Solutions%20&%20Solubility/03-lesson%20sequence/03-lesson%203">Concentrations & Dilutions Lessons</a></p>
 
 <h2>Pedagogical Frameworks</h2>
 <h2>Assessment</h2>
@@ -149,8 +153,23 @@ expectationsIn="A1.2, C2.6, D1.1, E1.1, F1.1"></CurriculumExpectations>
 </ol>
 
 <h2>Exemplars</h2>
-<!-- embed exemplars into the page -->
-
+<div class="image-row">
+<Image
+strand="B"
+imageName="tech drawing.png"
+width="33%"
+caption="Figure S1 - Informal technical drawing of a solar still."></Image>
+<Image
+strand="B"
+imageName="mechanism.png"
+width="33%"
+caption="Figure S2 - Mechanism of water filtration."></Image>
+<Image
+strand="B"
+imageName="rationale.png"
+width="33%"
+caption="Figure S3 - Rationale behind filtration solution selection."></Image>
+</div>
 <h2>Handout</h2>
 <p>
     Students will be given the following handout for explanation of the assignment. The rubric is attached on the backside.
