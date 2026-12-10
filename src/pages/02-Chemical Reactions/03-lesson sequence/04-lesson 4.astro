@@ -4,6 +4,7 @@ import YTE from "../../../components/YoutubeEmbed.astro"
 import DF from "../../../components/DownloadFile.astro"
 import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
 import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import PDF from "../../../components/PDFViewer.astro"
 import Image from "../../../components/Image.astro"
 export const description = "A lesson on the implications of acids and bases on our world."
 
@@ -14,7 +15,7 @@ export const description = "A lesson on the implications of acids and bases on o
 	<MainLayoutSub>
 		<h1>Lesson 4: Acids and Bases Implications on our World </h1>
 		<CurriculumExpectations
-		expectationsIn="C1.1, C2.1, C2.9,C3.3"></CurriculumExpectations>
+		expectationsIn="C1.1, C2.1, C2.9, C3.3"></CurriculumExpectations>
 		<h2>Lesson Overview</h2>
 		<p>
 			This lesson will discuss the concepts of acids/bases and neutralization 
@@ -24,46 +25,30 @@ export const description = "A lesson on the implications of acids and bases on o
 			write out chemical reactions and evaluate the ecological and economic 
 			dimensions of the environmental issue. 
 		</p>
-
+		<div class="image-row">
+		<Image
+		strand="C"
+		imageName="ocean acidification.png"
+		width="50%"
+		caption="Figure C3.7 - Coral reef ocean acidification before and after."></Image>
+		<Image
+		strand="C"
+		imageName="acid rain.png"
+		width="50%"
+		caption="Figure C3.8 - Forest after acid rain."></Image>
+		</div>
 		<h2>Downloads</h2>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/C/Strand C Lesson 4 Plan.docx"
-			label="Download Lesson Plan"
-			filename="Strand D Lesson 4 Plan.docx"
-			description="Lesson plan on Acids and Bases Implications on our World "/>
-			</div>
-
-			<div class="right">
-				<DF
-			file="public/downloads/C/Strand C Lesson 4 Slidedeck.pptx"
-			label="Download Slidedeck"
-			filename="Strand D Lesson 4 Slidedeck.ppt"/>
-			</div>
-		</div>
-		<p>The associated activities and assessments can be downloaded below.</p>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/C/Strand C Lesson 4 Guided Reading.docx"
-			label="Download Guided Reading on Ocean Acidification "
-			filename="Strand D Lesson 4 Guided Reading Document.docx"/>
-			</div>
-			<div class="right">
-				<DF
-			file="public/downloads/C/Strand C Lesson 4 Mini Assignment.docx"
-			label="Download Mini Assignment on Ocean Acidification"
-			filename="Strand D Lesson 4 Mini Assignment.docx"/>
-			</div>
-		</div>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/C/Strand C Lesson 4 Ocean Acidification"
-			label="Download Ocean Acidification Rotating Stations"
-			filename="Strand D Lesson 4 Ocean Acidification.docx"/>
-			</div>
-		</div>
+		<PDF
+			file="downloads/C/Strand C Lesson 4 Plan.pdf"
+			label="Lesson Plan Viewer"
+			/>
+		<PDF
+			file="downloads/C/Strand C Lesson 4 Slidedeck.pdf"
+			label="Slidedeck Viewer"
+			/>
+		<PDF
+			file="downloads/C/Strand C Lesson 4 Activity 1.pdf"
+			label="Activity Viewer"
+			/>
 	</MainLayoutSub>
 </html>

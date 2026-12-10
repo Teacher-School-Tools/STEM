@@ -5,8 +5,8 @@ import DF from "../../../components/DownloadFile.astro"
 import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
 import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
 import Image from "../../../components/Image.astro"
+import PDF from "../../../components/PDFViewer.astro"
 export const description = "An introductory lesson to chemical reactions"
-
 ---
 
 <!doctype html>
@@ -14,60 +14,48 @@ export const description = "An introductory lesson to chemical reactions"
 	<MainLayoutSub>
 		<h1>Lesson 1: Introduction to Chemical Reactions</h1>
 		<CurriculumExpectations
-		expectationsIn="C2.10, C2.5"></CurriculumExpectations>
+		expectationsIn="C2.5, C2.10"></CurriculumExpectations>
 		<h2>Lesson Overview</h2>
 		<p>
-			This lesson will introduce five of the primary 
-			chemical reaction types, and equation balancing. 
-			The lesson will begin with a diagnostic reaction 
-			sorting activity to reactivate Grade 10 Science knowledge. 
-			This will be followed by a PEOE demonstration of a single 
-			displacement reaction. 
+			This lesson will introduce five of the primary chemical reaction types, and equation balancing. The lesson will begin with a diagnostic reaction sorting activity to reactivate Grade 10 Science knowledge. This will be followed by a PEOE demonstration of a single displacement reaction. The lesson will conclude with an introduction to a single displacement DVG for students to reinforce class knowledge.
 		</p>
-		<p>
-			The teacher will then hand out a PEOE worksheet 
-			where students predict if a reaction will occur 
-			and explain what physical/chemical changes we may 
-			observe. The teacher will add the zinc into the 
-			hydrochloric acid and cause a single displacement 
-			reaction The students will complete their observations 
-			and new explanation for what they saw occur. 
-		</p>
-		<p>
-			The lesson will conclude with an introduction to a 
-			single displacement DVG for students to reinforce 
-			class knowledge.  
-		</p>
+		<div class="image-row">
+		<Image
+		strand="C"
+		imageName="oxidation.jpg"
+		width="50%"
+		caption="Figure C3.1 - Rusting of iron synthesis."></Image>
+		<Image
+		strand="C"
+		imageName="crystalization.png"
+		width="50%"
+		caption="Figure C3.2 - Crystalization reaction."></Image>
+		</div>
 		<p>
 			Students will then practice single displacement reactions 
 			through the DVG Chemical 8 Ball.
 		</p>
-
+		<div class="image-row">
+		<Image
+		strand="C"
+		imageName="8 ball 1.png"
+		width="50%"
+		caption="Figure C3.4a - Chemical 8 Ball starting cutscene."></Image>
+		<Image
+		strand="C"
+		imageName="8 ball 2.png"
+		width="50%"
+		caption="Figure C3.4b - Chemical 8 Ball game screen."></Image>
+		</div>
 		<h2>Downloads</h2>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/C/Strand C Lesson 1 Plan.docx"
-			label="Download Lesson Plan"
-			filename="Strand D Lesson 1 Plan.docx"
-			description="Lesson plan on Introduction to Chemical Reactions"/>
-			</div>
-
-			<div class="right">
-				<DF
-			file="public/downloads/C/Strand C Lesson 1 Slidedeck.pptx"
-			label="Download Slidedeck"
-			filename="Strand D Lesson 1 Slidedeck.ppt"/>
-			</div>
-		</div>
-		<p>The associated activities and assessments can be downloaded below.</p>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/C/Strand C Lesson 1 PEOE Handout.pdf"
-			label="Download PEOE Single Displacement Handout"
-			filename="Strand D Lesson 1 PEOE Handout.docx"/>
-			</div>
-		</div>
+		<p>The lesson plan and associated slidedeck can be downloaded below.</p>
+		<PDF
+			file="downloads/C/Strand C Lesson 1 Plan.pdf"
+			label="Lesson Plan Viewer"
+			/>
+		<PDF
+			file="downloads/C/Strand C Lesson 1 Slidedeck.pdf"
+			label="Slidedeck Viewer"
+			/>
 	</MainLayoutSub>
 </html>

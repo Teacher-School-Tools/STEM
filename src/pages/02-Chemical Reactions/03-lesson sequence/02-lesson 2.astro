@@ -5,6 +5,7 @@ import DF from "../../../components/DownloadFile.astro"
 import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
 import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
 import Image from "../../../components/Image.astro"
+import PDF from "../../../components/PDFViewer.astro"
 export const description = "A lesson on the different types of chemical reactions."
 
 ---
@@ -17,59 +18,28 @@ export const description = "A lesson on the different types of chemical reaction
 		expectationsIn="C2.1, C2.2, C3.1, C2.6"></CurriculumExpectations>
 		<h2>Lesson Overview</h2>
 		<p>
-			This two-day lesson begins with an introduction to 
-			double displacement, synthesis, decomposition, and 
-			neutralization reactions. Students will work in groups 
-			to apply solubility rules and practice reaction balancing 
-			and identification. Day two will have students do a low-stakes 
-			formative quiz followed by teacher modeling of the lesson 3 laboratory. 
+			This two-day lesson begins with an introduction to double displacement, synthesis, decomposition, and neutralization reactions. Students will work in groups to apply solubility rules and practice reaction balancing and identification. Day two will have students do a low-stakes formative quiz followed by teacher modeling of the lesson 3 laboratory.
 		</p>
-
+		<div class="image-row">
+		<Image
+		strand="C"
+		imageName="electroplating.png"
+		width="50%"
+		caption="Figure C3.5 - Electroplating wastewater."></Image>
+		<Image
+		strand="C"
+		imageName="chlorination.png"
+		width="50%"
+		caption="Figure C3.6 - Chlorination treatment."></Image>
+		</div>
 		<h2>Downloads</h2>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/C/Strand C Lesson 2 Plan.docx"
-			label="Download Lesson Plan"
-			filename="Strand D Lesson 2 Plan.docx"
-			description="Lesson plan on Chemical Reactions"/>
-			</div>
-
-			<div class="right">
-				<DF
-			file="public/downloads/C/Strand C Lesson 2 Slidedeck.pptx"
-			label="Download Slidedeck"
-			filename="Strand D Lesson 2 Slidedeck.ppt"/>
-			</div>
-		</div>
-		<p>The associated activities and assessments can be downloaded below.</p>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/C/Strand C Lesson 2 Whiteboard Questions.docx"
-			label="Download Whiteboard Questions"
-			filename="Strand D Lesson 2 Plan.docx"/>
-			</div>
-			<div class="right">
-				<DF
-			file="public/downloads/C/Strand C Lesson 2 Laboratory Procedure.docx"
-			label="Download Slidedeck"
-			filename="Strand D Lesson 2 Laboratory Procedure.docx"/>
-			</div>
-		</div>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/C/Strand C Lesson 2 Chemical Reactions Worksheet"
-			label="Download Chemical Reactions Worksheet"
-			filename="Strand D Lesson 2 Chemical Reactions Worksheet.docx"/>
-			</div>
-			<div class="right">
-				<DF
-			file="public/downloads/C/Strand C Lesson 2 Formative Quiz.docx"
-			label="Download Formative Quiz"
-			filename="Strand D Lesson 2 Formative Quiz.docx"/>
-			</div>
-		</div>
+		<PDF
+			file="downloads/C/Strand C Lesson 2 Plan.pdf"
+			label="Lesson Plan Viewer"
+			/>
+		<PDF
+			file="downloads/C/Strand C Lesson 2 Slidedeck.pdf"
+			label="Slidedeck Viewer"
+			/>
 	</MainLayoutSub>
 </html>

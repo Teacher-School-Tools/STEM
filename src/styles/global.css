@@ -443,3 +443,15 @@ iframe {
   width: 100%; /* Makes the image fill its 25% grid column */
   height: auto;
 }
+
+.image-row {
+  display: flex;        /* Places images side-by-side */
+  gap: 15px;            /* Adds space between the images */
+  justify-content: center; /* Optional: centers the row on the page */
+}
+
+.image-row Image {
+  width: 30%;           /* Adjusts size so they fit nicely on one line */
+  height: auto;         /* Keeps image proportions from stretching */
+  object-fit: cover;    /* Ensures clean cropping if you set a fixed height */
+}

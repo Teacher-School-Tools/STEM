@@ -4,6 +4,7 @@ import YTE from "../../../components/YoutubeEmbed.astro"
 import DF from "../../../components/DownloadFile.astro"
 import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
 import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import PDF from "../../../components/PDFViewer.astro"
 import Image from "../../../components/Image.astro"
 export const description = "A lab on different types of chemical reactions."
 
@@ -17,56 +18,17 @@ export const description = "A lab on different types of chemical reactions."
 		expectationsIn="A1.5, A1.6, C2.9, C2.3"></CurriculumExpectations>
 		<h2>Lesson Overview</h2>
 		<p>
-			This two day lesson will have students work through a 
-			four-station chemical reaction laboratory. The stations 
-			will cover synthesis, decomposition, double displacement, 
-			and neutralization reactions. Students will collect 
-			observational data in their lab notebooks and write balanced 
-			chemical equations. On the second day, the teacher will 
-			model proper lab report writing and students will use their 
-			observational evidence from the previous day to complete the 
-			unit's first summative assessment.  
+			This two day lesson will have students work through a four-station chemical reaction laboratory. The stations will cover synthesis, decomposition, double displacement, and neutralization reactions. Students will collect observational data in their lab notebooks and write balanced chemical equations. On the second day, the teacher will model proper lab report writing and students will use their observational evidence from the previous day to complete the unit's first summative assessment.
 		</p>
 
 		<h2>Downloads</h2>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/C/Strand C Lesson 3 Plan.docx"
-			label="Download Lesson Plan"
-			filename="Strand D Lesson 3 Plan.docx"
-			description="Lesson plan on Chemical Reactions Laboratory"/>
-			</div>
-
-			<div class="right">
-				<DF
-			file="public/downloads/C/Strand C Lesson 3 Slidedeck.pptx"
-			label="Download Slidedeck"
-			filename="Strand D Lesson 3 Slidedeck.ppt"/>
-			</div>
-		</div>
-		<p>The associated activities and assessments can be downloaded below.</p>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/C/Strand C Lesson 3 Laboratory Procedure Document.docx"
-			label="Download Laboratory Procedure"
-			filename="Strand D Lesson 3 Laboratory Procedure Document.docx"/>
-			</div>
-			<div class="right">
-				<DF
-			file="public/downloads/C/Strand C Lesson 3 Instructions and Rubric.docx"
-			label="Download Instructions and Rubric"
-			filename="Strand D Lesson 3 Instructions and Rubric.docx"/>
-			</div>
-		</div>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/C/Strand C Lesson 3 Observations Notes"
-			label="Download Observations Notes"
-			filename="Strand D Lesson 3 Observations Notes.docx"/>
-			</div>
-		</div>
+		<PDF
+			file="downloads/C/Strand C Lesson 3 Plan.pdf"
+			label="Lesson Plan Viewer"
+			/>
+		<PDF
+			file="downloads/C/Strand C Lesson 3 Slidedeck.pdf"
+			label="Slidedeck Viewer"
+			/>
 	</MainLayoutSub>
 </html>
