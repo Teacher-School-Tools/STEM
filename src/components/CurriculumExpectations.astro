@@ -4,9 +4,14 @@ import course from "../components/curriculum_expectations.json";
 interface Props {
     strandIn?: string;
     expectationsIn?: string;
+    specificOnly?: boolean;
 }
 
-const { strandIn, expectationsIn } = Astro.props;
+const {
+    strandIn,
+    expectationsIn,
+    specificOnly = false
+} = Astro.props;
 
 interface Expectation {
     description: string;
@@ -65,18 +70,28 @@ const filteredStrands = strandsToDisplay.map(([strandCode, strand]) => {
 <main>
     {filteredStrands.map(strand => (
         <div class="strand">
-            <h3>Category {strand.code}: {strand.description}</h3>
+            {!specificOnly && (
+                <h3>Category {strand.code}: {strand.description}</h3>
+            )}
 
             {strand.expectations.map(expectation => (
                 <div class="expectation-group">
-                    <h4>
-                        {expectation.code} : {expectation.description}
-                    </h4>
+                    {!specificOnly && (
+                        <h4>
+                            {expectation.code} : {expectation.description}
+                        </h4>
+                    )}
 
                     <ul>
                         {expectation.specificExpectations.map(([specificCode, description]) => (
                             <li>
-                                <strong>{specificCode}</strong> : {description}
+                                {specificOnly ? (
+                                    <>{specificCode} : {description}</>
+                                ) : (
+                                    <>
+                                        <strong>{specificCode}</strong> : {description}
+                                    </>
+                                )}
                             </li>
                         ))}
                     </ul>
