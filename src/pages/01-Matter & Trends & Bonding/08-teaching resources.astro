@@ -1,14 +1,85 @@
 ---
 import MainLayout from '../../layouts/MainLayout.astro';
 export const description = "Additional resources for teaching this strand."
+import Image from "../../components/Image.astro";
+import YoutubeEmbed from '../../components/YoutubeEmbed.astro';
 ---
 
 <!doctype html>
 <html lang="en">
 	<MainLayout>
-			<h1>Teaching Resources</h1>
-			<p>
-				
-			</p>
+		<h1>Teaching Resources</h1>
+		<div class="container">
+			<div>
+		<h2><a href="https://lah.elearningontario.ca/CMS/public/exported_courses/SNC1P/exported/SNC1PU02/SNC1PU02/SNC1PU02A04/_content.html">Transmute Mercury to Gold</a></h2>
+		<p>An activity comparing the differences between gold and mercury, which are only one proton away from each other. These elements have some similar properties, such as lustre, malleability, and conductibility, but are also different, because of the structural differences.</p>
+        </div><div class="side-image">
+		<Image
+		strand="B"
+		imageName="mercury.png"
+		width="100%"
+		caption="Figure B5.1 - UI of the mercury to gold activity."></Image>
+		</div>
+		</div>
+
+<div class="container">
+    <div>
+        <h2><a href="https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_all.html">Building Atoms</a></h2>
+        <p>A PhET simulation on building atoms, starting from the subatomic particles. This demonstrates the only change required to advance from one element to another being changing the number of protons, as well as the location of each subatomic particle.</p>
+    </div>
+    <div class="side-image">
+        <Image
+        strand="B"
+        imageName="building atoms.png"
+        width="100%"
+        caption="Figure B5.2 - UI of the PhET simulations building atoms."></Image>
+    </div>
+</div>
+
+<div class="container">
+    <div>
+        <h2><a href="https://app.molview.com/">3D Molecule Visualizer</a></h2>
+        <p>An online tool to visualize molecules in 3D space. Students will not be building organic compounds yet, but simple hydrocarbons and molecules can be built and rotated to determine symmetry and dipoles.</p>
+    </div>
+    <div class="side-image">
+        <Image
+        strand="B"
+        imageName="molview.png"
+        width="100%"
+        caption="Figure B5.3 - UI of the molecular viewer."></Image>
+    </div>
+</div>
+
+<div class="container">
+    <div>
+        <h2><a href="https://chemicalnomenclature.netlify.app/">Chemical Nomenclature App</a></h2>
+        <p>A web app for practicing chemical nomenclature. There are reference tables on the site that students will be provided during a quiz or test. It also contains a diagnostic testing tool that allows students to quiz themselves.</p>
+    </div>
+    <div class="side-image">
+        <Image
+        strand="B"
+        imageName="nomenclature.png"
+        width="100%"
+        caption="Figure B5.4 - Nomeclature app quiz environment."></Image>
+    </div>
+</div>
+
+<div class="container">
+    <div>
+        <h2><a href="https://phet.colorado.edu/sims/html/isotopes-and-atomic-mass/latest/isotopes-and-atomic-mass_all.html">Isotope Builder</a></h2>
+        <p>A PhET simulation exploring the stability or instability of elements and their isotopes by changing the number of neutrons within an element.</p>
+    </div>
+    <div class="side-image">
+        <Image
+        strand="B"
+        imageName="isotope.png"
+        width="100%"
+        caption="Figure B5.5 - UI of isotope builder."></Image>
+    </div>
+</div>
+<h2>The Periodic Table Song</h2>
+<p>The Periodic Table Song is a classic to introducing students to all the elements we have discovered, showing a representation of them and uses of said elements.</p>
+<YoutubeEmbed
+id="VgVQKCcfwnU"></YoutubeEmbed>
 	</MainLayout>
 </html>
