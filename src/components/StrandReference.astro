@@ -168,35 +168,30 @@ const groupedReferences = categories.map(category => ({
 }));
 ---
 
-<MainLayout>
-  <h1>References</h1>
+<div class="strand-references">
 
-  <div class="strand-references">
+  {references.length > 0 ? (
+    groupedReferences.map(group => (
+      group.references.length > 0 && (
+        <section class="reference-category">
 
-    {references.length > 0 ? (
-      groupedReferences.map(group => (
-        group.references.length > 0 && (
-          <section class="reference-category">
+          <h3>{group.title}</h3>
 
-            <h2>{group.title}</h2>
+          {group.references.map(reference => (
+            <p
+              class="reference"
+              set:html={formatReference(reference)}
+            />
+          ))}
 
-            {group.references.map(reference => (
-              <p
-                class="reference"
-                set:html={formatReference(reference)}
-              />
-            ))}
+        </section>
+      )
+    ))
+  ) : (
+    <p>No references found for Strand {strand}.</p>
+  )}
 
-          </section>
-        )
-      ))
-    ) : (
-      <p>No references found for Strand {strand}.</p>
-    )}
-
-  </div>
-</MainLayout>
-
+</div>
 <style>
   .strand-references {
     line-height: 2;

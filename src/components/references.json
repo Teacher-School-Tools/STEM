@@ -3,132 +3,98 @@
     {
       "id": "ref001",
       "strand": "B",
+      "type": "webpage",
       "category": "content",
-      "type": "journalArticle",
       "authors": [
         {
-          "family": "Smith",
-          "given": "John A."
+          "family": "Kagan",
+          "given": "Spencer"
         }
       ],
       "date": {
-        "year": 2024,
-        "month": 5,
-        "day": 12
+        "year": 2001
       },
-      "title": "The impact of inquiry-based learning in science education",
-      "containerTitle": "Journal of Science Education",
-      "volume": "45",
-      "issue": "2",
-      "pages": "120-135",
+      "title": "Kagan Structures and Learning Together: What is the Difference?",
+      "containerTitle": "KaganPublishing",
+      "volume": null,
+      "issue": null,
+      "pages": null,
       "publisher": null,
       "edition": null,
-      "doi": "https://doi.org/10.1234/example.2024",
-      "url": null,
+      "doi": null,
+      "url": "https://www.kaganonline.com/free_articles/dr_spencer_kagan/275/Kagan-Structures-and-Learning-Together-What-is-the-Difference",
       "retrievalDate": null
     },
     {
       "id": "ref002",
       "strand": "B",
-      "category": "lesson",
       "type": "webpage",
+      "category": "content",
       "authors": [
         {
-          "family": "Smith",
-          "given": "John"
-        },
-        {
-          "family": "Smith",
-          "given": "Jane"
+          "family": "Shalom Education"
         }
       ],
       "date": {
-        "year": 2025,
-        "month": 3,
-        "day": null
+        "year": 2026
       },
-      "title": "Introduction to Chemical Bonding Lesson",
-      "containerTitle": "Science Teaching Resources",
-      "volume": null,
-      "issue": null,
-      "pages": null,
-      "publisher": "Example Education",
-      "edition": null,
-      "doi": null,
-      "url": "https://example.com/lesson",
-      "retrievalDate": null
-    },
-    {
-      "id": "ref003",
-      "strand": "B",
-      "category": "additional",
-      "type": "book",
-      "authors": [
-        {
-          "family": "Johnson",
-          "given": "Michael"
-        }
-      ],
-      "date": {
-        "year": 2022,
-        "month": null,
-        "day": null
-      },
-      "title": "Teaching Science Through Exploration",
-      "containerTitle": null,
-      "volume": null,
-      "issue": null,
-      "pages": null,
-      "publisher": "Academic Press",
-      "edition": "2nd",
-      "doi": null,
-      "url": null,
-      "retrievalDate": null
-    },
-    {
-      "id": "ref004",
-      "strand": "B",
-      "category": "images",
-      "type": "webpage",
-      "authors": [
-        {
-          "family": "Brown",
-          "given": "Sarah"
-        }
-      ],
-      "date": {
-        "year": 2023,
-        "month": null,
-        "day": null
-      },
-      "title": "Diagram of Molecular Structures",
-      "containerTitle": "Chemistry Visuals",
+      "title": "Isotopes and Ions",
+      "containerTitle": "Shalom Education",
       "volume": null,
       "issue": null,
       "pages": null,
       "publisher": null,
       "edition": null,
       "doi": null,
-      "url": "https://example.com/image",
+      "url": "https://www.shalom-education.com/courses/gcse-physics/lessons/atomic-structure/topic/isotopes-and-ions/",
       "retrievalDate": null
     },
     {
-      "id": "ref005",
+      "id": "ref003",
       "strand": "B",
-      "category": "lesson",
-      "type": "video",
+      "type": "webpage",
+      "category": "content",
       "authors": [
         {
-          "family": "Secondary Science HQ 2",
-          "given": null
+          "family": "Alviar-Agnew",
+          "given":"Marisa"
+        },
+        {
+          "family": "Agnew",
+          "given":"Henry"
+        },
+        {
+          "family": "TextMap Chemistry"
         }
       ],
       "date": {
-        "year": 2013,
-        "month": 2,
-        "day": 2
+        "year": 2026
       },
-      "title": "Ionic Compounds and Molecules",
+      "title": "4.4: Rutherford's Experiment- The Nuclear Model of the Atom",
+      "containerTitle": "LibreTexts Chemistry",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": null,
+      "url": "https://chem.libretexts.org/Courses/University_of_WisconsinStevens_Point/CHEM_101%3A_Basic_Chemistry_%28D%27Acchioli%29/04%3A_Atomic_Structure/4.04%3A_Rutherford%27s_Experiment-_The_Nuclear_Model_of_the_Atom",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref004",
+      "strand": "B",
+      "type": "video",
+      "category": "content",
+      "authors": [
+        {
+          "family": "Crash Course"
+        }
+      ],
+      "date": {
+        "year": 2018
+      },
+      "title": "Silicon, Semiconductors, & Solar Cells: Crash Course Engineering #22",
       "containerTitle": "YouTube",
       "volume": null,
       "issue": null,
@@ -136,8 +102,1044 @@
       "publisher": null,
       "edition": null,
       "doi": null,
+      "url": "https://www.youtube.com/watch?v=ivWXuOd5SrI",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref005",
+      "strand": "B",
+      "type": "webpage",
+      "category": "content",
+      "authors": [
+        {
+          "family": "Washington Department of Health"
+        }
+      ],
+      "date": {
+        "year": 2002
+      },
+      "title": "Technetium",
+      "containerTitle": "Department of Health",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": null,
+      "url": "https://doh.wa.gov/sites/default/files/2026-10/320-083_tc99_fs.pdf",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "journalArticle",
+      "category": "content",
+      "authors": [
+        {
+          "family": "Bartholomä",
+          "given":"Mark D."
+        },
+        {
+          "family": "Louie",
+          "given":"Anika S."
+        },
+        {
+          "family": "Valliant",
+          "given":"John F."
+        },
+        {
+          "family": "Zubieta",
+          "given":"Jon"
+        }
+      ],
+      "date": {
+        "year": 2010
+      },
+      "title": "Technetium and Gallium Derived Radiopharmaceuticals: Comparing and Contrasting the Chemistry of Two Important Radiometals for the Molecular Imaging Era",
+      "containerTitle": "Chemical Reviews",
+      "volume": 110,
+      "issue": 5,
+      "pages": "2903-2920",
+      "publisher": null,
+      "edition": null,
+      "doi": "https://doi.org/10.1021/cr1000755",
+      "url": "https://pubs.acs.org/chreay/article-abstract/110/5/2903/246903/Technetium-and-Gallium-Derived?redirectedFrom=fulltext",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "video",
+      "category": "content",
+      "authors": [
+        {
+          "family": "BBC News"
+        }
+      ],
+      "date": {
+        "year": 2015,
+        "month":3,
+        "day":11
+      },
+      "title": "Tecnhetium (Tc)",
+      "containerTitle": "Elements",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://www.bbc.co.uk/programmes/p02rqfjn",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "webpage",
+      "category": "content",
+      "authors": [
+        {
+          "family": "Momentive Technologies"
+        }
+      ],
+      "date": {
+        "year": 2026
+      },
+      "title": "Momentive Technologies",
+      "containerTitle": "The Silicon Semiconductor Value Chain",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://www.momentivetech.com/applications/silicon-semiconductor",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "webpage",
+      "category": "content",
+      "authors": [
+        {
+          "family": "The Engineering Toolbox"
+        }
+
+      ],
+      "date": {
+        "year": 2005
+      },
+      "title": "Fuels - Boiling Points",
+      "containerTitle": "The Eningeering ToolBox",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://www.engineeringtoolbox.com/fuels-boiling-point-d_936.html#gsc.tab=0",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "webpage",
+      "category": "content",
+      "authors": [
+        {
+          "family": "World Nuclear Association"
+        }
+      ],
+      "date": {
+        "year": 2026,
+        "month":12,
+        "day":3
+      },
+      "title": "Nuclear Power in Canada",
+      "containerTitle": "Country Profiles",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://world-nuclear.org/information-library/country-profiles/countries-a-f/canada-nuclear-power",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "webpage",
+      "category": "content",
+      "authors": [
+        {
+          "family": "Government of Canada",
+          "given":""
+        }
+      ],
+      "date": {
+        "year": 2026,
+        "month":12,
+        "day":4
+      },
+      "title": "Nuclear power plants",
+      "containerTitle": "Canadian Nuclear Safety Comission",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://www.cnsc-ccsn.gc.ca/eng/reactors/power-plants/",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "image",
+      "category": "images",
+      "authors": [
+        {
+          "family": "Helmenstine",
+          "given":"Anne"
+        }
+      ],
+      "date": {
+        "year": 2023,
+        "month":6,
+        "day":13
+      },
+      "title": "Ionic vs Covalent Bonds",
+      "containerTitle": "Science Notes Learn Science Do Science",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://sciencenotes.org/ionic-vs-covalent-bonds/",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "image",
+      "category": "images",
+      "authors": [
+        {
+          "family": "Chad's Prep"
+        }
+      ],
+      "date": {
+        "year": 2026
+      },
+      "title": "7.3 Electron Affinity & Electronegativity",
+      "containerTitle": "Chad's Prep",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://www.chadsprep.com/chads-general-chemistry-videos/electron-affinity-and-electronegativity/",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "image",
+      "category": "images",
+      "authors": [
+        {
+          "family": "Seco",
+          "given":"Gertrude"
+        }
+      ],
+      "date": {
+        "year": 2022
+      },
+      "title": "Covalent Bonds: Bond Polarity",
+      "containerTitle": "Eightfold",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://eightfoldlearning.com/topic/covalent-bonds-bond-polarity/",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "image",
+      "category": "images",
+      "authors": [
+        {
+          "family": "ChemTalk"
+        }
+      ],
+      "date": {
+        "year": 2026
+      },
+      "title": "Effects of Intermolecular Forces",
+      "containerTitle": "ChemTalk",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://chemistrytalk.org/effects-of-intermolecular-forces/",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "image",
+      "category": "images",
+      "authors": [
+        {
+          "family": "Chemistry Learner"
+        }
+      ],
+      "date": {
+        "year": 2024
+      },
+      "title": "Lewis Structure",
+      "containerTitle": "Physical Chemistry",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://www.chemistrylearner.com/lewis-structure.html",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "image",
+      "category": "images",
+      "authors": [
+        {
+          "family": "TutorChase"
+        }
+      ],
+      "date": {
+        "year": 2025
+      },
+      "title": "2.4.1 Understanding Bonding Continuum",
+      "containerTitle": "IBDP Chemistry 2025 HL",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://www.tutorchase.com/notes/ib/chemistry-2025-hl/2-4-1-understanding-bonding-continuum",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "image",
+      "category": "images",
+      "authors": [
+        {
+          "family": "guernseyDonkey"
+        }
+      ],
+      "date": {
+        "year": 2019,
+        "month":7,
+        "day":23
+      },
+      "title": "A History of the Atom : Theories and Models",
+      "containerTitle": "Science",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://guernseydonkey.com/a-history-of-the-atom-theories-and-models/",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref003",
+      "strand": "B",
+      "type": "image",
+      "category": "images",
+      "authors": [
+        {
+          "family": "Alviar-Agnew",
+          "given":"Marisa"
+        },
+        {
+          "family": "Agnew",
+          "given":"Henry"
+        },
+        {
+          "family": "TextMap Chemistry"
+        }
+      ],
+      "date": {
+        "year": 2026
+      },
+      "title": "4.4: Rutherford's Experiment- The Nuclear Model of the Atom",
+      "containerTitle": "LibreTexts Chemistry",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": null,
+      "url": "https://chem.libretexts.org/Courses/University_of_WisconsinStevens_Point/CHEM_101%3A_Basic_Chemistry_%28D%27Acchioli%29/04%3A_Atomic_Structure/4.04%3A_Rutherford%27s_Experiment-_The_Nuclear_Model_of_the_Atom",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref002",
+      "strand": "B",
+      "type": "image",
+      "category": "images",
+      "authors": [
+        {
+          "family": "Shalom Education"
+        }
+      ],
+      "date": {
+        "year": 2026
+      },
+      "title": "Isotopes and Ions",
+      "containerTitle": "Shalom Education",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": null,
+      "url": "https://www.shalom-education.com/courses/gcse-physics/lessons/atomic-structure/topic/isotopes-and-ions/",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "image",
+      "category": "images",
+      "authors": [
+        {
+          "family": "Momentive Technologies"
+        }
+      ],
+      "date": {
+        "year": 2026
+      },
+      "title": "Momentive Technologies",
+      "containerTitle": "The Silicon Semiconductor Value Chain",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://www.momentivetech.com/applications/silicon-semiconductor",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "image",
+      "category": "images",
+      "authors": [
+        {
+          "family": "Bell",
+          "given":"Robert T."
+        }
+      ],
+      "date": {
+        "year": 2022
+      },
+      "title": "",
+      "containerTitle": "",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://en.wikipedia.org/wiki/Darlington_Nuclear_Generating_Station",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "video",
+      "category": "lesson",
+      "authors": [
+        {
+          "family": "GetChemistryHelp"
+        }
+      ],
+      "date": {
+        "year": 2013,
+        "month":2,
+        "day":2
+      },
+      "title": "Chemistry Lesson: Identifying Ionic vs. Molecular Compounds",
+      "containerTitle": "YouTube",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
       "url": "https://www.youtube.com/watch?v=1zCuTL81FVU",
-      "retrievalDate": "2026-12-01"
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "webpage",
+      "category": "lesson",
+      "authors": [
+        {
+          "family": "Helmenstine",
+          "given":"Anne"
+        }
+      ],
+      "date": {
+        "year": 2023,
+        "month":6,
+        "day":13
+      },
+      "title": "Ionic vs Covalent Bonds",
+      "containerTitle": "Science Notes Learn Science Do Science",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://sciencenotes.org/ionic-vs-covalent-bonds/",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "webpage",
+      "category": "lesson",
+      "authors": [
+        {
+          "family": "Hambley",
+          "given":"Greg"
+        }
+      ],
+      "date": {
+        "year": 2026
+      },
+      "title": "Chemical Nomenclature Practice",
+      "containerTitle": "Netlify",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://chemicalnomenclature.netlify.app/",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "video",
+      "category": "lesson",
+      "authors": [
+        {
+          "family": "Professor Dave Explains"
+        }
+      ],
+      "date": {
+        "year": 2015,
+        "month":9,
+        "day":8
+      },
+      "title": "The Chemical Bond: Covalent vs. Ionic and Polar vs. Nonpolar",
+      "containerTitle": "YouTube",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://www.youtube.com/watch?v=PoQjsnQmxok",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "webpage",
+      "category": "lesson",
+      "authors": [
+        {
+          "family": "Chemistry Learner"
+        }
+      ],
+      "date": {
+        "year": 2024
+      },
+      "title": "Lewis Structure",
+      "containerTitle": "Physical Chemistry",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://www.chemistrylearner.com/lewis-structure.html",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "webpage",
+      "category": "lesson",
+      "authors": [
+        {
+          "family": "Hascall",
+          "given": "Tony"
+        }
+      ],
+      "date": {
+        "year": 2026
+      },
+      "title": "10.2: The Shapes of Molecules - VSEPR",
+      "containerTitle": "College of the Environment, Forestry, and Natural Sciences",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://jan.ucc.nau.edu/ah476/videonotes/VSEPRnotes.pdf",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "webpage",
+      "category": "lesson",
+      "authors": [
+        {
+          "family": "Breslyn",
+          "given":"Wayne"
+        }
+      ],
+      "date": {
+        "year": 2017,
+        "month":11,
+        "day":26
+      },
+      "title": "The Octet Rule: Help, Definition, and Exceptions",
+      "containerTitle": "YouTube",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://www.youtube.com/watch?v=6Ecr7m-0E0E",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "webpage",
+      "category": "lesson",
+      "authors": [
+        {
+          "family": "Chad's Prep"
+        }
+      ],
+      "date": {
+        "year": 2026
+      },
+      "title": "7.3 Electron Affinity & Electronegativity",
+      "containerTitle": "Chad's Prep",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://www.chadsprep.com/chads-general-chemistry-videos/electron-affinity-and-electronegativity/",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "webpage",
+      "category": "lesson",
+      "authors": [
+        {
+          "family": "Concord"
+        }
+      ],
+      "date": {
+        "year": 2026
+      },
+      "title": "Activity: States of Matter",
+      "containerTitle": "Molecular Workbench",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://activity-player.concord.org/?activity=https%3A%2F%2Fauthoring.concord.org%2Fapi%2Fv1%2Factivities%2F11.json&runKey=5d9896d1-d7b2-4b13-a8fc-384e093c0d00",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "webpage",
+      "category": "lesson",
+      "authors": [
+        {
+          "family": "TutorChase"
+        }
+      ],
+      "date": {
+        "year": 2025
+      },
+      "title": "2.4.1 Understanding Bonding Continuum",
+      "containerTitle": "IBDP Chemistry 2025 HL",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://www.tutorchase.com/notes/ib/chemistry-2025-hl/2-4-1-understanding-bonding-continuum",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref004",
+      "strand": "B",
+      "type": "video",
+      "category": "lesson",
+      "authors": [
+        {
+          "family": "Cognito"
+        }
+      ],
+      "date": {
+        "year": 2019,
+        "month": 2,
+        "day":27
+      },
+      "title": "GCSE Chemistry - States of Matter & Changing State",
+      "containerTitle": "YouTube",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": null,
+      "url": "https://www.youtube.com/watch?v=hkBrw2fG75U",
+      "retrievalDate": null
+      },
+      {
+      "id": "ref004",
+      "strand": "B",
+      "type": "video",
+      "category": "lesson",
+      "authors": [
+        {
+          "family": "Professor Dave Explains"
+        }
+      ],
+      "date": {
+        "year": 2015,
+        "month": 6,
+        "day": 22
+      },
+      "title": "History of Atomic Theory",
+      "containerTitle": "YouTube",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": null,
+      "url": "https://www.youtube.com/watch?v=9B3DDY27ZtE",
+      "retrievalDate": null
+      },
+      {
+      "id": "ref004",
+      "strand": "B",
+      "type": "video",
+      "category": "lesson",
+      "authors": [
+        {
+          "family": "Cognito"
+        }
+      ],
+      "date": {
+        "year": 2020,
+        "month": 4,
+        "day": 30
+      },
+      "title": "GCSE Chemistry - Flame Emission Spectroscopy (Flame Photometry) (2026/27 exams)",
+      "containerTitle": "YouTube",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": null,
+      "url": "https://www.youtube.com/watch?v=1BCc_RrrSSw",
+      "retrievalDate": null
+      },
+      {
+      "id": "ref006",
+      "strand": "B",
+      "type": "webpage",
+      "category": "lesson",
+      "authors": [
+        {
+          "family": "Zukowski"
+        }
+      ],
+      "date": {
+        "year": 2022
+      },
+      "title": "Science 10: Flame Test Lab Activity",
+      "containerTitle": "Miss Zukowski's Class",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://misszukowski.weebly.com/uploads/9/7/4/6/97462532/flame_test_lab__wire_loops_.pdf",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref004",
+      "strand": "B",
+      "type": "video",
+      "category": "lesson",
+      "authors": [
+        {
+          "family": "TED-Ed"
+        }
+      ],
+      "date": {
+        "year": 2012,
+        "month": 11,
+        "day":21
+      },
+      "title": "The genius of Mendeleev's periodic table - Lou Serico",
+      "containerTitle": "YouTube",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": null,
+      "url": "https://www.youtube.com/watch?v=fPnwBITSmgU",
+      "retrievalDate": null
+      },
+      {
+      "id": "ref006",
+      "strand": "B",
+      "type": "webpage",
+      "category": "lesson",
+      "authors": [
+        {
+          "family": "Onstudy"
+        }
+      ],
+      "date": {
+        "year": 2020
+      },
+      "title": "Onstudy",
+      "containerTitle": "SCH3U",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://onstudy.ca/wp-content/uploads/2020/06/SCH3U-Unit-1-Parctice-Test-For-Onstudy-2020.pdf",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "webpage",
+      "category": "additional",
+      "authors": [
+        {
+          "family": "Onstudy"
+        }
+      ],
+      "date": {
+        "year": 2020
+      },
+      "title": "Unit 1 Practice Test Matter, Chemical Trends, and Chemical Bonding",
+      "containerTitle": "Onstudy",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://onstudy.ca/wp-content/uploads/2020/06/SCH3U-Unit-1-Parctice-Test-For-Onstudy-2020.pdf",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "webpage",
+      "category": "additional",
+      "authors": [
+        {
+          "family": "Hambley",
+          "given":"Greg"
+        }
+      ],
+      "date": {
+        "year": 2026
+      },
+      "title": "Chemical Nomenclature Practice",
+      "containerTitle": "Netlify",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://chemicalnomenclature.netlify.app/",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref004",
+      "strand": "B",
+      "type": "video",
+      "category": "additional",
+      "authors": [
+        {
+          "family": "AsapSCIENCE"
+        }
+      ],
+      "date": {
+        "year": 2015,
+        "month": 10,
+        "day": 31
+      },
+      "title": "The Periodic Table Song | SCIENCE SONGS",
+      "containerTitle": "YouTube",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": null,
+      "url": "https://www.youtube.com/watch?v=VgVQKCcfwnU",
+      "retrievalDate": null
+      },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "webpage",
+      "category": "additional",
+      "authors": [
+        {
+          "family": "MolView"
+        }
+      ],
+      "date": {
+        "year": 2026
+      },
+      "title": "MolView",
+      "containerTitle": "MolView",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://app.molview.com/",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "webpage",
+      "category": "additional",
+      "authors": [
+        {
+          "family": "Lancaster",
+          "given":"Kelly"
+        },
+        {
+          "family": "Morgan",
+          "given": "Elise"
+        },
+        {
+          "family": "Pérez",
+          "given": "Valentina"
+        },
+        {
+          "family": "Roberts",
+          "given": "Ben"
+        },
+        {
+          "family": "Woessner",
+          "given": "Kathryn"
+        }
+      ],
+      "date": {
+        "year": 2026
+      },
+      "title": "Build an Atom",
+      "containerTitle": "PhET",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://phet.colorado.edu/sims/html/build-an-atom/latest/build-an-atom_all.html",
+      "retrievalDate": null
+    },
+    {
+      "id": "ref006",
+      "strand": "B",
+      "type": "webpage",
+      "category": "additional",
+      "authors": [
+        {
+          "family": "eLearningOntario"
+        }
+      ],
+      "date": {
+        "year": 2020
+      },
+      "title": "Turning Mercury into Gold",
+      "containerTitle": "Chemistry",
+      "volume": null,
+      "issue": null,
+      "pages": null,
+      "publisher": null,
+      "edition": null,
+      "doi": "",
+      "url": "https://lah.elearningontario.ca/CMS/public/exported_courses/SNC1P/exported/SNC1PU02/SNC1PU02/SNC1PU02A04/_content.html",
+      "retrievalDate": null
     }
   ]
 }
