@@ -21,3 +21,17 @@ atomic number|the total number of protons found in the nucleus of an atom
 activity series|a list of elements ranked in order of decreasing chemical reactivity
 covalent bonds|chemical bond formed when nonmetal atoms share valence electron pairs to achieve a stable, full outer electron shell
 octet rule|a chemical rule of thumb stating that main-group atoms tend to bond so each has eight valence electrons
+Rutherford|a New Zealand physicist and chemist who was a pioneering researcher in both atomic and nuclear physics
+flame test experiment|identifies metal ions by heating a salt sample in a burner flame and observing the distinct light color emitted as excited electrons drop back to lower energy states
+gold foil experiment|an experiment where scientists found that atoms have a tiny, dense, positively charged core surrounded by mostly empty space
+subatomic particles|any particle smaller than an atom
+electrons|negatively charged subatomic particles found in all atoms
+protons|subatomic particles with a positive electric charge
+neutrons|subatomic particles with no electric charge that sit alongside protons in the nucleus of an atom
+isotope|a version of a chemical element that has the same number of protons as other atoms of that element, but a different number of neutrons
+IUPAC|the global scientific authority that sets international standards for chemical names, symbols, terminology, atomic weights, and measurement methods
+phase diagram|a chart that maps out the equilibrium states (or phases) of a substance or mixture under varying conditions like temperature, pressure, or composition
+intermolecular forces|an attraction or repulsion between neighboring molecules, atoms, or ions
+dipoles|a pair of equal and opposite charges or poles separated by a distance
+London-Dispersion forces|weak intermolecular attractions that happen between all atoms and molecules
+hydrogen bonding|a strong attraction between a hydrogen atom covalently bonded to a highly electronegative atom—typically nitrogen (N), oxygen (O), or fluorine (F)—and another electronegative atom with a lone pair of electrons

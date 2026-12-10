@@ -1,0 +1,39 @@
+mole | SI unit for amount of substance equal to 6.022 x 10^23 representative particles (entities)
+
+Avogadro's Constant (NA) | the number 6.022 x 10^23 entities contained in one mole of a substance
+
+entity | a single particle, such as an atom, molecule, ion, electron, or formula unit
+
+molar mass | the mass of one mole of a substance, usually expressed in grams per mole (g/mol) 
+
+atomic mass | the average mass of an atom of an element, expressed in atomic mass units (u)
+
+amount of substance | the quantity of a substance measured in moles
+
+mass | the amount of matter in a sample, usually measured in grams (g)
+
+law of definite proportions | law stating that a pure compound always contains the same elements in the same fixed ratio by mass
+
+percent composition | the percentage by mass of each element in a compound
+
+empirical formula | the chemical formula showing the simplest whole-number ratio of atoms in a compound
+
+molecular formula | the chemical formula showing the actual number of each type of atom in a molecule
+
+hydrate | a compound that contains a fixed number of water molecules chemically bound within its crystal structure
+
+anhydrous | describing a substance that contains no water molecules in its crystal structure
+
+stoichiometry | the calculation of quantitative relationships among reactants and products in a chemical reaction
+
+stoichiometric amount | the exact amount of a substance required to react completely with another substance according to a balanced chemical equation
+
+limiting reagent | the reactant that is consumed first in a chemical reaction and determines the maximum amount of product that can be formed
+
+excess reagent | the reactant present in a greater amount than required and remaining after the limiting reagent is completely consumed
+
+theoretical yield | the maximum amount of product predicted to form from a given amount of reactants based on a balanced chemical equation
+
+actual yield | the amount of product actually obtained from a chemical reaction through experiment or production
+
+percentage yield | the percentage of the theoretical yield that is actually obtained, calculated as (actual yield Ö theoretical yield) x 100%

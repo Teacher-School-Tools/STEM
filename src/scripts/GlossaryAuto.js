@@ -1,6 +1,19 @@
-import glossaryText from "../components/glossary.txt?raw";
+import glossaryB from "../components/glossary-B.txt?raw";
+// import glossaryC from "../components/glossary-C.txt?raw";
+import glossaryD from "../components/glossary-D.txt?raw";
+// import glossaryE from "../components/glossary-E.txt?raw";
+// import glossaryF from "../components/glossary-F.txt?raw";
 
-// Parse glossary file
+// Combine all five glossary files
+const glossaryText = [
+    glossaryB,
+    // glossaryC,
+    glossaryD,
+    // glossaryE,
+    // glossaryF
+].join("\n");
+
+// Parse glossary entries
 const glossary = glossaryText
     .split("\n")
     .map(line => {

@@ -2,131 +2,98 @@
 import BaseHead from '../../components/BaseHead.astro';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../../consts';
 import MainLayout from '../../layouts/MainLayout.astro';
-import glossaryText from '../../components/glossary.txt?raw';
 
-export const description = "Collection of all technical terms used alongside their definitions."
+import glossaryB from '../../components/glossary-B.txt?raw';
+// import glossaryC from '../../components/glossary-C.txt?raw';
+import glossaryD from '../../components/glossary-D.txt?raw';
+// import glossaryE from '../../components/glossary-E.txt?raw';
+// import glossaryF from '../../components/glossary-F.txt?raw';
+
+export const description = "Collection of all technical terms used alongside their definitions.";
+
+// Store glossary files by strand
+const glossaries = [
+    { strand: "B", title: "Strand B", text: glossaryB },
+    // { strand: "C", title: "Strand C", text: glossaryC },
+    { strand: "D", title: "Strand D", text: glossaryD },
+    // { strand: "E", title: "Strand E", text: glossaryE },
+    // { strand: "F", title: "Strand F", text: glossaryF }
+];
 
 // Parse glossary entries
-const glossaryEntries = glossaryText
-    .split(/\r?\n/)
-    .filter(line => line.trim() !== "")
-    .map(line => {
-        const separatorIndex = line.indexOf("|");
+function parseGlossary(text) {
+    return text
+        .split(/\r?\n/)
+        .filter(line => line.trim() !== "")
+        .map(line => {
+            const separatorIndex = line.indexOf("|");
 
-        if (separatorIndex === -1) return null;
+            if (separatorIndex === -1) return null;
 
-        return {
-            term: line.substring(0, separatorIndex).trim(),
-            definition: line.substring(separatorIndex + 1).trim()
-        };
-    })
-    .filter(entry => entry !== null)
-    .sort((a, b) => a.term.localeCompare(b.term, undefined, {
-        sensitivity: "base"
-    }));
+            return {
+                term: line.substring(0, separatorIndex).trim(),
+                definition: line.substring(separatorIndex + 1).trim()
+            };
+        })
+        .filter(entry => entry !== null)
+        .sort((a, b) => a.term.localeCompare(b.term, undefined, {
+            sensitivity: "base"
+        }));
+}
 
+// Parse each strand's glossary
+const strandGlossaries = glossaries.map(glossary => ({
+    ...glossary,
+    entries: parseGlossary(glossary.text)
+}));
 ---
 
 <!doctype html>
 <html lang="en">
 <MainLayout>
-	<head>
-		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
-	</head>
+    <head>
+        <BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
+    </head>
+
     <div class="glossary-container">
 
         <h1>Glossary</h1>
 
-        <table id="glossary-table">
-            <thead>
-                <tr>
-                    <th>Term</th>
-                    <th>Definition</th>
-                </tr>
-            </thead>
+        {strandGlossaries.map(glossary => (
+            <section class="glossary-section" id={`strand-${glossary.strand}`}>
 
-            <tbody>
-    {glossaryEntries.map(entry => (
-        <tr id={entry.term.toLowerCase().replace(/\s+/g, "-")}>
-            <td>{entry.term}</td>
-            <td>{entry.definition}</td>
-        </tr>
-    ))}
-            </tbody>
-        </table>
+                <h2>{glossary.title}</h2>
+
+                <table class="glossary-table">
+                    <thead>
+                        <tr>
+                            <th>Term</th>
+                            <th>Definition</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        {glossary.entries.length > 0 ? (
+                            glossary.entries.map(entry => (
+                                <tr id={entry.term.toLowerCase().replace(/\s+/g, "-")}>
+                                    <td>{entry.term}</td>
+                                    <td>{entry.definition}</td>
+                                </tr>
+                            ))
+                        ) : (
+                            <tr>
+                                <td colspan="2">No glossary entries found.</td>
+                            </tr>
+                        )}
+                    </tbody>
+                </table>
+
+            </section>
+        ))}
 
     </div>
 </MainLayout>
 </html>
-
-<script>
-    const fileInput = document.getElementById("text-file") as HTMLInputElement;
-    const tableBody = document.querySelector("#glossary-table tbody");
-
-    fileInput?.addEventListener("change", function () {
-
-        const file = fileInput.files?.[0];
-
-        if (!file || !tableBody) return;
-
-        const reader = new FileReader();
-
-        reader.onload = function (event) {
-
-            const text = event.target?.result;
-
-            if (typeof text !== "string") return;
-
-            // Split file into individual lines
-            const lines = text.split(/\r?\n/);
-
-            // Clear existing table contents
-            tableBody.innerHTML = "";
-
-            lines.forEach(line => {
-
-                if (!line.trim()) return;
-
-                // Split each line into term and definition
-                const separatorIndex = line.indexOf("|");
-
-                if (separatorIndex === -1) return;
-
-                const term = line.substring(0, separatorIndex).trim();
-                const definition = line.substring(separatorIndex + 1).trim();
-
-                const row = document.createElement("tr");
-
-                const termCell = document.createElement("td");
-                const definitionCell = document.createElement("td");
-
-                // Use textContent to safely insert text
-                termCell.textContent = term;
-                definitionCell.textContent = definition;
-
-                row.appendChild(termCell);
-                row.appendChild(definitionCell);
-
-                tableBody.appendChild(row);
-            });
-
-            // Display message if no entries were found
-            if (tableBody.children.length === 0) {
-                const row = document.createElement("tr");
-                const cell = document.createElement("td");
-
-                cell.colSpan = 2;
-                cell.textContent = "No glossary entries found.";
-
-                row.appendChild(cell);
-                tableBody.appendChild(row);
-            }
-        };
-
-        reader.readAsText(file);
-
-    });
-</script>
 
 <style>
     .glossary-container {
@@ -134,36 +101,42 @@ const glossaryEntries = glossaryText
         margin: 0 auto;
     }
 
-    .file-upload {
-        margin: 20px 0;
-        display: flex;
-        align-items: center;
-        gap: 12px;
+    .glossary-section {
+        margin-bottom: 40px;
+        scroll-margin-top: 80px;
     }
 
-    #glossary-table {
+    .glossary-section h2 {
+        margin-top: 30px;
+        margin-bottom: 12px;
+        padding-bottom: 6px;
+        border-bottom: 2px solid #ddd;
+    }
+
+    .glossary-table {
         width: 100%;
         border-collapse: collapse;
-        margin-top: 20px;
+        margin-top: 15px;
     }
 
-    #glossary-table th,
-    #glossary-table td {
+    .glossary-table th,
+    .glossary-table td {
         border: 1px solid #ddd;
         padding: 10px;
         text-align: left;
+        vertical-align: top;
     }
 
-    #glossary-table th {
+    .glossary-table th {
         background-color: aliceblue;
     }
 
-    #glossary-table td:first-child {
+    .glossary-table td:first-child {
         width: 25%;
         font-weight: bold;
     }
 
-    #glossary-table tbody tr:nth-child(even) {
+    .glossary-table tbody tr:nth-child(even) {
         background-color: #f8f8f8;
     }
 </style>
