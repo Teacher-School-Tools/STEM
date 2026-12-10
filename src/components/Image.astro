@@ -24,12 +24,18 @@ const imagePath = `${base}/downloads/${strand}/${imageName}`;
     <img
         src={imagePath}
         alt={alt}
+        class="zoomable-image"
+        loading="lazy"
     />
 
     {caption && (
         <figcaption>{caption}</figcaption>
     )}
 </figure>
+
+<div class="image-lightbox" aria-hidden="true">
+    <img src="" alt="" />
+</div>
 
 <style>
     .image-container {
@@ -43,6 +49,7 @@ const imagePath = `${base}/downloads/${strand}/${imageName}`;
         max-width: 100%;
         height: auto;
         margin: 0 auto;
+        cursor: zoom-in;
     }
 
     .image-container figcaption {
@@ -51,4 +58,94 @@ const imagePath = `${base}/downloads/${strand}/${imageName}`;
         font-style: italic;
         text-align: center;
     }
+
+    /* Lightbox overlay */
+    .image-lightbox {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 2rem;
+        background: rgba(0, 0, 0, 0.85);
+        opacity: 0;
+        visibility: hidden;
+        cursor: zoom-out;
+        transition: opacity 0.2s ease, visibility 0.2s ease;
+    }
+
+    .image-lightbox.active {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .image-lightbox img {
+        display: block;
+        max-width: 95vw;
+        max-height: 90vh;
+        width: auto;
+        height: auto;
+        object-fit: contain;
+        cursor: default;
+        transform: scale(0.95);
+        transition: transform 0.2s ease;
+    }
+
+    .image-lightbox.active img {
+        transform: scale(1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .image-lightbox,
+        .image-lightbox img {
+            transition: none;
+        }
+    }
 </style>
+
+<script>
+    const images = document.querySelectorAll<HTMLImageElement>(
+        ".zoomable-image"
+    );
+
+    images.forEach(image => {
+        const lightbox = image.closest("figure")?.nextElementSibling as HTMLElement;
+        const lightboxImage = lightbox?.querySelector("img");
+
+        if (!lightbox || !lightboxImage) return;
+
+        image.addEventListener("click", () => {
+            lightboxImage.src = image.src;
+            lightboxImage.alt = image.alt;
+
+            lightbox.classList.add("active");
+            lightbox.setAttribute("aria-hidden", "false");
+
+            document.body.style.overflow = "hidden";
+        });
+
+        lightbox.addEventListener("click", event => {
+            if (event.target === lightbox) {
+                closeLightbox();
+            }
+        });
+
+        function closeLightbox() {
+            lightbox.classList.remove("active");
+            lightbox.setAttribute("aria-hidden", "true");
+
+            document.body.style.overflow = "";
+
+            setTimeout(() => {
+                lightboxImage.src = "";
+            }, 200);
+        }
+
+        document.addEventListener("keydown", event => {
+            if (event.key === "Escape" && lightbox.classList.contains("active")) {
+                closeLightbox();
+            }
+        });
+    });
+</script>
