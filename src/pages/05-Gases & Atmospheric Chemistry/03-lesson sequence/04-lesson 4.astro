@@ -4,8 +4,9 @@ import YTE from "../../../components/YoutubeEmbed.astro"
 import DF from "../../../components/DownloadFile.astro"
 import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
 import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import PDF from "../../../components/PDFViewer.astro"
 import Image from "../../../components/Image.astro"
-export const description = "A lesson on the ideal gas law."
+export const description = "Deduce molar volume at STP and SATP from Avogadro's Law, and solve problems with Ideal Gas Law (one state only), including molar mass.  "
 
 ---
 
@@ -26,40 +27,17 @@ export const description = "A lesson on the ideal gas law."
 			<li><p is:raw>Determine unknown values of $P, V, T, n$ and molar mass given the other variables, 
 				ensuring appropriate units are used for $P, V, T$ to correspond with $R = 8.314 \frac{kPa \cdot L}{mol \cdot K}$</p></li>
 		</ol>
-		<h2>Downloads</h2>
-		<p>The lesson plan and associated slidedeck can be downloaded below.</p>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/F/Strand F Lesson 4 Plan.docx"
-			label="Download Lesson Plan"
-			filename="Strand E Lesson 4 Plan.docx"
-			description="Lesson plan on Avogadro's Law; Molar Volume; Ideal Gas Law"/>
-			</div>
-
-			<div class="right">
-				<DF
-			file="public/downloads/F/Strand F Lesson 4 Slidedeck.pptx"
-			label="Download Slidedeck"
-			filename="Strand E Lesson 4 Slidedeck.ppt"/>
-			</div>
-		</div>
-		<p>The associated activities and assessments can be downloaded below.</p>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/F/Strand F Lesson 4 Ideal Gas Law Questions.docx"
-			label="Download Ideal Gas Law Questions"
-			filename="Strand E Lesson 4 Ideal Gas Law Questions.docx"
-			description="Guided molar volume, R-unit check, Ideal Gas Law, and molar mass practice sheet."/>
-			</div>
-
-			<div class="right">
-				<DF
-			file="public/downloads/F/Strand F Lesson 4 Exit Ticket.pdf"
-			label="Download Exit Ticket"
-			filename="Strand E Lesson 4 Exit Ticket.pdf"/>
-			</div>
-		</div>
+		<PDF
+			file="downloads/F/Strand F Lesson 4 Plan.pdf"
+			label="Lesson Plan Viewer"
+			/>
+		<PDF
+			file="downloads/F/Strand F Lesson 4 Slidedeck.pdf"
+			label="Slidedeck Viewer"
+			/>
+		<PDF
+			file="downloads/F/Strand F Lesson 4 Handout.pdf"
+			label="Handout Viewer"
+			/>
 	</MainLayoutSub>
 </html>

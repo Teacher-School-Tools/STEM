@@ -4,8 +4,9 @@ import YTE from "../../../components/YoutubeEmbed.astro"
 import DF from "../../../components/DownloadFile.astro"
 import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
 import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import PDF from "../../../components/PDFViewer.astro"
 import Image from "../../../components/Image.astro"
-export const description = "A lesson on Kinetic Molecular Theory and the Earth's atmosphere."
+export const description = "Know major gases present in the atmosphere, and use PhET simulations to describe the different states of matter and properties of gases (KMT)"
 
 ---
 
@@ -28,38 +29,19 @@ export const description = "A lesson on Kinetic Molecular Theory and the Earth's
 				of particles and frequency of collision with the walls. </li>
 		</ol>
 		<h2>Downloads</h2>
-		<p>The lesson plan and associated slidedeck can be downloaded below.</p>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/F/Strand F Lesson 1 Plan.docx"
-			label="Download Lesson Plan"
-			filename="Strand E Lesson 1 Plan.docx"
-			description="Lesson plan on KMT and the Atmosphere"/>
-			</div>
+		<p>The lesson plan and associated activities can be downloaded below.</p>
+		<PDF
+			file="downloads/F/Strand F Lesson 1 Plan.pdf"
+			label="Lesson Plan Viewer"
+			/>
+		<PDF
+			file="downloads/F/Strand F Lesson 1 Slidedeck.pdf"
+			label="Slidedeck Viewer"
+			/>
+		<PDF
+			file="downloads/F/Strand F Lesson 1 Handout.pdf"
+			label="Handout Viewer"
+			/>
 
-			<div class="right">
-				<DF
-			file="public/downloads/F/Strand F Lesson 1 Slidedeck.pptx"
-			label="Download Slidedeck"
-			filename="Strand E Lesson 1 Slidedeck.ppt"/>
-			</div>
-		</div>
-		<p>The associated activities and assessments can be downloaded below.</p>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/F/Strand F Lesson 1 PhET Investigation.docx"
-			label="Download Lesson Plan"
-			filename="Strand E Lesson 1 PhET Investigation.docx"/>
-			</div>
-
-			<div class="right">
-				<DF
-			file="public/downloads/F/Strand F Lesson 1 Digital Exit Ticket.pdf"
-			label="Download Slidedeck"
-			filename="Strand E Lesson 1 Digital Exit Ticket.pdf"/>
-			</div>
-		</div>
 	</MainLayoutSub>
 </html>

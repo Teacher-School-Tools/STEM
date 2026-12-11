@@ -1,0 +1,28 @@
+---
+import ITR from "../../../components/InTextReference.astro"
+import YTE from "../../../components/YoutubeEmbed.astro"
+import DF from "../../../components/DownloadFile.astro"
+import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
+import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import PDF from "../../../components/PDFViewer.astro"
+import Image from "../../../components/Image.astro"
+export const description = "A lesson on the Air Quality Health Index."
+
+---
+
+<!doctype html>
+<html lang="en">
+	<MainLayoutSub>
+		<h1>Lesson 9: The Air Quality Health Index for Canada</h1>
+		<h2>Curriculum Expectations</h2>
+		<CurriculumExpectations
+		expectationsIn="F1.2"/>
+		<h2>Lesson Overview</h2>
+		<p>
+			In this lesson, students will use Environment Canada to find the AQHI, and investigate some programs and initiatives to decrease pollutants emitted in Canada.
+		</p>
+
+		<YTE
+		id="HC447FHeToU"></YTE>
+	</MainLayoutSub>
+</html>

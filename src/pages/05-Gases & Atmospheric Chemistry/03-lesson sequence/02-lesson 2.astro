@@ -4,6 +4,7 @@ import YTE from "../../../components/YoutubeEmbed.astro"
 import DF from "../../../components/DownloadFile.astro"
 import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
 import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import PDF from "../../../components/PDFViewer.astro"
 import Image from "../../../components/Image.astro"
 export const description = "A lesson on atmospheric pressure, the Kelvin scale, and Boyle's Law."
 
@@ -26,38 +27,18 @@ export const description = "A lesson on atmospheric pressure, the Kelvin scale, 
 			<li><p>Calculate unknown variables in problems involving Boyle's Law $(P_1V_1 = P_2V_2)$, maintaining correct number of significant digits.</p></li>
 		</ol>
 		<h2>Downloads</h2>
-		<p>The lesson plan and associated slidedeck can be downloaded below.</p>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/F/Strand F Lesson 2 Plan.docx"
-			label="Download Lesson Plan"
-			filename="Strand E Lesson 2 Plan.docx"
-			description="Lesson plan on KMT and the Atmosphere"/>
-			</div>
-
-			<div class="right">
-				<DF
-			file="public/downloads/F/Strand F Lesson 2 Slidedeck.pptx"
-			label="Download Slidedeck"
-			filename="Strand E Lesson 2 Slidedeck.ppt"/>
-			</div>
-		</div>
-		<p>The associated activities and assessments can be downloaded below.</p>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/F/Strand F Lesson 2 Boyles Law Questions.docx"
-			label="Download Lesson Plan"
-			filename="Strand E Lesson 2 Boyles Law Questions.docx"/>
-			</div>
-
-			<div class="right">
-				<DF
-			file="public/downloads/F/Strand F Lesson 2 Exit Ticket.pdf"
-			label="Download Slidedeck"
-			filename="Strand E Lesson 2 Exit Ticket.pdf"/>
-			</div>
-		</div>
+		<p>The lesson plan and associated activities can be downloaded below.</p>
+		<PDF
+			file="downloads/F/Strand F Lesson 1 Plan.pdf"
+			label="Lesson Plan Viewer"
+			/>
+		<PDF
+			file="downloads/F/Strand F Lesson 1 Slidedeck.pdf"
+			label="Slidedeck Viewer"
+			/>
+		<PDF
+			file="downloads/F/Strand F Lesson 1 Handout.pdf"
+			label="Handout Viewer"
+			/>
 	</MainLayoutSub>
 </html>

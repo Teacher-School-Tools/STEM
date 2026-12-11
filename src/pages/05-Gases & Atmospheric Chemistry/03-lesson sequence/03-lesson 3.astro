@@ -4,8 +4,9 @@ import YTE from "../../../components/YoutubeEmbed.astro"
 import DF from "../../../components/DownloadFile.astro"
 import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
 import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import PDF from "../../../components/PDFViewer.astro"
 import Image from "../../../components/Image.astro"
-export const description = "A lesson on the named gas laws."
+export const description = "Use PhET simulations to find the direct relationship between the other pairs of variables, solve problems with Combined Gas Law, including STP and SATP."
 
 ---
 
@@ -26,38 +27,18 @@ export const description = "A lesson on the named gas laws."
 			<li>Calculate appropriate quantities given various information, applying Charles's Law, Gay-Lussac's Law, and the Combined Gas Law (converting all temperatures to K) </li>
 		</ol>
 		<h2>Downloads</h2>
-		<p>The lesson plan and associated slidedeck can be downloaded below.</p>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/F/Strand F Lesson 3 Plan.docx"
-			label="Download Lesson Plan"
-			filename="Strand E Lesson 3 Plan.docx"
-			description="Lesson plan on Charles's Law, Gay-Lussac's Law and the Combined Gas Law"/>
-			</div>
-
-			<div class="right">
-				<DF
-			file="public/downloads/F/Strand F Lesson 3 Slidedeck.pptx"
-			label="Download Slidedeck"
-			filename="Strand E Lesson 3 Slidedeck.ppt"/>
-			</div>
-		</div>
-		<p>The associated activities and assessments can be downloaded below.</p>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/F/Strand F Lesson 3 Combined Gas Law Worksheet.docx"
-			label="Download Combined Gas Law Worksheet"
-			filename="Strand E Lesson 3 Combined Gas Law Worksheet.docx"/>
-			</div>
-
-			<div class="right">
-				<DF
-			file="public/downloads/F/Strand F Lesson 3 Exit Ticket.pdf"
-			label="Download Exit Ticket"
-			filename="Strand E Lesson 3 Exit Ticket.pdf"/>
-			</div>
-		</div>
+		<p>The lesson plan and associated activities can be downloaded below.</p>
+		<PDF
+			file="downloads/F/Strand F Lesson 3 Plan.pdf"
+			label="Lesson Plan Viewer"
+			/>
+		<PDF
+			file="downloads/F/Strand F Lesson 3 Slidedeck.pdf"
+			label="Slidedeck Viewer"
+			/>
+		<PDF
+			file="downloads/F/Strand F Lesson 3 Handout.pdf"
+			label="Handout Viewer"
+			/>
 	</MainLayoutSub>
 </html>

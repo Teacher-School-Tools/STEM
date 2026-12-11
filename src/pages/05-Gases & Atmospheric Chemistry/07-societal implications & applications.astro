@@ -1,14 +1,75 @@
 ---
 import MainLayout from '../../layouts/MainLayout.astro';
+import Image from "../../components/Image.astro";
+import YoutubeEmbed from '../../components/YoutubeEmbed.astro';
 export const description = "Discussion on the real world impacts of this strand."
 ---
 
 <!doctype html>
 <html lang="en">
 	<MainLayout>
-			<h1>Societal Implications & Applications</h1>
-			<p>
-				
-			</p>
+		<h1>Societal Implications & Applications</h1>
+		<p>
+			Many phenomena and processes involving gases are relevant to our daily lives. The following topics all have significant social impacts and provide suitable STSE examples related to Strand F. A selection of appropriate figures and videos has been included.
+		</p>
+
+
+		<h2>Breathing Compressed Air - Scuba</h2>
+
+		<p>Applying Boyle's Law (Lesson 2), as depth increases by 10 m, pressure increases by 101.3 kPa. All gas-filled spaces of a scuba diver (e.g., lungs, middle ear and space behind the face mask) will therefore decrease in volume as the diver descends. A diver who holds their breath and ascends will experience a corresponding increase in the volume of gas remaining in their body and may suffer serious internal damage. In addition, the partial pressures of all the gases in the diver’s air supply increase with depth, so that at great depths N2 may cause narcosis, and O2 may be toxic. Nitrogen dissolved in body fluids may come out of solution as gas bubbles as the diver ascends, causing decompression sickness, or “the bends”.</p>
+
+		<Image
+		strand='F'
+		imageName='scuba.png'
+		width="80%"
+		caption="Figure B4.1 - Divers using compressed air; as depth increases, the overall and partial pressures of all gases increase."></Image>
+
+		<YoutubeEmbed
+		id="inK1Z1n2iac"></YoutubeEmbed>
+		<YoutubeEmbed
+		id="pnUpY42009Y"></YoutubeEmbed>
+
+		<h2>Air Quality Health Index</h2>
+		<p>A scale has been established by Environment Canada to indicate the level of pollution currently in a given area, and the level of risk to human health (F1.2). The AQHI value is calculated from the concentrations of ground-level ozone, NO2 and PM2.5 in the atmosphere. Many areas in Southern Ontario, and much of Western Canada, experience elevated levels of these gases and particulates on hot summer days, and issue advisories recommending that people refrain from vigorous exercise outdoors, and use air purifiers indoors.</p>
+
+		<Image
+		strand='F'
+		imageName='aqhi.png'
+		width="50%"
+		caption="Figure B4.2 - The scale used to report the Air Quality Health Index."></Image>
+
+<p><a href="https://www.canada.ca/en/environment-climate-change/services/air-quality-health-index.html">Environment Canada - Air Quality Health Index.</a> Current conditions for locations across Canada, with recommended health precautions.</p>
+<YoutubeEmbed
+    id="HC447FHeToU"></YoutubeEmbed>
+
+<YoutubeEmbed
+    id="mN6BPizQxg0"></YoutubeEmbed>
+
+	<h2>Catalytic Converters</h2>
+	<p>Gases emitted from the exhausts of automobile engines include large quantities of CO, uncombusted hydrocarbons and NOx, all of which are involved in the formation of photochemical smog and acid rain (F1.1). Catalytic converters are now required in all new cars. These consist of a honeycomb structure with a thin coating of one or more precious metals (Pt, Pd, Rh). Gases from the engine are very hot as they flow over the surfaces, and many are reduced or oxidized, and so emerge from the exhaust mainly as N2, H2O(g) and CO2. Catalytic converters have greatly reduced the amount of smog-forming substances in urban areas, but of course do not reduce CO2 emissions, so there is increasing interest in electric and other “green” means of transportation.</p>
+	
+		<Image
+		strand='F'
+		imageName='converter.png'
+		width="80%"
+		caption="Figure B4.3 - Schematic representation of a catalytic converter, showing the sites of the reduction and oxidation reactions."></Image>
+
+
+<YoutubeEmbed
+    id="DAd_IrXiYCU"></YoutubeEmbed>
+
+	<h2>Ozone Depletion</h2>
+
+	<p>Ozone in the upper atmosphere absorbs much of the UV radiation from the sun, protecting life on Earth from its deleterious effects. It was determined in the latter half of the 20th century that CFCs, widely used in air conditioners and aerosol sprays, rise to the upper atmosphere and break down ozone at a much greater rate than it is naturally formed. As a result, a large “hole” in the ozone layer develops each year over Antarctica. In response to this growing problem, many countries met in 1987 in Montreal, and agreed to gradually discontinue production of these compounds. Subsequent measurements indicate a slow increase in stratospheric O3 concentrations, so this has been very successful legislation based on an understanding of atmospheric gases (F1.1, F1.2).</p>
+		<Image
+		strand='F'
+		imageName='ozone.png'
+		width="80%"
+		caption="Figure B4.4 - Size of the “hole” in the ozone layer over Antarctica each year from 1979 to 2025."></Image>
+	
+	
+	<h2>Flying in an Airplane</h2>
+	<p>Most jet airliners fly at between 10 and 12 km altitude. Pressure at these altitudes is about ¼ of that at sea level, and temperatures are typically less than -50 °C. The partial pressure of O2 would be insufficient to allow people to remain conscious. Air taken from the engines is used to increase the cabin pressure to about 75 kPa, corresponding to an altitude of about 2400 m. The reduced pressure in the cabin accounts for many observations made while flying (Lesson 2), such as discomfort in the ears and increased volume of sealed packages of chips and other snacks.</p>
+	
 	</MainLayout>
 </html>

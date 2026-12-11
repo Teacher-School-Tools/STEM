@@ -1,15 +1,166 @@
----
-import MainLayout from '../../layouts/MainLayout.astro';
-export const description = "Common misconceptions when it comes to learning about gases and atmospheric chemistry."
 
+---
+import MainLayoutSub from '../../layouts/MainLayoutSub.astro';
+import Image from "../../components/Image.astro";
+import YoutubeEmbed from '../../components/YoutubeEmbed.astro';
+export const description = "Common misconceptions when it comes to learning about gases and atmospheric chemistry."
 ---
 
 <!doctype html>
 <html lang="en">
-	<MainLayout>
+	<MainLayoutSub>
 		<h1>Misconceptions</h1>
+
 		<p>
-			
+			Since much of Strand F will be an extension of ideas from previous strands, one might expect few difficulties. However, most common gases are colourless and have very different properties and behaviour from those of solids and liquids. As a result, there are a number of misconceptions which can be expected of students studying this content. The following table outlines common misconceptions, along with strategies and resources to help overcome these difficulties.
 		</p>
-	</MainLayout>
+
+		<table>
+			<thead>
+				<tr>
+					<th>Misconception</th>
+					<th>Strategies and Resources</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>
+						<p>Gases are massless.</p>
+					</td>
+					<td>
+						<p><strong>Strategies and Resources: </strong>Since most common gases are colourless, and some will float, it is not surprising that many students think that there is nothing there, i.e., only space and no matter. Weigh empty and inflated balloons, or balance inflated balloons at the ends of a metre stick and then burst one. Relate this to KMT: there are a large number of gas particles, each with mass, attracted by gravity, constantly colliding with all surfaces.</p>
+						<Image
+						strand='F'
+						imageName='balloons.png'
+						width="30%"
+						caption="Figure F2.1 - Two inflated balloons balanced on a rod before one is burst to show that trapped air has mass."></Image>
+
+						<ul>
+							<li>
+								<p>
+									<a href="https://phet.colorado.edu/en/simulations/gas-properties">
+										PhET Gas Properties
+									</a>: add various amounts of gas to the box and note collisions with the walls.
+								</p>
+							</li>
+						</ul>
+
+						<YoutubeEmbed
+						id="o5LT_wfI98w"></YoutubeEmbed>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						<p>Doubling the temperature from 20.0 °C to 40.0 °C will double the volume (or pressure) of the gas.</p>
+					</td>
+					<td>
+						<p><strong>Strategies and Resources: </strong>Many students will substitute directly into Charles's Law, Gay-Lussac's Law or the Combined Gas Law using the Celsius temperature. Show students both the Celsius and Kelvin scales and point out that the change from 20.0 °C (293.15 K) to 40.0 °C (313.15 K) is only 6.8%. All gas law calculations must use the Kelvin scale, since average KE is proportional to the Kelvin temperature, and no particle motion would exist at 0 K or -273.15 °C.</p>
+
+						<Image
+						strand='F'
+						imageName='celcius.png'
+						width="60%"
+						caption="Figure F2.2 - Kelvin and Celsius scales."></Image>
+
+						<ul>
+							<li>
+								<p>
+									<a href="https://phet.colorado.edu/en/simulations/gas-properties">
+										PhET Gas Properties
+									</a>: set to constant pressure, record V at various Kelvin temperatures and graph.
+								</p>
+							</li>
+						</ul>
+
+						<YoutubeEmbed
+						id="vHgL3nYiySE"></YoutubeEmbed>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						<p>On heating, the size of each gas particle will increase, increasing the total volume occupied.</p>
+					</td>
+					<td>
+						<p><strong>Strategies and Resources: </strong>Many students will expect the size of each atom or molecule to increase when more energy is added. Using PhET Gas Properties, ask students to sketch the arrangement of particles before and after the change. Point out that the particle size does not change, but their average speed (and KE) increases. The result is harder and more frequent collisions with the walls of a flexible container, which will stretch, increasing the space between particles.</p>
+
+						<Image
+						strand='F'
+						imageName='particles.png'
+						width="60%"
+						caption="Figure F2.3 - KMT diagrams at a variety of temperatures, volumes, and amounts of gas."></Image>
+
+						<ul>
+							<li>
+								<p>
+									<a href="https://phet.colorado.edu/en/simulations/states-of-matter-basics">
+										PhET States of Matter: Basics
+									</a>: set to constant pressure, record V at various Kelvin temperatures and graph.
+								</p>
+							</li>
+							<li>
+								<p>
+									Ask students to represent a sample of gas heated in Lesson 1. Check sketches for unchanged particle size and longer arrows to represent increased speeds.
+								</p>
+							</li>
+						</ul>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						<p>Vacuum or suction will pull material into an area of empty space.</p>
+					</td>
+					<td>
+						<p><strong>Strategies and Resources: </strong>Common expressions such as “sucking” liquid up a straw or “the vacuum pulled” on the sides of the can will cause many students to expect some pulling action. Ask students to represent all forces acting on the can during the Lesson 3 demonstration. Remind them that all gas pressure results from collisions of particles with a surface. Creating a lower pressure in the can (or straw or syringe) merely removes some of these collisions, and the remaining higher outside pressure pushes on the surface.</p>
+
+						<Image
+						strand='F'
+						imageName='vacuum.png'
+						width="60%"
+						caption="Figure F2.4 - As the steam condenses to a small volume of liquid, the pressure inside the can falls and the higher outside air pressure crushes the can."></Image>
+
+						<ul>
+							<li>
+								<p>
+									Pop-Can Crush: Lesson 3 Minds On, and sketch to represent inside and outside air pressure.
+								</p>
+							</li>
+						</ul>
+
+						<YoutubeEmbed
+						id="Rbudgaiu3K4"></YoutubeEmbed>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						<p>At the same temperature and pressure, each mole of a heavier gas will occupy more volume than each mole of a lighter gas.</p>
+					</td>
+					<td>
+						<p><strong>Strategies and Resources: </strong>Having studied molar mass in Strand D, it will seem logical to many students that 1.00 mol CO2 (44.01 g) would occupy more volume than 1.00 mol He (4.00 g). The Lesson 4 Minds On activity should draw attention to Avogadro’s Law, and to the fact that the particles of all gases are very small compared with the large distances between them. Thus, the total volume depends only on the number of moles of gas, so 1.00 mol would occupy 22.4 L at STP (24.8 L at SATP).</p>
+
+						<Image
+						strand='F'
+						imageName='molevolume.png'
+						width="30%"
+						caption="Figure F2.5 - 22.4 L each of He, N2 and CH4 at STP, each containing 1.00 mol or 6.02 × 10^23 particles"></Image>
+
+						<ul>
+							<li>
+								<p>
+									Three balloons inflated to the same volume with different gases: Lesson 4 Minds On. Compare number of moles (and particles) and masses.
+								</p>
+							</li>
+						</ul>
+
+						<YoutubeEmbed
+						id="Y8e7T09SKZ0"></YoutubeEmbed>
+					</td>
+				</tr>
+			</tbody>
+		</table>
+
+	</MainLayoutSub>
 </html>
