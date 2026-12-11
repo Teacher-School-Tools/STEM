@@ -1317,6 +1317,37 @@
     }
   },
   {
+    "id": "ref005",
+    "strand": "B",
+    "type": "report",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Ontario Ministry of Education",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2008,
+      "month": null,
+      "day": null
+    },
+    "title": "The Ontario curriculum, grades 11 and 12: Science",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Government of Ontario",
+    "edition": "Revised",
+    "doi": null,
+    "url": "https://www.edu.gov.on.ca/eng/curriculum/secondary/2009science11_12.pdf",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 8
+    }
+  },
+  {
     "id": "ref006",
     "strand": "D",
     "type": "webpage",
@@ -2927,6 +2958,37 @@
   {
     "id": "ref058",
     "strand": "D",
+    "type": "webpage",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Ontario Ministry of Education",
+        "given": null
+      }
+    ],
+    "date": {
+      "year": 2010,
+      "month": null,
+      "day": null
+    },
+    "title": "Growing Success: Assessment, Evaluation, and Reporting in Ontario Schools, First Edition, Covering Grades 1 to 12",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Ontario Ministry of Education",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.edu.gov.on.ca/eng/policyfunding/growsuccess.pdf",
+    "retrievalDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 9
+    }
+  },
+  {
+    "id": "ref058",
+    "strand": "B",
     "type": "webpage",
     "category": "content",
     "authors": [
