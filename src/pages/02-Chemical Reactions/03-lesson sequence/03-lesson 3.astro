@@ -6,8 +6,8 @@ import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
 import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
 import PDF from "../../../components/PDFViewer.astro"
 import Image from "../../../components/Image.astro"
-export const description = "A lab on different types of chemical reactions."
 import YoutubeEmbed from '../../../components/YoutubeEmbed.astro';
+export const description = "A 2 day lab on different types of chemical reactions."
 
 ---
 
@@ -24,9 +24,14 @@ import YoutubeEmbed from '../../../components/YoutubeEmbed.astro';
 		<YoutubeEmbed
 		id="ihq8auJ8O-A"></YoutubeEmbed>
 		<h2>Downloads</h2>
+		<p>The lesson plan and associated materials can be downloaded below.</p>
 		<PDF
 			file="downloads/C/Strand C Lesson 3 Plan.pdf"
 			label="Lesson Plan Viewer"
+			/>
+		<PDF
+			file="downloads/C/Strand C Lesson 3 Lab Procedure.pdf"
+			label="Lab Viewer"
 			/>
 		
 	</MainLayoutSub>

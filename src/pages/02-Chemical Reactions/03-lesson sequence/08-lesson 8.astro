@@ -1,0 +1,41 @@
+---
+import ITR from "../../../components/InTextReference.astro"
+import YTE from "../../../components/YoutubeEmbed.astro"
+import DF from "../../../components/DownloadFile.astro"
+import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
+import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
+import PDF from "../../../components/PDFViewer.astro"
+import Image from "../../../components/Image.astro"
+import YoutubeEmbed from '../../../components/YoutubeEmbed.astro';
+export const description = "A lesson reviewing unit content in preparation for the summative test."
+
+---
+
+<!doctype html>
+<html lang="en">
+	<MainLayoutSub>
+		<h1>Lesson 5: Mining Company Research Conference</h1>
+		<CurriculumExpectations
+		expectationsIn="C1.1, C2.1, C2.9, C3.3"></CurriculumExpectations>
+		<h2>Lesson Overview</h2>
+		<p>
+			This 4 day lesson will act as the second summative assessment of the chemical reactions unit. Students will act as engineering/chemistry consultants for a fictitious copper mining company in Northern Ontario. They will conduct research to inform one recommendation to improve the operations of the mining facility. They will express their learning through a mock research conference with groups creating research posters and performing informal presentations to students in the class.
+		</p>
+		<Image
+		strand="C"
+		imageName="copper mine.png"
+		width="70%"
+		caption="Figure C3.8 - Britich Columbia copper mine."></Image>
+		<YoutubeEmbed
+		id="SUICc8B7HVo"></YoutubeEmbed>
+		<h2>Downloads</h2>
+		<PDF
+			file="downloads/C/Strand C Lesson 5 Plan.pdf"
+			label="Lesson Plan Viewer"
+			/>
+		<PDF
+			file="downloads/C/Strand C Lesson 5 Activity 1.pdf"
+			label="Activity Viewer"
+			/>
+	</MainLayoutSub>
+</html>
