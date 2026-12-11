@@ -5,6 +5,7 @@ import DF from "../../../components/DownloadFile.astro"
 import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
 import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
 import Image from "../../../components/Image.astro"
+import PDF from "../../../components/PDFViewer.astro"
 export const description = "A lesson on water and solutions."
 
 ---
@@ -37,21 +38,18 @@ export const description = "A lesson on water and solutions."
 			compounds through the DVG <a href="https://interactivechemistry.org/SolvationHero6/">Solvation Hero 6</a>.  
 		</p>
 		<h2>Downloads</h2>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/E/Strand E Lesson 1 Plan.docx"
-			label="Download Lesson Plan"
-			filename="Strand E Lesson 1 Plan.docx"
-			description="Lesson plan on Water & Solutions"/>
-			</div>
-
-			<div class="right">
-				<DF
-			file="public/downloads/B/Strand E Lesson 1 Slidedeck.pptx"
-			label="Download Slidedeck"
-			filename="Strand E Lesson 1 Slidedeck.ppt"/>
-			</div>
-		</div>
+		<p>The lesson plan and associated activities can be downloaded below.</p>
+		<PDF
+			file="downloads/E/Strand E Lesson 1 Plan.pdf"
+			label="Lesson Plan Viewer"
+			/>
+		<PDF
+			file="downloads/E/1 - Student Solutions Coursepack.pdf"
+			label="Student Notes Viewer"
+			/>
+		<PDF
+			file="downloads/E/1 - Teacher Solutions Coursepack.pdf"
+			label="Teacher Notes Viewer"
+			/>
 	</MainLayoutSub>
 </html>

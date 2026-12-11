@@ -5,6 +5,7 @@ import DF from "../../../components/DownloadFile.astro"
 import MainLayoutSub from "../../../layouts/MainLayoutSub.astro";
 import CurriculumExpectations from "../../../components/CurriculumExpectations.astro";
 import Image from "../../../components/Image.astro"
+import PDF from "../../../components/PDFViewer.astro"
 export const description = "A lab on solubility curves."
 
 ---
@@ -34,21 +35,10 @@ export const description = "A lab on solubility curves."
 		width="70%"
 		caption="Figure E3.3 - Solubility curve of sucrose in water."></Image>
 		<h2>Downloads</h2>
-		<div class="two-columns">
-			<div class="left">
-				<DF 
-			file="public/downloads/E/Strand E Lesson 4 Plan.docx"
-			label="Download Lesson Plan"
-			filename="Strand E Lesson 4 Plan.docx"
-			description="Lesson plan on Solubility Curve Formative Lab"/>
-			</div>
-
-			<div class="right">
-				<DF
-			file="public/downloads/B/Strand E Lesson 4 Slidedeck.pptx"
-			label="Download Slidedeck"
-			filename="Strand E Lesson 4 Slidedeck.ppt"/>
-			</div>
-		</div>
+		<p>The lesson plan and associated activities can be downloaded below.</p>
+		<PDF
+			file="downloads/E/Strand E Lesson 4 Plan.pdf"
+			label="Lesson Plan Viewer"
+			/>
 	</MainLayoutSub>
 </html>

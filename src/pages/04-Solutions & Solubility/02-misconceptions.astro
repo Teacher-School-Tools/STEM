@@ -1,7 +1,8 @@
 ---
 import MainLayout from '../../layouts/MainLayout.astro';
 export const description = "Common misconceptions when it comes to learning about chemical solutions and solubility."
-
+import Image from "../../components/Image.astro";
+import YoutubeEmbed from '../../components/YoutubeEmbed.astro';
 ---
 
 <!doctype html>
@@ -9,7 +10,100 @@ export const description = "Common misconceptions when it comes to learning abou
 	<MainLayout>
 		<h1>Misconceptions</h1>
 		<p>
-			
+			While Strand E builds upon some concepts within previous strands, the introduction of several mechanisms and scientific frameworks can lead to several common misunderstanding. Here are some ideas that are often misconceived by students in this unit, alongside strategies and useful tools that may help to enhance student understanding.
 		</p>
+
+		<table>
+			<thead>
+				<tr>
+					<th>Misconception</th>
+					<th>Explanation</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>
+						<p>All substances can be dissolved in water.</p>
+					</td>
+					<td>
+						<p>
+							Water dissolves substances through its strong polar partial charges, attracting negative charges at its hydrogen atoms and positive charges at its oxygen atom. This mechanism therefore only works on molecules that have charges and is less effective than the less charged a molecule is. Therefore, ionic structures and other molecules with highly polar bonds are more readily dissolved in water, whereas some non-polar molecules may be extremely resistant to dissolution when water is the solvent.
+						</p>
+						<p>
+							Listed below is a helpful video and interactive simulation that can be used to address this misconception.
+						</p>
+						<YoutubeEmbed id="zePYWZ2AjnI" />
+						<Image
+						strand='E'
+						imageName='sugar.png'
+						width="60%"
+						caption="Figure B2.1 - Sugar and salt simulation."></Image>
+						<p>
+							<a href="https://phet.colorado.edu/en/simulations/sugar-and-salt-solutions" target="_blank" rel="noopener noreferrer">Sugar and Salt Solutions PhET Simulation</a>
+						</p>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<p>Any mass of solute can be dissolved in a solvent.</p>
+					</td>
+					<td>
+						<p>
+							Any solvent can only dissolve up to a certain amount of solute in a given environmental condition. Although temperature and pressure can affect what the maximum amount is, there always remains some maximum concentration. Once a solution dissolves this maximum mass of solute, we say it is saturated.
+						</p>
+						<p>
+							Listed below is a helpful video and interactive simulation that can be used to address this misconception.
+						</p>
+						<YoutubeEmbed id="clEIbStD8Q0" />
+						<Image
+						strand='E'
+						imageName='concentration.png'
+						width="60%"
+						caption="Figure B2.2 - Concentration simulation."></Image>
+						<p>
+							<a href="https://phet.colorado.edu/en/simulations/concentration" target="_blank" rel="noopener noreferrer">Concentration PhET Simulation</a>
+						</p>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<p>Increasing temperature will always increase the solubility of any solute.</p>
+					</td>
+					<td>
+						<p>
+							Temperature affects the solubility of every solute differently. Although most solid solutes dissolve more readily in water closer to boiling, some solid solutes, such as calcium hydroxide and cerium sulfate, dissolve more readily at water temperatures closer to freezing. Additionally, many gas solutes, such as carbon dioxide, dissolve more readily in colder water.
+						</p>
+						<p>
+							This property can be used to dispel this misconception, by having students sample two carbonated beverages, one that has been chilled and one at room temperature and having them compare the carbonation of each.
+						</p>
+						<p>
+							Listed below is a helpful video that can also be used to address this misconception.
+						</p>
+						<YoutubeEmbed id="cj96k_BG2Rs" />
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<p>A concentrated solution contains a larger mass of solute than a less concentrated solution.</p>
+					</td>
+					<td>
+						<p>
+							Concentration describes the amount of solute in proportion to the amount of solvent. Thus, a solution can have a larger mass of solute than another, despite having a smaller concentration, if the mass of solvent it is dissolved in is large enough.
+						</p>
+						<p>
+							Listed below is a helpful simulation that can be used to address this misconception.
+						</p>
+						<Image
+						strand='E'
+						imageName='concentration2.png'
+						width="60%"
+						caption="Figure B2.3 - Concentration simulation."></Image>
+						<p>
+							<a href="https://phet.colorado.edu/en/simulations/concentration" target="_blank" rel="noopener noreferrer">Concentration PhET Simulation</a>
+						</p>
+					</td>
+				</tr>
+			</tbody>
+		</table>
 	</MainLayout>
 </html>
