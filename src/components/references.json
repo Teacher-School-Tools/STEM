@@ -3667,6 +3667,1608 @@
       "month": 12,
       "day": 2
     }
+  },
+    {
+    "id": "ref001",
+    "strand": "C",
+    "type": "report",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Ontario Ministry of Education"
+      }
+    ],
+    "date": {
+      "year": 2008,
+      "month": null,
+      "day": null
+    },
+    "title": "The Ontario curriculum, grades 9 and 10: Science",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Government of Ontario",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.edu.gov.on.ca/eng/curriculum/secondary/science910_2008.pdf",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref002",
+    "strand": "C",
+    "type": "report",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Ontario Ministry of Education"
+      }
+    ],
+    "date": {
+      "year": 2008,
+      "month": null,
+      "day": null
+    },
+    "title": "The Ontario curriculum, grades 11 and 12: Science",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Government of Ontario",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.edu.gov.on.ca/eng/curriculum/secondary/2009science11_12.pdf",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref003",
+    "strand": "C",
+    "type": "report",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Ontario Ministry of Education"
+      }
+    ],
+    "date": {
+      "year": 2010,
+      "month": null,
+      "day": null
+    },
+    "title": "Growing success: Assessment, evaluation, and reporting in Ontario schools",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Government of Ontario",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.edu.gov.on.ca/eng/policyfunding/growsuccess.pdf",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref004",
+    "strand": "C",
+    "type": "webpage",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Ontario Ministry of Education"
+      }
+    ],
+    "date": {
+      "year": 2022,
+      "month": null,
+      "day": null
+    },
+    "title": "The Ontario curriculum, grade 9: Science (SNC1W)",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Government of Ontario",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.dcp.edu.gov.on.ca/en/curriculum/secondary-science/courses/snc1w",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref005",
+    "strand": "C",
+    "type": "webpage",
+    "category": "content",
+    "authors": [],
+    "date": null,
+    "title": "Corrosion",
+    "containerTitle": "Chemistry LibreTexts",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(CK-12)/22%3A_Oxidation-Reduction_Reactions/22.05%3A_Corrosion",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref006",
+    "strand": "C",
+    "type": "webpage",
+    "category": "content",
+    "authors": [],
+    "date": null,
+    "title": "Types of chemical reactions (experiment)",
+    "containerTitle": "Chemistry LibreTexts",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://chem.libretexts.org/Ancillary_Materials/Laboratory_Experiments/Wet_Lab_Experiments/General_Chemistry_Labs/Online_Chemistry_Lab_Manual/Chem_11_Experiments/06%3A_Types_of_Chemical_Reactions__%28Experiment%29",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref007",
+    "strand": "C",
+    "type": "journalArticle",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Ab Hamid",
+        "given": "N. H."
+      },
+      {
+        "family": "bin Mohd Tahir",
+        "given": "M. I. H."
+      },
+      {
+        "family": "Chowdhury",
+        "given": "A."
+      },
+      {
+        "family": "Nordin",
+        "given": "A. H."
+      },
+      {
+        "family": "Alshaikh",
+        "given": "A. A."
+      },
+      {
+        "family": "Suid",
+        "given": "M. A."
+      },
+      {
+        "family": "Nazaruddin",
+        "given": "N. 'I."
+      },
+      {
+        "family": "Nozaizeli",
+        "given": "N. D."
+      },
+      {
+        "family": "Sharma",
+        "given": "S."
+      },
+      {
+        "family": "Rushdan",
+        "given": "A. I."
+      }
+    ],
+    "date": {
+      "year": 2022,
+      "month": null,
+      "day": null
+    },
+    "title": "The current state-of-the-art of copper removal from wastewater: A review",
+    "containerTitle": "Water",
+    "volume": "14",
+    "issue": "19",
+    "pages": "Article 3086",
+    "publisher": null,
+    "edition": null,
+    "doi": "https://doi.org/10.3390/w14193086",
+    "url": null,
+    "retrievalDate": null
+  },
+  {
+    "id": "ref008",
+    "strand": "C",
+    "type": "journalArticle",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Davoise",
+        "given": "D."
+      },
+      {
+        "family": "Méndez",
+        "given": "A."
+      }
+    ],
+    "date": {
+      "year": 2025,
+      "month": null,
+      "day": null
+    },
+    "title": "Advances in the development of hydrometallurgical processes in acidic and alkaline environments for the extraction of copper from tailings deposit",
+    "containerTitle": "Minerals",
+    "volume": "15",
+    "issue": "6",
+    "pages": "Article 550",
+    "publisher": null,
+    "edition": null,
+    "doi": "https://doi.org/10.3390/min15060550",
+    "url": null,
+    "retrievalDate": null
+  },
+  {
+    "id": "ref009",
+    "strand": "C",
+    "type": "journalArticle",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Kroeker",
+        "given": "K. J."
+      },
+      {
+        "family": "Kordas",
+        "given": "R. L."
+      },
+      {
+        "family": "Crim",
+        "given": "R."
+      },
+      {
+        "family": "Hendriks",
+        "given": "I. E."
+      },
+      {
+        "family": "Ramajo",
+        "given": "L."
+      },
+      {
+        "family": "Singh",
+        "given": "G. S."
+      },
+      {
+        "family": "Duarte",
+        "given": "C. M."
+      },
+      {
+        "family": "Gattuso",
+        "given": "J.-P."
+      }
+    ],
+    "date": {
+      "year": 2013,
+      "month": null,
+      "day": null
+    },
+    "title": "Impacts of ocean acidification on marine organisms: Quantifying sensitivities and interaction with warming",
+    "containerTitle": "Global Change Biology",
+    "volume": "19",
+    "issue": "6",
+    "pages": "1884-1896",
+    "publisher": null,
+    "edition": null,
+    "doi": "https://doi.org/10.1111/gcb.12179",
+    "url": null,
+    "retrievalDate": null
+  },
+  {
+    "id": "ref010",
+    "strand": "C",
+    "type": "journalArticle",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Kursunoglu",
+        "given": "S."
+      }
+    ],
+    "date": {
+      "year": 2025,
+      "month": null,
+      "day": null
+    },
+    "title": "A review on the recovery of critical metals from mine and mineral processing tailings: Recent advances",
+    "containerTitle": "Journal of Sustainable Metallurgy",
+    "volume": "11",
+    "issue": "3",
+    "pages": "2023-2050",
+    "publisher": null,
+    "edition": null,
+    "doi": "https://doi.org/10.1007/s40831-025-01126-y",
+    "url": null,
+    "retrievalDate": null
+  },
+  {
+    "id": "ref011",
+    "strand": "C",
+    "type": "journalArticle",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Liu",
+        "given": "Y."
+      },
+      {
+        "family": "Wang",
+        "given": "H."
+      },
+      {
+        "family": "Cui",
+        "given": "Y."
+      },
+      {
+        "family": "Chen",
+        "given": "N."
+      }
+    ],
+    "date": {
+      "year": 2023,
+      "month": null,
+      "day": null
+    },
+    "title": "Removal of copper ions from wastewater: A review",
+    "containerTitle": "International Journal of Environmental Research and Public Health",
+    "volume": "20",
+    "issue": "5",
+    "pages": "Article 3885",
+    "publisher": null,
+    "edition": null,
+    "doi": "https://doi.org/10.3390/ijerph20053885",
+    "url": null,
+    "retrievalDate": null
+  },
+  {
+    "id": "ref012",
+    "strand": "C",
+    "type": "journalArticle",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Tao",
+        "given": "L."
+      },
+      {
+        "family": "Chen",
+        "given": "X."
+      },
+      {
+        "family": "Wang",
+        "given": "L."
+      },
+      {
+        "family": "Wang",
+        "given": "X."
+      },
+      {
+        "family": "Ning",
+        "given": "P."
+      },
+      {
+        "family": "Cai",
+        "given": "B."
+      },
+      {
+        "family": "Pu",
+        "given": "Y."
+      }
+    ],
+    "date": {
+      "year": 2022,
+      "month": null,
+      "day": null
+    },
+    "title": "Integration for sulfur dioxide removal from smelting flue gas with copper tailings utilization and copper recovery via absorption-synchronous leaching and reduction",
+    "containerTitle": "Environmental Technology & Innovation",
+    "volume": "28",
+    "issue": null,
+    "pages": "Article 102931",
+    "publisher": null,
+    "edition": null,
+    "doi": "https://doi.org/10.1016/j.eti.2022.102931",
+    "url": null,
+    "retrievalDate": null
+  },
+  {
+    "id": "ref013",
+    "strand": "C",
+    "type": "report",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Environment Australia"
+      }
+    ],
+    "date": {
+      "year": 1999,
+      "month": null,
+      "day": null
+    },
+    "title": "Emission estimation technique manual for copper concentrating, smelting and refining",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "National Pollutant Inventory",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.agriculture.gov.au/sites/default/files/documents/fcopper.pdf",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref014",
+    "strand": "C",
+    "type": "webpage",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Environment Canada"
+      }
+    ],
+    "date": {
+      "year": 2009,
+      "month": null,
+      "day": null
+    },
+    "title": "Environmental code of practice for metal mines: Chapter 2 – Environmental concerns through the mine life cycle",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Government of Canada",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.canada.ca/en/environment-climate-change/services/canadian-environmentalprotection-act-registry/publications/code-practice-metal-mines/chapter-2.html",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref015",
+    "strand": "C",
+    "type": "webpage",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Environment Canada"
+      }
+    ],
+    "date": {
+      "year": 2009,
+      "month": null,
+      "day": null
+    },
+    "title": "Environmental code of practice for metal mines: Chapter 3 – Environmental concerns through the mine life cycle",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Government of Canada",
+    "edition": null,
+    "doi": null,
+    "url": "https://www.canada.ca/en/environment-climate-change/services/canadian-environmentalprotection-act-registry/publications/code-practice-metal-mines/chapter-3.html",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref016",
+    "strand": "C",
+    "type": "journalArticle",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Meng",
+        "given": "S."
+      },
+      {
+        "family": "Wen",
+        "given": "S."
+      },
+      {
+        "family": "Han",
+        "given": "G."
+      }
+    ],
+    "date": {
+      "year": 2022,
+      "month": null,
+      "day": null
+    },
+    "title": "Wastewater treatment in mineral processing of non-ferrous metal resources: A review",
+    "containerTitle": "Water",
+    "volume": "14",
+    "issue": "5",
+    "pages": "Article 726",
+    "publisher": null,
+    "edition": null,
+    "doi": "https://doi.org/10.3390/w14050726",
+    "url": null,
+    "retrievalDate": null
+  },
+  {
+    "id": "ref017",
+    "strand": "C",
+    "type": "webpage",
+    "category": "content",
+    "authors": [
+      {
+        "family": "BBC Future"
+      }
+    ],
+    "date": {
+      "year": 2019,
+      "month": 8,
+      "day": 23
+    },
+    "title": "Can lessons from acid rain help stop climate change?",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.bbc.com/future/article/20190823-can-lessons-from-acid-rain-help-stopclimate-change",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref018",
+    "strand": "C",
+    "type": "video",
+    "category": "content",
+    "authors": [
+      {
+        "family": "FuseSchool"
+      }
+    ],
+    "date": {
+      "year": 2014,
+      "month": 8,
+      "day": 10
+    },
+    "title": "Acid rain | Environmental chemistry | Chemistry | FuseSchool",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=Nf8cuvl62Vc",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref019",
+    "strand": "C",
+    "type": "video",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Earth Science Classroom"
+      }
+    ],
+    "date": {
+      "year": 2025,
+      "month": 11,
+      "day": 15
+    },
+    "title": "What is acid rain?",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=j9BROykJW9Y",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref020",
+    "strand": "C",
+    "type": "video",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Andy Stapleton"
+      }
+    ],
+    "date": {
+      "year": 2022,
+      "month": 7,
+      "day": 18
+    },
+    "title": "What makes a great research poster? [Good and bad examples]",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=ZwiTqrVfDFU",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref021",
+    "strand": "C",
+    "type": "video",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Helpful Professer"
+      }
+    ],
+    "date": null,
+    "title": null,
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=SUICc8B7HVo",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref022",
+    "strand": "C",
+    "type": "video",
+    "category": "content",
+    "authors": [],
+    "date": null,
+    "title": "What is a scholarly source? (5 top sources to use in essays)",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=ihq8auJ8O-A",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref023",
+    "strand": "C",
+    "type": "video",
+    "category": "content",
+    "authors": [
+      {
+        "family": "The Organic Chemistry Tutor"
+      }
+    ],
+    "date": null,
+    "title": "Law of conservation of mass – Fundamental chemical laws, chemistry",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=eBTNzScLUg4",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref024",
+    "strand": "C",
+    "type": "video",
+    "category": "content",
+    "authors": [
+      {
+        "family": "FuseSchool"
+      }
+    ],
+    "date": {
+      "year": 2014,
+      "month": 11,
+      "day": 24
+    },
+    "title": "How to measure loss of mass in a reaction | Chemical calculations | Chemistry | FuseSchool",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=lozdsRiiNj8",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref025",
+    "strand": "C",
+    "type": "webpage",
+    "category": "content",
+    "authors": [
+      {
+        "family": "American Chemical Society"
+      }
+    ],
+    "date": null,
+    "title": "Lesson 6.1: What is a chemical reaction?",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.acs.org/middleschoolchemistry/lessonplans/chapter6/lesson1.html",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref026",
+    "strand": "C",
+    "type": "video",
+    "category": "content",
+    "authors": [
+      {
+        "family": "KayScience"
+      }
+    ],
+    "date": null,
+    "title": "Complete & incomplete combustion – GCSE chemistry",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=WI54p_xSs8Q",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref027",
+    "strand": "C",
+    "type": "video",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Khan Academy"
+      }
+    ],
+    "date": null,
+    "title": "Introduction to acids and bases",
+    "containerTitle": "Khan Academy",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.khanacademy.org/science/hs-chemistry/x2613d8165d88df5e:solutions-acids-and-bases/x2613d8165d88df5e:intro-to-acids-and-bases/v/intro-to-acids-and-bases",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref028",
+    "strand": "C",
+    "type": "video",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Socratica"
+      }
+    ],
+    "date": {
+      "year": 2021,
+      "month": 1,
+      "day": 21
+    },
+    "title": "Is this a chemical reaction? | Chemistry | Chemical vs physical changes",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=GdXS-nmOIME",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref029",
+    "strand": "C",
+    "type": "video",
+    "category": "content",
+    "authors": [
+      {
+        "family": "The Organic Chemistry Tutor"
+      }
+    ],
+    "date": {
+      "year": 2017,
+      "month": 6,
+      "day": 11
+    },
+    "title": "Types of chemical reactions",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=iIJD8RNLpS0",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref030",
+    "strand": "C",
+    "type": "video",
+    "category": "content",
+    "authors": [
+      {
+        "family": "FuseSchool – Global Education"
+      }
+    ],
+    "date": null,
+    "title": "Minerals and ores & the extraction of minerals | The chemistry journey",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=fZM_NF93gWo",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref031",
+    "strand": "C",
+    "type": "video",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Miliam",
+        "given": "Scott"
+      }
+    ],
+    "date": {
+      "year": 2015,
+      "month": 10,
+      "day": 21
+    },
+    "title": "Alkali metals reacting with water",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=jI__JY7pqOM",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref032",
+    "strand": "C",
+    "type": "video",
+    "category": "content",
+    "authors": [
+      {
+        "family": "The Economist"
+      }
+    ],
+    "date": null,
+    "title": "Climate change: What is ocean acidification?",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=OVWZyDz--30",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref033",
+    "strand": "C",
+    "type": "video",
+    "category": "content",
+    "authors": [],
+    "date": null,
+    "title": "Guelph wastewater treatment",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=1P8fo7vvidI",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref034",
+    "strand": "C",
+    "type": "video",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Hach"
+      }
+    ],
+    "date": {
+      "year": 2022,
+      "month": 4,
+      "day": 22
+    },
+    "title": "The chlorination and chloramination curve – Disinfection with chlorine and ammonia",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=6WMcZfRH2-Q",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref035",
+    "strand": "C",
+    "type": "webpage",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Statistics Canada"
+      }
+    ],
+    "date": {
+      "year": 2024,
+      "month": 5,
+      "day": 3
+    },
+    "title": "Wastewater treatment type",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Government of Canada",
+    "edition": null,
+    "doi": null,
+    "url": "https://www23.statcan.gc.ca/imdb/p3VD.pl?Function=getVD&TVD=1540920&CVD=1540920&CLV=0&MLV=1&D=1",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref036",
+    "strand": "C",
+    "type": "journalArticle",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Kato",
+        "given": "S."
+      },
+      {
+        "family": "Kansha",
+        "given": "Y."
+      }
+    ],
+    "date": {
+      "year": 2024,
+      "month": null,
+      "day": null
+    },
+    "title": "Comprehensive review of industrial wastewater treatment techniques",
+    "containerTitle": "Environmental Science and Pollution Research",
+    "volume": "31",
+    "issue": null,
+    "pages": "46221-46238",
+    "publisher": null,
+    "edition": null,
+    "doi": "https://doi.org/10.1007/s11356-024-34584-0",
+    "url": null,
+    "retrievalDate": null
+  },
+  {
+    "id": "ref037",
+    "strand": "C",
+    "type": "video",
+    "category": "content",
+    "authors": [
+      {
+        "family": "National Film Board of Canada"
+      }
+    ],
+    "date": {
+      "year": 2019,
+      "month": 11,
+      "day": 20
+    },
+    "title": "Trouble in the forest",
+    "containerTitle": "YouTube",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.youtube.com/watch?v=tbrklB14tuE",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref038",
+    "strand": "C",
+    "type": "journalArticle",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Grennfelt",
+        "given": "P."
+      },
+      {
+        "family": "Engleryd",
+        "given": "A."
+      },
+      {
+        "family": "Forsius",
+        "given": "M."
+      },
+      {
+        "family": "Hov",
+        "given": "Ø."
+      },
+      {
+        "family": "Rodhe",
+        "given": "H."
+      },
+      {
+        "family": "Cowling",
+        "given": "E."
+      }
+    ],
+    "date": {
+      "year": 2020,
+      "month": null,
+      "day": null
+    },
+    "title": "Acid rain and air pollution: 50 years of progress in environmental science and policy",
+    "containerTitle": "Ambio",
+    "volume": "49",
+    "issue": null,
+    "pages": "849-864",
+    "publisher": null,
+    "edition": null,
+    "doi": "https://doi.org/10.1007/s13280-019-01244-4",
+    "url": null,
+    "retrievalDate": null
+  },
+  {
+    "id": "ref039",
+    "strand": "C",
+    "type": "webpage",
+    "category": "content",
+    "authors": [
+      {
+        "family": "National Geographic"
+      }
+    ],
+    "date": null,
+    "title": "Acid rain",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.nationalgeographic.com/environment/article/acid-rain",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref040",
+    "strand": "C",
+    "type": "journalArticle",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Konate",
+        "given": "F."
+      },
+      {
+        "family": "Vitry",
+        "given": "V."
+      },
+      {
+        "family": "Yonli",
+        "given": "A. H."
+      }
+    ],
+    "date": {
+      "year": 2024,
+      "month": null,
+      "day": null
+    },
+    "title": "Leaching of base metals in PCBs and copper cementation by iron powder",
+    "containerTitle": "Journal of Hazardous Materials Advances",
+    "volume": "15",
+    "issue": null,
+    "pages": "100449",
+    "publisher": null,
+    "edition": null,
+    "doi": "https://doi.org/10.1016/j.hazadv.2024.100449",
+    "url": null,
+    "retrievalDate": null
+  },
+  {
+    "id": "ref041",
+    "strand": "C",
+    "type": "journalArticle",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Wang",
+        "given": "Y."
+      },
+      {
+        "family": "Yan",
+        "given": "X."
+      },
+      {
+        "family": "Zhang",
+        "given": "Y."
+      },
+      {
+        "family": "Qin",
+        "given": "X."
+      },
+      {
+        "family": "Yu",
+        "given": "X."
+      },
+      {
+        "family": "Jiang",
+        "given": "L."
+      },
+      {
+        "family": "Li",
+        "given": "B."
+      }
+    ],
+    "date": {
+      "year": 2024,
+      "month": null,
+      "day": null
+    },
+    "title": "Efficient removal of nickel from wastewater using copper sulfate-ammonia complex modified activated carbon: Adsorption performance and mechanism",
+    "containerTitle": "Molecules",
+    "volume": "29",
+    "issue": "10",
+    "pages": "Article 2405",
+    "publisher": null,
+    "edition": null,
+    "doi": "https://doi.org/10.3390/molecules29102405",
+    "url": null,
+    "retrievalDate": null
+  },
+  {
+    "id": "ref042",
+    "strand": "C",
+    "type": "interactive",
+    "category": "content",
+    "authors": [
+      {
+        "family": "PhET Interactive Simulations"
+      }
+    ],
+    "date": null,
+    "title": "Reactants, products and leftovers",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "University of Colorado Boulder",
+    "edition": null,
+    "doi": null,
+    "url": "https://phet.colorado.edu/sims/html/reactants-products-and-leftovers/latest/reactants-products-and-leftovers_all.html",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref043",
+    "strand": "C",
+    "type": "webpage",
+    "category": "content",
+    "authors": [
+      {
+        "family": "Labster"
+      }
+    ],
+    "date": null,
+    "title": "Chemistry virtual labs",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.labster.com/discipline/chemistry",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref044",
+    "strand": "C",
+    "type": "image",
+    "category": "image",
+    "authors": [
+      {
+        "family": "Royal Society of Chemistry"
+      }
+    ],
+    "date": null,
+    "title": "Teaching conservation of mass at 14–16",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://edu.rsc.org/cpd/teaching-conservation-of-mass-at-14-16/4020546.article",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref045",
+    "strand": "C",
+    "type": "image",
+    "category": "image",
+    "authors": [
+      {
+        "family": "University of Waterloo, Centre for Advanced Science Education"
+      }
+    ],
+    "date": null,
+    "title": "Burning magnesium in a Bunsen flame and other flame experiments",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://uwaterloo.ca/centre-advanced-science-education/news/burning-magnesium-bunsen-flame-and-other-flame-experiments",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref046",
+    "strand": "C",
+    "type": "image",
+    "category": "image",
+    "authors": [
+      {
+        "family": "Technology Networks"
+      }
+    ],
+    "date": null,
+    "title": "What does corrosion look like at the atomic level?",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.technologynetworks.com/applied-sciences/news/what-does-corrosion-look-like-at-the-atomic-level-381908",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref047",
+    "strand": "C",
+    "type": "image",
+    "category": "image",
+    "authors": [
+      {
+        "family": "Motic Microscopes"
+      }
+    ],
+    "date": null,
+    "title": "Microscopy of yeast",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://moticmicroscopes.com/blogs/articles/microscopy-of-yeast",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref048",
+    "strand": "C",
+    "type": "image",
+    "category": "image",
+    "authors": [
+      {
+        "family": "Scientific American",
+        "given": null
+      }
+    ],
+    "date": null,
+    "title": "See crystals form: A mesmerizing world of microscopic landscapes",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.scientificamerican.com/article/see-crystals-form-a-mesmerizing-world-of-microscopic-landscapes/",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref049",
+    "strand": "C",
+    "type": "image",
+    "category": "image",
+    "authors": [
+      {
+        "family": "Chillmaid",
+        "given": "M. F."
+      }
+    ],
+    "date": null,
+    "title": "Zinc reacting with hydrochloric acid",
+    "containerTitle": "Science Photo Library",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": "Fine Art America",
+    "edition": null,
+    "doi": null,
+    "url": "https://fineartamerica.com/featured/zinc-reacting-with-hydrochloric-acid-martyn-f-chillmaidscience-photo-library.html",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref050",
+    "strand": "C",
+    "type": "image",
+    "category": "image",
+    "authors": [
+      {
+        "family": "Florida State University, Molecular Expressions"
+      }
+    ],
+    "date": null,
+    "title": "Wheat rust pustule",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://micro.magnet.fsu.edu/primer/techniques/fluorescence/gallery/wheatrustpustule.html",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref051",
+    "strand": "C",
+    "type": "image",
+    "category": "image",
+    "authors": [
+      {
+        "family": "National Geographic"
+      }
+    ],
+    "date": null,
+    "title": "Scientists work to save coral reefs with climate change and marine parks",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.nationalgeographic.com/science/article/scientists-work-to-save-coral-reefs-climate-change-marine-parks",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref052",
+    "strand": "C",
+    "type": "image",
+    "category": "image",
+    "authors": [
+      {
+        "family": "Encyclopaedia Britannica"
+      }
+    ],
+    "date": null,
+    "title": "Acid rain",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.britannica.com/science/acid-rain",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref053",
+    "strand": "C",
+    "type": "image",
+    "category": "image",
+    "authors": [
+      {
+        "family": "iTeachly"
+      }
+    ],
+    "date": null,
+    "title": "Acid and base indicators lab activity",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://iteachly.com/acid-and-base-indicators-lab-activity/",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref054",
+    "strand": "C",
+    "type": "image",
+    "category": "image",
+    "authors": [
+      {
+        "family": "Science Sparks"
+      }
+    ],
+    "date": null,
+    "title": "What is the pH scale?",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.science-sparks.com/what-is-the-ph-scale/",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref055",
+    "strand": "C",
+    "type": "image",
+    "category": "image",
+    "authors": [
+      {
+        "family": "Mountainside Medical Equipment"
+      }
+    ],
+    "date": null,
+    "title": "Tums Ultra 1000 peppermint flavor",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.mountainside-medical.com/products/tums-ultra-1000-peppermint-flavor",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref056",
+    "strand": "C",
+    "type": "image",
+    "category": "image",
+    "authors": [
+      {
+        "family": "UofL Health"
+      }
+    ],
+    "date": null,
+    "title": "How to treat a bee sting",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://uoflhealth.org/articles/how-to-treat-a-bee-sting/",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref057",
+    "strand": "C",
+    "type": "image",
+    "category": "image",
+    "authors": [
+      {
+        "family": "Wikimedia Commons"
+      }
+    ],
+    "date": null,
+    "title": "214 Dissociation of sodium chloride in water-01",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://commons.wikimedia.org/wiki/File:214_Dissociation_of_Sodium_Chloride_in_Water-01.jpg",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref058",
+    "strand": "C",
+    "type": "image",
+    "category": "image",
+    "authors": [
+      {
+        "family": "Teacher Michael Gold"
+      }
+    ],
+    "date": null,
+    "title": "Complete and incomplete combustion",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.facebook.com/Teachermichaelgold/posts/complete-and-incomplete-combustion-chemistry-teachermichaelgold/984027500675712/",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref059",
+    "strand": "C",
+    "type": "image",
+    "category": "image",
+    "authors": [
+      {
+        "family": "The Northern Miner"
+      }
+    ],
+    "date": null,
+    "title": "Copper mine in British Columbia",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://www.northernminer.com/subscribe-login/?id=1003750852",
+    "retrievalDate": null
+  },
+  {
+    "id": "ref060",
+    "strand": "C",
+    "type": "image",
+    "category": "image",
+    "authors": [
+      {
+        "family": "Parks Canada"
+      }
+    ],
+    "date": null,
+    "title": "Spear",
+    "containerTitle": null,
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "https://parks.canada.ca/lhn-nhs/nl/spear",
+    "retrievalDate": null
   }
 
     
