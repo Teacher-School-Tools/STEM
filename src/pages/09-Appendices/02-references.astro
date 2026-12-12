@@ -13,18 +13,28 @@ export const description = "References organized by chemistry curriculum strand.
       <label for="strand-select">Select Strand:</label>
       <select id="strand-select">
         <option value="all">All Strands</option>
-        <option value="B">Strand B</option>
-        <option value="C">Strand C</option>
-        <option value="D">Strand D</option>
-        <option value="E">Strand E</option>
-        <option value="F">Strand F</option>
+        <option value="B">Strand B: Matter & Chemical Trends & Chemical Bonding</option>
+        <option value="C">Strand C: Chemical Reactions</option>
+        <option value="D">Strand D: Quantities</option>
+        <option value="E">Strand E: Solutions and Solubility</option>
+        <option value="F">Strand F: Gases & Atmospheric Chemistry</option>
       </select>
     </div>
 
     <div id="strand-references">
       {["B", "C", "D", "E", "F"].map(strand => (
         <section class="strand-section" data-strand={strand}>
-          <h2>Strand {strand}</h2>
+          <h2>
+  Strand {strand}: {
+    {
+      B: "Matter & Chemical Trends & Chemical Bonding",
+      C: "Chemical Reactions",
+      D: "Quantities",
+      E: "Solutions and Solubility",
+      F: "Gases & Atmospheric Chemistry"
+    }[strand]
+  }
+</h2>
           <StrandReference strand={strand} />
         </section>
       ))}
