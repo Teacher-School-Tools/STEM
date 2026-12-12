@@ -1,102 +1,45 @@
 ---
-import MainLayout from '../layouts/MainLayout.astro';
+import DirectoryTile from "../components/DirectoryTile.astro";
+import MainLayout from "../layouts/MainLayout.astro";
 
-export const description = "TEMP";
 
-const base = import.meta.env.BASE_URL;
-
-// Automatically import descriptions from directory index pages
-const pages = import.meta.glob(
-    "/src/pages/**/index.astro",
-    {
-        eager: true,
-        import: "description"
-    }
-);
-
-const directories = Object.entries(pages)
-    .map(([page, description]) => {
-        const relativePath = page
-            .replace("/src/pages/", "")
-            .replace("/index.astro", "");
-
-        // Only include immediate subdirectories
-        if (!relativePath || relativePath.includes("/")) {
-            return null;
-        }
-
-        const name = relativePath
-            .replace(/^\d+-/, "");
-
-        const href = base + "/" +
-            relativePath
-                .split("/")
-                .map(segment =>
-                    encodeURIComponent(segment).replace(/%26/g, "&")
-                )
-                .join("/") +
-            "/";
-
-        return {
-            name,
-            href,
-            path: relativePath,
-            desc: description ?? ""
-        };
-    })
-    .filter(Boolean)
-    .sort((a, b) =>
-        a.path.localeCompare(b.path, undefined, {
-            numeric: true
-        })
-    );
 ---
 
 <MainLayout>
-    <section class="directory-list">
-        <h1>Welcome to SCH3U!</h1>
+    <h1>Welcome to SCH3U!</h1>
 
         <p>
             This website hosts various resources,
             lesson plans, and content covering the grade 11
             university stream chemistry course. Use the section
             headers at the top to find content
-            regarding the 5 course specific streams for grade 11 chemistry.
+            regarding the 5 course specific streams for grade 11 chemistry, 
+            alongside a STEM project.
         </p>
-
-        <ul>
-            {directories.map((directory) => (
-                <>
-                    <li>
-                        <h2>
-                            <a href={directory.href}>
-                                {directory.name}
-                            </a>
-                        </h2>
-                    </li>
-                    <p>{directory.desc}</p>
-                </>
-            ))}
-        </ul>
-    </section>
+        <div class="image-row">
+        <DirectoryTile
+        directory="/01-Matter & Trends & Bonding"
+        image="B/stock_atoms.jpg"></DirectoryTile>
+        <DirectoryTile
+        directory="/02-Chemical Reactions"
+        image="B/stock_combustion.jpg"></DirectoryTile>
+        </div>
+        <div class="image-row">
+        <DirectoryTile
+        directory="/03-Quantities"
+        image="D/mole.png"></DirectoryTile>
+        <DirectoryTile
+        directory="/04-Solutions & Solubility"
+        image="B/stock_reaction.jpg"></DirectoryTile>
+        </div>
+        <div class="image-row">
+        <DirectoryTile
+        directory="/05-Gases & Atmospheric Chemistry"
+        image="B/stock_gas.jpg"></DirectoryTile>
+        <DirectoryTile
+        directory="/06-STEM Project"
+        image="B/stock_wastewater.jpg"></DirectoryTile>
+        </div>
+        <DirectoryTile
+        directory="/09-Appendices"></DirectoryTile>
 </MainLayout>
-
-<style>
-    .directory-list ul {
-        list-style: none;
-        padding: 0;
-    }
-
-    .directory-list li {
-        margin-bottom: 12px;
-    }
-
-    .directory-list a {
-        text-decoration: none;
-        color: inherit;
-    }
-
-    .directory-list a:hover {
-        text-decoration: underline;
-    }
-</style>
