@@ -1,0 +1,10 @@
+heterogenous|(in reference to solutions) made up of distinct parts
+homogenous|(in reference to solutions) made up of a single uniform part
+hydrogen bonding|a strong intermolecular interaction caused by a polar bond between hydrogen an a highly electronegative atom
+ionic|a type of chemical bond formed by attraction between oppositely charged ions
+solubility|the ability of a solute to dissolve in a solvent
+saturation|the state of a solution where it can no longer dissolve solute
+concentration|the amount of solute per a given amount of solvent
+dilution|the addition of solvent to a solution
+precipitate|an insoluble solid that forms from a reaction between ions in solution
+ions|charged particles

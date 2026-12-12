@@ -5,9 +5,10 @@ import DF from "../../components/DownloadFile.astro"
 import CurriculumExpectations from "../../components/CurriculumExpectations.astro";
 import PDF from "../../components/PDFViewer.astro"
 import Image from "../../components/Image.astro";
+import MainLayoutSub from "../../layouts/MainLayoutSub.astro";
 
 ---
-<MainLayout>
+<MainLayoutSub>
     
 <h1>STEM Project</h1>
 <h2>Project Description</h2>
@@ -234,4 +235,4 @@ caption="Figure S3 - Rationale behind filtration solution selection."></Image>
 file="downloads/B/STEM Project Handout.pdf"
 label="Handout Viewer"
 ></PDF>
-</MainLayout>
+</MainLayoutSub>
