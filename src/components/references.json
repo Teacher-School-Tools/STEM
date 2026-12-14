@@ -7128,6 +7128,41 @@
     "doi": null,
     "url": "https://parks.canada.ca/lhn-nhs/nl/spear",
     "retrievalDate": null
+  },
+  {
+    "id": "ref066",
+    "strand": "E",
+    "type": "webpage",
+    "category": "lesson",
+    "authors": [
+      {
+        "family": "Alpers",
+        "given": "Charles"
+      },
+      {
+        "family": "Jambor",
+        "given": "John L."
+      },
+      {
+        "family": "Nordstrom",
+        "given": "D. Kirk"
+      }
+    ],
+    "date": {
+      "year": 2000,
+      "month": 10,
+      "day": 6
+    },
+    "title": "Volume 40: Sulfate Minerals: Crystallography, Geochemistry, and Environmental Significance",
+    "containerTitle": "Reviews in MINERALOGY & GEOCHEMISTRY",
+    "volume": 40,
+    "issue": null,
+    "pages": "277-302",
+    "publisher": null,
+    "edition": null,
+    "doi": null,
+    "url": "http://www.minsocam.org/msa/rim/rim40.html",
+    "retrievalDate": null
   }
 
 
