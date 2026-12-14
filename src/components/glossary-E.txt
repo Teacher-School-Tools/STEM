@@ -8,3 +8,22 @@ concentration|the amount of solute per a given amount of solvent
 dilution|the addition of solvent to a solution
 precipitate|an insoluble solid that forms from a reaction between ions in solution
 ions|charged particles
+aqueous solution|A solution in which water is the solvent
+dissolve|The process in which a solute's particles spread evenly throughout a solvent
+insoluble|Does not dissolve to a significant level
+miscible|two liquids that mix uniformly
+immiscible|two liquids that do not mix uniformly
+crystallization|the process of a solid structure forming from dissolved molecules
+polarity|the electronegative potential difference between two atoms in a molecules
+electronegativity|a measure of an atom's pull on electrons
+pressure|force exerted per unit area
+dilution|the process of adding more solvent to a solution
+standard solution|a solution with a precise known concentration
+spectator ion|an ion that remains unchanged by a chemical reaction
+neutralization|a reaction between an acid and a base that produces water and a salt
+strong acid|an acid that ionizes completely in solution to produce hydronium ions
+strong base|a base that ionizes completely in solution to produce hydroxide ions
+weak acid|an acid that does not ionize completely in solution
+weak base|a base that does not ionize completely in solution
+salt|an ionic compound
+titration|a lab technique use to determine the concentration of an unknown solution
