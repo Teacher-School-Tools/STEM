@@ -3,7 +3,7 @@ This repository hosts all the files and pages needed for the Capstone Project fo
 
 This project was completed by Caelan Baron, Justin Bishop, Andrea Breau, Dhruv Dhoum, and Ricky Fan.
 
-# 🚀 Navigation
+# Navigation
 The website can be found [here](https://teacher-school-tools.github.io/STEM/).
 
 # Credit
