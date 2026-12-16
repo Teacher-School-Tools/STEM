@@ -1,6 +1,7 @@
 ---
 import MainLayout from
     "../../layouts/MainLayout.astro";
+import PdfViewer from "../../components/PDFViewer.astro";
 
 export const description = "A puzzle game on determining the limiting reagent in a reaction.";
 ---
@@ -25,4 +26,9 @@ export const description = "A puzzle game on determining the limiting reagent in
         <li>Players can define theoretical yield, actual yield, and know how to calculate the percentage yield. (D2.6)</li>
         <li>Players can use the terms stoichiometry, mole, atomic mass, limiting reagent and percentage yield correctly. (D2.1)</li>
     </ol>
+
+    <PdfViewer
+			file="downloads/D/DVG Storyboard.pdf"
+			label="Lesson Plan Viewer"
+			/>
 </MainLayout>

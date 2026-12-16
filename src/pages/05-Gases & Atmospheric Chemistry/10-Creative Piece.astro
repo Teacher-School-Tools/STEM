@@ -1,6 +1,7 @@
 ---
 import MainLayout from
     "../../layouts/MainLayout.astro";
+import PdfViewer from "../../components/PDFViewer.astro";
 
 export const description = "An auto-clicker style game modeling carbon capture.";
 ---
@@ -62,4 +63,9 @@ export const description = "An auto-clicker style game modeling carbon capture."
     from the atmosphere for beneficial community uses.
   </p></li>
 </ul>
+<PdfViewer
+			file="downloads/F/DVG Storyboard.pdf"
+			label="Lesson Plan Viewer"
+			/>
+
 </MainLayout>

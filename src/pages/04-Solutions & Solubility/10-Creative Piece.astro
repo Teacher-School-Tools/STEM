@@ -1,5 +1,6 @@
 ---
 import MainLayout from "../../layouts/MainLayout.astro";
+import PdfViewer from "../../components/PDFViewer.astro";
 export const description = "An defense game about using titration techniques to change the pH of incoming solutions."
 const base = import.meta.env.BASE_URL;
 ---
@@ -19,6 +20,11 @@ const base = import.meta.env.BASE_URL;
     <h2>Description</h2>
 
     <p>This Digital Video Game has been developed to support learners as they explore Acid-Base titrations. Through engaging with this game, students will develop an understanding of the differences and similarities between weak and strong acids and bases, be able to predict if an acid or base is strong or weak, develop titration techniques, and contrast titration curves of strong and weak acids and bases. Students will play as a microscopic robot tasked with defending a local ecosystem from raindrops containing weak and strong acids and bases. They must ensure that the acidity and the basicity of the ecosystem do not exceed a certain threshold. They will pilot the robot to fire projectiles containing either a strong acid or base to neutralize the droplet before it reaches the ecosystem. This will naturally mimic the process of acid-base titration procedures, developing skills necessary for careers such as analytical chemists, chemical technicians, quality control analysts, and water quality environmental chemists. It may be beneficial to demonstrate a real titration for students before they engage with the game to ensure they understand the context and goal. </p>
+<PdfViewer
+			file="downloads/E/DVG Storyboard.pdf"
+			label="Lesson Plan Viewer"
+			/>
+
 </MainLayout>
 <style>
 :global(html),

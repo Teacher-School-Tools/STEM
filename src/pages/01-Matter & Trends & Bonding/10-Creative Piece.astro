@@ -4,6 +4,7 @@ import MainLayout from
 
 import GameCanvas from
     "../../components/GameCanvas.astro";
+import PdfViewer from "../../components/PDFViewer.astro";
 export const description = "A simple video game depicting how artificial transmutation can result in nuclear reactions."
 ---
 
@@ -17,6 +18,9 @@ export const description = "A simple video game depicting how artificial transmu
     <p>The goal of “Oppenheimer's Assistant” is to simulate how nuclear reactions occur. Nuclear fission occurs when a heavy atomic nucleus is bombarded with a neutron, which results in fission products. The neutron requires enough energy for the reaction to occur. The namesake of the game makes reference to J. Robert Oppenheimer, a chemist and nuclear physicist whose research led to the creation of the first nuclear weapons produced in the Manhattan Project.</p>
 <p>The goal of the game is to “bombard” the particles with your neutron cannon in the least time and least number of shots possible, as time is money! Each level increases in difficulty, with the final level removing the ability to aim the cannon.</p>
 <p>This game can be used as a companion activity in Lesson 3, which discusses nuclear equations and the relevant subatomic particles. The activity should be a celebration of the knowledge and could be used as a challenge to engage students in the learnings, but should not be the primary activity.</p>
-
+<PdfViewer
+			file="downloads/B/DVG Storyboard.pdf"
+			label="Lesson Plan Viewer"
+			/>
 
 </MainLayout>

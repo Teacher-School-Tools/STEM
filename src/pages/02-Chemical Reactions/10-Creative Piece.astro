@@ -1,6 +1,7 @@
 ---
 import MainLayout from
     "../../layouts/MainLayout.astro";
+import PdfViewer from "../../components/PDFViewer.astro";
 
 export const description = "A video game combining 8 ball and chemical reactions.";
 ---
@@ -33,4 +34,9 @@ series.</li>
   <li>Students can explain why one metal is able to displace another metal from a compound
 based on its relative reactivity.</li>
 </ol>
+
+<PdfViewer
+			file="downloads/C/DVG Storyboard.pdf"
+			label="Lesson Plan Viewer"
+			/>
 </MainLayout>
